@@ -1,0 +1,20 @@
+<resources>
+    <item type="drawable" name="feed_00962d1ac4defbd2e021">@drawable/identity_china_landscape_art</item>
+    <item type="drawable" name="feed_1753b7f69bdfbad3f8ad">@drawable/identity_thought_vendetta_dance_v2</item>
+    <item type="drawable" name="feed_27479a848901a0db8915">@drawable/message_lina_slow_morning</item>
+    <item type="drawable" name="feed_2e214addab9e787b34bf">@drawable/identity_lake</item>
+    <item type="drawable" name="feed_9ae358d83edb3d964509">@drawable/identity_giraffe_guide_cover_v2</item>
+    <item type="drawable" name="feed_acf9f001ff31e0aaf2ab">@drawable/identity_workspace</item>
+    <item type="drawable" name="feed_b355dbb55d1b308567a0">@drawable/identity_friday_dj_night</item>
+    <item type="drawable" name="feed_e0fff5a03fb0b6c6ac93">@drawable/identity_agi_portrait</item>
+    <item type="drawable" name="spaces_2009f825b24196">@drawable/identity_rings_film_set</item>
+    <item type="drawable" name="spaces_423dcce5cdb1ac">@drawable/feed_ba5a9ef5a9978e0d31bd</item>
+    <item type="drawable" name="spaces_44f71ab6e4bcbf">@drawable/feed_a4f9f27f6e85260c30b9</item>
+    <item type="drawable" name="spaces_5364bcc0d469ff">@drawable/message_lina_slow_morning</item>
+    <item type="drawable" name="spaces_68d04ffa90c389">@drawable/feed_765c08218faf0814da46</item>
+    <item type="drawable" name="spaces_720571f830aaad">@drawable/feed_960f33ebe908b06cab94</item>
+    <item type="drawable" name="spaces_98494f53d96708">@drawable/space_lina</item>
+    <item type="drawable" name="spaces_b3f318ca30489d">@drawable/identity_one_more_chapter</item>
+    <item type="drawable" name="spaces_d43509ec59c4f3">@drawable/feed_d697df91976cb49335ea</item>
+    <item type="drawable" name="spaces_eabf6c1daaa204">@drawable/feed_9f09bc87fd21e45c76b9</item>
+</resources>

@@ -1,0 +1,121 @@
+{
+  "referenceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "assets": {
+    "space_lina": {
+      "source": "assets/spaces/lina-monaco.webp",
+      "sha256": "a06557a1293cb5d223af45da6fc863526acdffa83d248a44174cbb26c8c96ee0"
+    },
+    "identity_rings_film_set": {
+      "source": "assets/spaces/rings-film-set.webp",
+      "sha256": "f23c771e1b4c5e823b56250d86e926fa49af268c7dc643a5489663752b9b7ceb"
+    },
+    "identity_one_more_chapter": {
+      "source": "assets/spaces/one-more-chapter.webp",
+      "sha256": "5685ecde92baa356095486787ac8b021f79486f15e7e1446685901d6ba21dcc5"
+    },
+    "avatar_lina": {
+      "source": "assets/avatar-lina.jpg",
+      "sha256": "bbeadfafad8349e21a97e9e49c3e3315527cc3e35e944c5fd22e13bcfe4787d1"
+    },
+    "identity_lina_production_designer": {
+      "source": "assets/lina-production-designer.webp",
+      "sha256": "d903766e61677b216117e3b14ab67d436849038da8b1510a833c9f69011d52ab"
+    },
+    "identity_lina_book_club": {
+      "source": "assets/lina-book-club.webp",
+      "sha256": "672ee18a6ff15dd2ebf36c289d81944b544020b7dbbcb7cc9fb0e19dedbd5fb2"
+    },
+    "home_avatar_artem": {
+      "source": "assets/avatar-artem.jpg",
+      "sha256": "317cf93edec858303f9177ed91e7ebe7fcbec8083b6f4f81ac08b88edf65982d"
+    },
+    "identity_avatar_anna": {
+      "source": "assets/avatar-anna.jpg",
+      "sha256": "d58199f0e6683b6348ae3ec8584eec100f7b35d8353c27461fe8d9df395c1cd4"
+    },
+    "identity_avatar_max": {
+      "source": "assets/avatar-max.jpg",
+      "sha256": "636b3d1f5ee68b5e337866eff92abc75990fa3c8800f5d21856138cdee7742aa"
+    },
+    "identity_avatar_maria": {
+      "source": "assets/avatar-maria.jpg",
+      "sha256": "537d8ac59aa76153eca90d516e4cc5d89b4a0d19f4c25fb9b4f9f205ea5ab037"
+    },
+    "identity_avatar_sofia": {
+      "source": "assets/avatar-sofia.jpg",
+      "sha256": "318060062f8b3307c491e992a7f9c20d0009b1693aaf30b647ccff27b0bdd3e0"
+    },
+    "identity_avatar_danil": {
+      "source": "assets/avatar-danil.jpg",
+      "sha256": "218699d4d8ee804998e216e3ae69cd41adf4ed12fe5cd73fe3ceaceec46bda8a"
+    },
+    "identity_avatar_ivan": {
+      "source": "assets/avatar-ivan.jpg",
+      "sha256": "3a2770506f806859a1a9df10a6190218784ea74c099e2dea94f100377a48f416"
+    },
+    "identity_avatar_eva": {
+      "source": "assets/avatar-eva.jpg",
+      "sha256": "7dcf215b4c1974c007f74b37088ba4b87bf3e88a2759ea0358126eb4b71265ee"
+    },
+    "identity_avatar_kirill": {
+      "source": "assets/avatar-kirill.jpg",
+      "sha256": "fe2944fbaac0176160698c6948b109ca2b7e12f1931b441ad73f71ca24728af5"
+    },
+    "identity_avatar_olga": {
+      "source": "assets/avatar-olga.jpg",
+      "sha256": "d3244a31abd0e9f6161d91a077eaf341958f2f168029d159ae570e6b1ffddb70"
+    },
+    "identity_avatar_nikita": {
+      "source": "assets/avatar-nikita.jpg",
+      "sha256": "d2d1af7d76996014f4339ecbe7f2297d8ff67582119452d9e2a64093d23f0dcf"
+    },
+    "identity_avatar_alisa": {
+      "source": "assets/avatar-alisa.jpg",
+      "sha256": "0502dbc3bcdc845147f94ed452f9b43e082e22cf35e1dd86b6961c14f4240a2b"
+    },
+    "identity_avatar_pavel": {
+      "source": "assets/avatar-pavel.jpg",
+      "sha256": "68dff491b7f703d408ae85163a439a43480b4fb037948f348556a55d29feeea4"
+    },
+    "identity_avatar_daria": {
+      "source": "assets/avatar-daria.jpg",
+      "sha256": "c76cd2aa79935464a1ec35a11a3971eedb7aacbba09d25684ca0cf77d8f63c1c"
+    },
+    "identity_avatar_roman": {
+      "source": "assets/avatar-roman.jpg",
+      "sha256": "feee7b6086b1a7edb41d144e5f277360851cfce40f160397000c99f5de17cd28"
+    },
+    "identity_avatar_polina": {
+      "source": "assets/avatar-polina.jpg",
+      "sha256": "4d3119d90a6d28610f73eeba25dd11e3aa9479fa9f6c51b238b1f384822ac170"
+    },
+    "identity_lake": {
+      "source": "assets/lake.jpg",
+      "sha256": "2e214addab9e787b34bf4a7d669cd50ef75481897c361e4f4a2360d40c4aad90"
+    },
+    "identity_workspace": {
+      "source": "assets/workspace.jpg",
+      "sha256": "acf9f001ff31e0aaf2ab572ff9926e0c5b08a1634602c6e48d6aa69e08c9b87f"
+    },
+    "identity_china_landscape_art": {
+      "source": "assets/shorts/china-landscape-art.webp",
+      "sha256": "00962d1ac4defbd2e0213cce37a6d72cf01cd40b3cca71e87de352304345582c"
+    },
+    "identity_giraffe_guide_cover_v2": {
+      "source": "assets/shorts/giraffe-guide-cover-v2.webp",
+      "sha256": "9ae358d83edb3d96450973ea2c76d97b9d18fad0f626815395f944e1fee42518"
+    },
+    "identity_friday_dj_night": {
+      "source": "assets/shorts/friday-dj-night.webp",
+      "sha256": "b355dbb55d1b308567a07538a764c26ac1496ca0c53d799766de24c053b33950"
+    },
+    "identity_thought_vendetta_dance_v2": {
+      "source": "assets/shorts/thought-vendetta-dance-v2.webp",
+      "sha256": "1753b7f69bdfbad3f8ad4adab1a9dce056942349c08f4525dbd70128ff277317"
+    },
+    "identity_agi_portrait": {
+      "source": "assets/shorts/agi-portrait.webp",
+      "sha256": "e0fff5a03fb0b6c6ac935e5c46150e8c900ddfa934658bc722357c84b72459d5"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spaces_short_label">Пространства</string>
+    <string name="spaces_short_label_all">Все пространства</string>
+    <string name="spaces_owner">Владелец</string>
+    <string name="spaces_directory_filter">Показывать пространства</string>
+    <string name="spaces_pin_manage">Настроить</string>
+    <string name="spaces_pin_empty">Закрепите важные пространства</string>
+    <string name="spaces_pin_empty_hint">Они будут под рукой вверху списка</string>
+    <string name="spaces_pin_no_match">Нет закреплённых по этому запросу.</string>
+    <string name="spaces_room_view">Вид чатов</string>
+    <string name="spaces_room_filters">Фильтры чатов пространства</string>
+    <string name="spaces_all_sections">Все разделы</string>
+    <string name="spaces_folder_menu">Меню раздела %1$s</string>
+    <string name="spaces_view_section">Открыть раздел</string>
+    <string name="spaces_document_item">Документ</string>
+    <plurals name="spaces_material_items">
+        <item quantity="one">%1$d пункт</item>
+        <item quantity="few">%1$d пункта</item>
+        <item quantity="many">%1$d пунктов</item>
+        <item quantity="other">%1$d пункта</item>
+    </plurals>
+    <string name="spaces_create_space">Создать пространство</string>
+    <string name="spaces_people_search">Поиск участников</string>
+    <string name="spaces_people_all_roles">Все роли</string>
+    <string name="spaces_people_empty">Никого не найдено</string>
+    <string name="spaces_people_empty_hint">Попробуйте другое имя или роль.</string>
+    <string name="spaces_you_subprofile">Вы · субпрофиль</string>
+</resources>

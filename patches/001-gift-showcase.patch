@@ -1,0 +1,34 @@
+diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
+--- a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
++++ b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
+@@ -614,6 +614,7 @@
+     private final static int enable_no_forwards = 46;
+     private final static int disable_no_forwards = 47;
+     private final static int send_money = 48;
++    private final static int concept_gift_showcase = 49;
+ 
+     private Rect rect = new Rect();
+ 
+@@ -2566,6 +2567,11 @@
+                         return;
+                     }
+                     finishFragment();
++                } else if (id == concept_gift_showcase && BuildVars.DEBUG_VERSION) {
++                    presentFragment(new org.telegram.ui.concept.ConceptGiftFragment(
++                            currentAccount, getDialogId(),
++                            StarsController.getInstance(currentAccount).getProfileGiftsList(getDialogId(), false),
++                            getResourceProvider()));
+                 } else if (id == block_contact) {
+                     onBlockContactClicked(false);
+                 } else if (id == add_contact) {
+@@ -12306,6 +12312,10 @@
+         Context context = actionBar.getContext();
+         otherItem.removeAllSubItems();
+         animatingItem = null;
++        if (BuildVars.DEBUG_VERSION && getDialogId() != 0) {
++            otherItem.addSubItem(concept_gift_showcase, R.drawable.msg_gift_premium,
++                    LocaleController.getString(R.string.ConceptGiftShowcase));
++        }
+ 
+         editItemVisible = false;
+         callItemVisible = false;

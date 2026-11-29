@@ -1,0 +1,26 @@
+<resources>
+    <string name="live_format_longread">Лонгрид</string>
+    <string name="live_format_checklist">Чек-лист</string>
+    <string name="live_format_poll">Опрос</string>
+    <string name="live_format_serial">Сериал</string>
+    <string name="live_format_guide">Гайд</string>
+    <string name="live_format_collection">Подборка</string>
+    <string name="live_format_perspectives">Два взгляда</string>
+    <string name="live_format_quote">Цитата</string>
+    <string name="live_format_thought">Мысль</string>
+    <string name="live_event_label">Афиша</string>
+    <string name="live_moscow_time">мск</string>
+    <string name="live_update_title_intro">9 новых</string>
+    <string name="live_update_title_end">форматов в ленте</string>
+    <string name="live_poll_votes">%1$s голосов</string>
+    <string name="live_poll_voted">ваш учтён</string>
+    <string name="live_format_record">Запись</string>
+    <string name="live_comment_hint">Комментарий…</string>
+    <string name="live_save_checklist">В личный чек-лист</string>
+    <string name="live_checklist_saved">Список в избранном</string>
+    <string name="live_checklist_already_saved">Список уже в избранном</string>
+    <string name="live_save_fragment">Сохранить фрагмент в заметки</string>
+    <string name="live_fragment_saved">Мысль сохранена в заметки</string>
+    <string name="live_fragment_source">К источнику</string>
+    <string name="live_back_to_slide">Вернуться к слайду</string>
+</resources>

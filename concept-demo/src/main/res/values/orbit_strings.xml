@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="orbit_intro">I’ll help you find what you want in the space. Choose a question.</string>
+    <string name="orbit_unavailable">Assistant unavailable</string>
+    <string name="orbit_members_only">For space members</string>
+    <string name="orbit_subtitle">Assistant</string>
+    <string name="orbit_notice">%1$s · Only you can see the answer</string>
+    <string name="orbit_sources_note">Uses only the selected materials.</string>
+    <string name="orbit_back">Back</string>
+    <string name="orbit_welcome">How can I help?</string>
+    <string name="orbit_composer">Message the assistant</string>
+    <string name="orbit_question_orientation">How’s everything arranged here?</string>
+    <string name="orbit_question_materials">Where can I find the materials?</string>
+    <string name="orbit_question_members">Who should I talk to?</string>
+    <string name="orbit_conversations">Space chats</string>
+    <string name="orbit_members">Members</string>
+    <string name="orbit_materials_answer">Here’s a good place to start. Open the document.</string>
+    <string name="orbit_no_materials">You can browse available documents in the space’s Materials section.</string>
+    <string name="orbit_members_answer">In the members section, you can find team members and their roles. For organizational matters, contact the administrator.</string>
+</resources>

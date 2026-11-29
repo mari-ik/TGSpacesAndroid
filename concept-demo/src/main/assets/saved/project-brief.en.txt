@@ -1,0 +1,5 @@
+Telegram Spaces: a brief overview
+
+The profile as a personal space: a wall, information about yourself, career, channels and related projects. Spaces bring familiar Telegram components together with clear navigation and member permissions.
+
+This is a sample document for the clickable prototype.

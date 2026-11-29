@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reply_bots_title">Автоответы</string>
+    <string name="reply_bots_open">Автоответы от моего имени</string>
+    <string name="reply_bots_busy">Когда вы заняты</string>
+    <string name="reply_bots_description">Демонстрационная настройка автоответов в выбранных личных чатах.</string>
+    <string name="reply_bots_bot">Бот для автоответов</string>
+    <string name="reply_bots_responder">Ответчик</string>
+    <string name="reply_bots_scope">Разрешённые чаты</string>
+    <string name="reply_bots_status_enabled">Сейчас: Ответчик.</string>
+    <string name="reply_bots_status_paused">Сейчас: Ответчик · на паузе.</string>
+    <string name="reply_bots_context_note">Личный разговор с ИИ не включает автоответы. Выбор субпрофиля не создаёт дополнительного подключения.</string>
+    <string name="reply_bots_choose_chat">Выберите хотя бы один личный чат</string>
+    <string name="reply_bots_save">Сохранить подключение</string>
+    <string name="reply_bots_enable">Подключить автоответы</string>
+    <string name="reply_bots_pause">Поставить на паузу</string>
+    <string name="reply_bots_resume">Возобновить</string>
+    <string name="reply_bots_disconnect">Отключить автоответы</string>
+</resources>

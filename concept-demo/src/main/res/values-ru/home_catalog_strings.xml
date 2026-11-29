@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_ratings_and_reviews">Оценки и отзывы</string>
+    <string name="home_ratings_count">%1$s оценок</string>
+    <string name="home_write_review">Написать отзыв</string>
+    <string name="home_review_for">Отзыв о %1$s</string>
+    <string name="home_your_review">Ваш отзыв</string>
+    <string name="home_your_rating">Ваша оценка</string>
+    <string name="home_review_rating">%1$d из 5</string>
+    <string name="home_review_today">Сегодня</string>
+    <string name="home_review_title">Заголовок</string>
+    <string name="home_review_text">Отзыв</string>
+    <string name="home_review_title_hint">Самое главное</string>
+    <string name="home_review_text_hint">Что понравилось и что можно улучшить?</string>
+    <string name="home_review_required">Напишите несколько слов о расширении.</string>
+    <string name="home_review_cancel">Отмена</string>
+    <string name="home_save_review">Сохранить отзыв</string>
+</resources>

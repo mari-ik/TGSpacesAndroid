@@ -1,0 +1,9 @@
+allprojects {
+    plugins.withId('com.android.library') {
+        android.defaultConfig.externalNativeBuild.cmake.arguments(
+            '-DCMAKE_JOB_POOLS=concept_compile=2',
+            '-DCMAKE_JOB_POOL_COMPILE=concept_compile',
+            '-DCMAKE_JOB_POOL_LINK=concept_compile'
+        )
+    }
+}

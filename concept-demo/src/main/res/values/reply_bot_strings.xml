@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reply_bots_title">Auto-replies</string>
+    <string name="reply_bots_open">Auto-replies on my behalf</string>
+    <string name="reply_bots_busy">When you\'re busy</string>
+    <string name="reply_bots_description">Demo setup for auto-replies in selected personal chats.</string>
+    <string name="reply_bots_bot">Auto-reply bot</string>
+    <string name="reply_bots_responder">Auto-reply assistant</string>
+    <string name="reply_bots_scope">Permitted chats</string>
+    <string name="reply_bots_status_enabled">Current bot: Auto-reply assistant.</string>
+    <string name="reply_bots_status_paused">Current bot: Auto-reply assistant · paused.</string>
+    <string name="reply_bots_context_note">Personal conversations with AI don\'t involve auto-answers. Selecting a subprofile doesn\'t create another connection.</string>
+    <string name="reply_bots_choose_chat">Choose at least one personal chat</string>
+    <string name="reply_bots_save">Save the connection</string>
+    <string name="reply_bots_enable">Enable auto-replies</string>
+    <string name="reply_bots_pause">Pause</string>
+    <string name="reply_bots_resume">Resume</string>
+    <string name="reply_bots_disconnect">Disable auto-replies</string>
+</resources>

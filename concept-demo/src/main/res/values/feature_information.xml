@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="asset_premium_info">Telegram Premium unlocks additional features for your Telegram account.</string>
+    <string name="asset_stars_info">Stars are used in Telegram for digital purchases, gifts and supporting creators.</string>
+    <string name="asset_fragment_info">Usernames and collectible numbers for your Telegram account.</string>
+</resources>

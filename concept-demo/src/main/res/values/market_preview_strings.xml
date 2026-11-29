@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_preview_receive">Receive a transfer</string>
+    <string name="market_preview_assets">View your assets</string>
+    <string name="market_preview_crypto">Receive and send crypto assets</string>
+    <string name="market_preview_manage">Manage assets inside Telegram</string>
+    <string name="market_preview_functions">Use the available wallet features</string>
+    <string name="market_preview_earnings">Your earnings</string>
+    <string name="market_preview_nodes">nodes</string>
+    <string name="market_preview_requests">requests</string>
+    <string name="market_preview_uptime">uptime</string>
+    <string name="market_preview_uptime_value" formatted="false">99.8%</string>
+    <string name="market_preview_worker">Set up Worker and start earning</string>
+    <string name="market_preview_connect">Connect</string>
+    <string name="market_preview_control">Everything under control</string>
+    <string name="market_preview_status">Server status\nand performance</string>
+    <string name="market_preview_month">Accrued this month</string>
+    <string name="market_preview_growth" formatted="false">↗ +12% over 30 days</string>
+    <string name="market_preview_running">● Running · NVIDIA H100</string>
+</resources>

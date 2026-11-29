@@ -1,0 +1,18 @@
+def sourcePath = System.getenv('SPACES_CLIENT_SMOKE_SOURCE')
+if (sourcePath == null) {
+    throw new GradleException('Set SPACES_CLIENT_SMOKE_SOURCE to the directory containing GiftClientSmoke.java.')
+}
+def testSources = new File(sourcePath)
+if (!new File(testSources, 'GiftClientSmoke.java').isFile()) {
+    throw new GradleException('GiftClientSmoke.java was not found in the supplied test source directory.')
+}
+
+gradle.beforeProject { project ->
+    if (project.path == ':TMessagesProj_App') {
+        project.plugins.withId('com.android.application') {
+            def android = project.extensions.getByName('android')
+            android.defaultConfig.testInstrumentationRunner = 'org.telegram.ui.concept.test.GiftClientSmoke'
+            android.sourceSets.androidTest.java.srcDir(testSources)
+        }
+    }
+}

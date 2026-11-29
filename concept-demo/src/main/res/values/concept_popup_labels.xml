@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_saved_view">Saved view</string>
+    <string name="reading_saved_flat">Continuous list</string>
+    <string name="reading_saved_grouped">By list</string>
+    <string name="contact_filter_reset">Reset filters</string>
+</resources>

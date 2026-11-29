@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ConceptGiftShowcase">Подарки (концепт)</string>
+    <string name="ConceptGiftShowcaseEmpty">Для этого профиля нет сохранённых в кэше подарков на витрине. Откройте существующий раздел подарков, загрузите их и вернитесь к просмотру.</string>
+    <string name="ConceptGiftAuthorUnknown">Автор недоступен</string>
+    <string name="ConceptGiftShowcaseViewAll">Посмотреть все</string>
+    <string name="ConceptGiftShowcaseAuthor">Автор</string>
+    <string name="ConceptGiftShowcaseEmptyState">Нет подарков на витрине</string>
+    <string name="ConceptPublicationPreview">Предпросмотр публикации (концепт)</string>
+    <string name="ConceptPublicationMessage">Сообщение</string>
+    <string name="ConceptPublicationSource">Открыть исходное сообщение</string>
+</resources>

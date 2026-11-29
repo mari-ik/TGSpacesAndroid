@@ -1,0 +1,8 @@
+<resources>
+    <string name="messaging_story_profile">Choose profile: %1$s</string>
+    <string name="messaging_story_title">Story: %1$s</string>
+    <string name="messaging_story_previous">Previous</string>
+    <string name="messaging_story_next">Next</string>
+    <string name="messaging_story_done">Done</string>
+    <string name="messaging_create_chat">Create chat</string>
+</resources>

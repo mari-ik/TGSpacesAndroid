@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="messaging_room_menu">Chat menu</string>
+    <string name="messaging_room_following">In the general chat list</string>
+    <string name="messaging_room_following_action">Show in the general chat list</string>
+    <string name="messaging_room_notifications">Notifications</string>
+    <string name="messaging_conversation">Conversation</string>
+    <string name="messaging_conversation_menu">Conversation menu</string>
+    <string name="messaging_add_contact">Add to contacts</string>
+    <string name="messaging_room_search_messages">Search</string>
+    <string name="messaging_room_boosts">Boosts</string>
+    <string name="messaging_room_report">Report</string>
+    <string name="messaging_room_search_title">Search in chat</string>
+    <string name="messaging_room_search_empty">No messages found</string>
+</resources>

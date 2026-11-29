@@ -1,0 +1,12 @@
+gradle.settingsEvaluated { settings ->
+    def checkout = new File(System.getenv('SPACES_CLIENT_CHECKOUT')).canonicalFile
+    if (settings.settingsDir.canonicalFile != checkout) {
+        return
+    }
+    def ui = new File(System.getenv('SPACES_SHARED_UI_ROOT')).canonicalFile
+    if (!new File(ui, 'build.gradle').isFile()) {
+        throw new GradleException('Spaces shared UI module was not found: ' + ui)
+    }
+    settings.project(':concept-ui').projectDir = ui
+    println 'Spaces shared UI source: ' + ui
+}

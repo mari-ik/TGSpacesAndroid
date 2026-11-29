@@ -1,0 +1,2334 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "language": "en",
+  "threads": [
+    {
+      "id": "artem",
+      "kind": "direct",
+      "context": "personal",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Artem Sokolov",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": true,
+      "muted": false,
+      "unread": 4,
+      "order": 120,
+      "messages": [
+        {
+          "id": "scenario-direct-artem-0",
+          "text": "I watched your footage from Karelia",
+          "title": "",
+          "time": "09:10",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-artem-1",
+          "text": "Thank you! It's incredibly calm. I think you'd like it.",
+          "title": "",
+          "time": "09:14",
+          "date": "",
+          "sender": "Artem Sokolov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-direct-artem-2",
+          "text": "I especially liked the series by the water.",
+          "title": "",
+          "time": "09:18",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-artem-3",
+          "text": "Yeah, I went out to the lake before dawn, and the light changes in minutes.",
+          "title": "",
+          "time": "09:22",
+          "date": "",
+          "sender": "Artem Sokolov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-direct-artem-4",
+          "text": "I saved the idea for my next trip, and then I'll ask about the route.",
+          "title": "",
+          "time": "09:26",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-artem-5",
+          "text": "Of course. I'll send you the locations and suggest the best places to stop.",
+          "title": "",
+          "time": "09:30",
+          "date": "",
+          "sender": "Artem Sokolov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "anna",
+      "kind": "direct",
+      "context": "personal",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Anna Belova",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 110,
+      "messages": [
+        {
+          "id": "scenario-world-anna-r2-0",
+          "text": "I've booked a table for twelve on the Patricks.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-anna-r2-1",
+          "text": "I need a short video about the environment and a photo for the program page.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-anna-r2-2",
+          "text": "Then I'll take the snooze, and we're here today so we don't have to write it on the spot.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-anna-r2-3",
+          "text": "I'll send it back after the interview, and the main question is why a person knows everything, but doesn't make a new income.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-anna-r2-4",
+          "text": "Okay, and we'll confirm in advance if we can shoot inside, and I've written to the administrator.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "sofia",
+      "kind": "direct",
+      "context": "astra",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Sofia Morozova",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": false,
+      "muted": false,
+      "unread": 3,
+      "order": 115,
+      "messages": [
+        {
+          "id": "scenario-world-sofia-r3-0",
+          "text": "Lina, we've got Disa's final test, please, and there are three almost identical versions in the press folder.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Sofia Morozova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-sofia-r3-1",
+          "text": "I'm going to find the one that was approved last night, and there's some hair on the sides.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-sofia-r3-2",
+          "text": "Yes, it's the beard question in the interview again, and the photo attached doesn't show it at all.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Sofia Morozova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-sofia-r3-3",
+          "text": "I'll send the middle plan from the assembly, it's almost unreadable on it, too.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-sofia-r3-4",
+          "text": "Then I'll show it to the producer first so we don't answer the old sample.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Sofia Morozova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "ivan",
+      "kind": "direct",
+      "context": "creator",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Ivan Pavlov",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": false,
+      "muted": false,
+      "unread": 2,
+      "order": 95,
+      "messages": [
+        {
+          "id": "scenario-world-ivan-0",
+          "text": "Are you going to the book club on Sunday?",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Ivan Pavlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-ivan-1",
+          "text": "Yeah, just please, no hint of a final.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-ivan-2",
+          "text": "All right, I can talk about the quality of the paper and the drama of the bookmark.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Ivan Pavlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-ivan-3",
+          "text": "That's the safe level of spoilers.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-ivan-4",
+          "text": "I'll get a book to exchange.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Ivan Pavlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#d69cc5"
+    },
+    {
+      "id": "max",
+      "kind": "direct",
+      "context": "personal",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Maxim Volkov",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 80,
+      "messages": [
+        {
+          "id": "scenario-direct-max-0",
+          "text": "Going to the lake? I have two more seats in my car.",
+          "title": "",
+          "time": "09:10",
+          "date": "",
+          "sender": "Maxim Volkov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-direct-max-1",
+          "text": "Can I have one seat?",
+          "title": "",
+          "time": "09:14",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-max-2",
+          "text": "I'll meet you at the station, there's a point about transportation.",
+          "title": "",
+          "time": "09:18",
+          "date": "",
+          "sender": "Maxim Volkov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-direct-max-3",
+          "text": "I'll get a thermos and a camera.",
+          "title": "",
+          "time": "09:22",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-max-4",
+          "text": "If the forecast changes, we'll write to the travel group.",
+          "title": "",
+          "time": "09:26",
+          "date": "",
+          "sender": "Maxim Volkov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "design-general",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "design",
+      "spaceName": "Telegram",
+      "name": "Help",
+      "artwork": "spaces_telegram_mark",
+      "tint": "#796ca0",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": true,
+      "unread": 12,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-design-general-0",
+          "text": "I've got 800 links saved, each in case I have some free time.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-general-1",
+          "text": "The problem is that the reference to free time organization is out there, too.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Maxim Volkov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-general-2",
+          "text": "I started with one list, \"This Week.\" Not all of my life. It's easier.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-design-general-3",
+          "text": "It's a good approach. It's better to leave the questions about functions in the topic \"How does it work\" - it's easier to find them later.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Artem Sokolov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-general-4",
+          "text": "I moved the question about notifications there. I haven't found a link to time management yet.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "telegram-authors",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "design",
+      "spaceName": "Telegram",
+      "name": "Channel writers",
+      "artwork": "spaces_telegram_mark",
+      "tint": "#796ca0",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-telegram-authors-0",
+          "text": "How do you choose the time of post? My best post is always the one I posted by accident.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-authors-1",
+          "text": "I've got a post that I've been writing for two hours, and I've got three reactions. Photo of a mug, forty.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-authors-2",
+          "text": "At least the circle doesn't ask you to finish it. Try to draw a conclusion to the first line.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-telegram-authors-3",
+          "text": "And compare similar topics, not an analytical article with a cat. The cat has a separate editorial.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Artem Sokolov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-authors-4",
+          "text": "All right, I'll check out the short introduction tonight, and I'll keep the cat on reserve.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "telegram-bots",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "design",
+      "spaceName": "Telegram",
+      "name": "Bots and mini-appas",
+      "artwork": "spaces_telegram_mark",
+      "tint": "#796ca0",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-telegram-bots-0",
+          "text": "I'm looking for a mini-app to pick a date. There's six of us, and we all have our own \"I'm generally comfortable\" right now.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Maxim Volkov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-bots-1",
+          "text": "You can start with a simple multiple-choice survey, without connecting anything else.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-bots-2",
+          "text": "Yeah, and you can choose the place separately, and I once put together a perfect uniform for an event that no one could attend.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-telegram-bots-3",
+          "text": "If you still need a bot, check what task it solves and what data it requests.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Artem Sokolov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-bots-4",
+          "text": "I did a survey. Five chose Friday, the sixth asked which one.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Maxim Volkov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "design-feedback",
+      "kind": "channel",
+      "context": "personal",
+      "spaceId": "design",
+      "spaceName": "Telegram",
+      "name": "Telegram updates",
+      "artwork": "spaces_telegram_mark",
+      "tint": "#796ca0",
+      "visibleAtStart": true,
+      "canWrite": false,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 3,
+      "order": 1787616000000,
+      "messages": [
+        {
+          "id": "scenario-world-design-feedback-r2-0",
+          "text": "Telegram version for Apple Watch and smart watch on Android",
+          "title": "Smartwatch apps, text formatting for bots, AI group defenders, and more",
+          "time": "",
+          "date": "June 11, 2026",
+          "sender": "Telegram",
+          "forwardedFrom": "",
+          "photo": "message_watch_apps",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-feedback-r2-1",
+          "text": "Advanced formatting for creating blogs, articles, and long posts.",
+          "title": "Advanced text editor, communities, disappearing messages in groups, 350 million GIF animations",
+          "time": "",
+          "date": "July 14, 2026",
+          "sender": "Telegram",
+          "forwardedFrom": "",
+          "photo": "message_communities_editor",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-feedback-r2-2",
+          "text": "Telegram is 13 years old, but this is no reason to stop monthly updates.",
+          "title": "Welcome messages, buttons in messages and gift signatures",
+          "time": "",
+          "date": "25 August 2026",
+          "sender": "Telegram",
+          "forwardedFrom": "",
+          "photo": "message_welcome_messages",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "personal-notes",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "personal",
+      "spaceName": "Lina Orlova · Business coach",
+      "name": "Monetary thinking",
+      "artwork": "spaces_98494f53d96708",
+      "tint": "#9a6787",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795430100000,
+      "messages": [
+        {
+          "id": "scenario-world-personal-notes-r3-0",
+          "text": "Girls, who's already done the task with a new check? Yesterday I wrote a client 30,000 and then I wanted to send half an hour, what could be cheaper.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-1",
+          "text": "I'm still stuck saying the amount out loud, and it's okay to write in a notebook.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Maria Lebedeva",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-2",
+          "text": "Anya, did you stand the moment after the shipment, didn't explain the price and give a discount in advance?",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-3",
+          "text": "She hasn't answered yet, and I think I should've kept the old price.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-4",
+          "text": "And that's where the container starts, and you've done the action from a new point, and inside you want to go back to a familiar one, and write down what you're afraid of losing.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-5",
+          "text": "I did the same thing yesterday. I said the cost and immediately started listing everything else I could add for free.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-6",
+          "text": "What if the client really doesn't have that budget? Is that my block, too?",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Maria Lebedeva",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-7",
+          "text": "We're not in control of someone else's budget, and we're looking at your situation in a case-by-case manner: can you say your price and stand up to any response?",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-8",
+          "text": "I got it, I sent the surveillance to my homework, I'm not offering a discount.",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-9",
+          "text": "I've got six minutes, I'm not going to text.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-10",
+          "text": "Yeah, I'll listen to you before the air, and at the beginning, just call your request one sentence, so I can take you straight away.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "photo-preparation",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "personal",
+      "spaceName": "Lina Orlova · Business coach",
+      "name": "Club 5:00",
+      "artwork": "spaces_98494f53d96708",
+      "tint": "#9a6787",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429920000,
+      "messages": [
+        {
+          "id": "scenario-world-photo-preparation-r3-0",
+          "text": "Good morning  🤍  I got up at 5:10. I did water, breath and diary. Today, the intention is not to delay manifestation.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Maria Lebedeva",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-1",
+          "text": "It's here too. I wrote down a story last night and never posted it. I want to go out with them today.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-2",
+          "text": "Anya, try to record today not for those who will evaluate, but for the girl who now needs your experience.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-3",
+          "text": "I did the set-up, but it's very hard at five, and I went to bed after an hour yesterday.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-4",
+          "text": "Then start in the evening, finish your business and put your phone away an hour before bedtime, and we create the morning state in advance.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-5",
+          "text": "Is the audio practice the same today or will it be new?",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Maria Lebedeva",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-6",
+          "text": "Today, we repeat the setting to the new norm. After that, write down one decision that you would make from point B.",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-7",
+          "text": "My hands are shaking, but there are two answers to the story.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Anna Belova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-8",
+          "text": "I decided to book a blog shoot, and I waited three months for me to be ready enough.",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-9",
+          "text": "Save those messages. At the end of the week meeting, we'll see how your foothold changes as you choose an action.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "photo-delivery",
+      "kind": "channel",
+      "context": "personal",
+      "spaceId": "personal",
+      "spaceName": "Lina Orlova · Business coach",
+      "name": "Success of the day",
+      "artwork": "spaces_98494f53d96708",
+      "tint": "#9a6787",
+      "visibleAtStart": false,
+      "canWrite": false,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795428660000,
+      "messages": [
+        {
+          "id": "scenario-world-photo-delivery-r4-0",
+          "text": "I'm spending this week in Monaco, and it's particularly the experience of the environment changing the scale of thinking, the conversations, the decisions, the attitudes of the time, all on a different level.\n\nWhen you constantly choose from the position of “I’m too early”, life returns you to the same point: on a new level, you first have to allow yourself to be, and then look for tools.\n\nOpening 12 places in the mentorship \"For a million\"  🤍 \n\nIn four weeks, we'll unpack your identity, we'll find limits on your money supply, and we'll collect positioning from your uniqueness, with personal debriefing and support in a closed club.\n\nIf there's already a response inside, leave a request. We'll see if we're right for each other.",
+          "title": "Your new normal begins with your surroundings",
+          "time": "10:05",
+          "date": "November 19",
+          "sender": "Lina Orlova · Business coach",
+          "forwardedFrom": "",
+          "photo": "spaces_98494f53d96708",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-delivery-r4-1",
+          "text": "Practice your money capacity. Take a notebook and answer honestly, without trying to spell it right.\n\n1️⃣ What monthly income feels normal to you right now?\n2️⃣ At what amount do you start thinking, “What have I done to deserve this much?”\n3️⃣ What would the version of you who earns that amount look like?\n\nWrite down the first sensation in your body and the thought that came next. Don't explain it to the market, niche or seasonality. Today, we're looking at internal permission to take more.\n\nAt the club, share your A-point and one action from a new version of yourself, and in the evening, we'll see where you're holding the old ceiling.",
+          "title": "How much money do you feel comfortable calling?",
+          "time": "10:08",
+          "date": "21 November",
+          "sender": "Lina Orlova · Business coach",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-delivery-r4-2",
+          "text": "“I don’t know how different I am from others” is the most common request in personal interviews.\n\nYour uniqueness is already there. It's in your experience, your choices, your values and what you think is too ordinary to talk about.\n\nOn Thursday at 19:00 we will get these meanings and collect from them a personal brand\n\nPrepare three different stories and answer the question: What kind of transformation do people have with you?\n\nI'm going to take some of the participants in a live review, leave questions at the club, and all the participants in the mentorship will receive the recording.",
+          "title": " ☕️ ️ Identity unpacking: broadcast on Thursday",
+          "time": "10:11",
+          "date": "23 November",
+          "sender": "Lina Orlova · Business coach",
+          "forwardedFrom": "",
+          "photo": "message_lina_slow_morning",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "astra-product",
+      "kind": "group",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "The Rings of Power · Work chat",
+      "name": "Scenario division",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": true,
+      "muted": false,
+      "unread": 7,
+      "order": 1795430100000,
+      "messages": [
+        {
+          "id": "scenario-world-astra-product-r4-0",
+          "text": "Colleagues, please send me your comments on the lore, and Vasya has been removed from script coordination.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-1",
+          "text": "He sent me the size of the elven doors yesterday.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-product-r4-2",
+          "text": "On the plank, again, he said that Tolkien didn't have that.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Danil Kozlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-3",
+          "text": "So he's a consultant on Tolkien.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-product-r4-4",
+          "text": "We need options on how to shoot a scene, not another list on why it shouldn't be shot, and he stays in touch at the door.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-5",
+          "text": "I got it. I'll take it from time to time. I'm in Isildur, the rings aren't ready yet.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-6",
+          "text": "And tell me how many years Durin and I haven't seen each other. It's one trip for me, half his life. There were two versions on the reading.",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Robert Aramayo",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-7",
+          "text": "We leave twenty years. There's a figure in the scene, and we play by it.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-8",
+          "text": "The blacksmith needs an answer before noon. Is the scenery going for two jobs or one?",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-product-r4-9",
+          "text": "Halbrand is still working near Celebrimbor.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-10",
+          "text": "Then send me the actual scene, please. He's still explaining to me what alloy is.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Charles Edwards",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "office-help",
+      "kind": "group",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "The Rings of Power · Work chat",
+      "name": "Installation and PR",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795431180000,
+      "messages": [
+        {
+          "id": "scenario-world-office-help-r4-0",
+          "text": "So the question came up on the title of \"Mordor.\" Are we really showing you how one name is erased and another comes up? Is this the final graph?",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Sofia Morozova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-1",
+          "text": "Yeah, the last match, no map, right on top of the frame.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Danil Kozlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-2",
+          "text": "After the eruption and the sight of the volcano?",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-help-r4-3",
+          "text": "Let's leave it. We need to clearly fix the new name of the region.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-4",
+          "text": "All right. The cloud of ash then needs an answer: it goes right through Galadriel, and in the next scene, it's only mud.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Danil Kozlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-5",
+          "text": "There's no extras on the parts, like in the makeup tests.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-6",
+          "text": "That's why I was asking about the temperature of the cloud, and she's got a whole suit, too, and we didn't even burn the edges.",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-help-r4-7",
+          "text": "There's no reshoot. We're holding on to the footage.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-8",
+          "text": "The other thing you need to do for the interview is to have an orc with his family, and why does he doubt whether he should go to war if the unit continues to burn down the settlements?",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Sofia Morozova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-9",
+          "text": "To him, his home and his family are more important than his orders, to show that not all Orcs are equally willing to fight.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-10",
+          "text": "I get it. Then I'm writing about his personal motive, and the general phrase \"they just want to be left alone\" should be avoided.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Sofia Morozova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-11",
+          "text": "So, please drop the final text, and it's going to be cut into a short clip, and it's going to be very easy to lose context.",
+          "title": "",
+          "time": "10:38",
+          "date": "",
+          "sender": "Danil Kozlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-12",
+          "text": "And put a current shot of Disa in the press folder, and it's still a sample without the latest makeup.",
+          "title": "",
+          "time": "10:41",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-help-r4-13",
+          "text": "Another question from the interview is, in the document, one block is the color of the actors' skin, the haircuts of elves and Disa's beard.",
+          "title": "",
+          "time": "10:44",
+          "date": "",
+          "sender": "Sofia Morozova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-14",
+          "text": "No, we're not revising the casting, hair and make-up is the art department's decision.",
+          "title": "",
+          "time": "10:47",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-15",
+          "text": "Then remove my department from the casting response, please, I was matching wigs and makeup, not casting.",
+          "title": "",
+          "time": "10:50",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-help-r4-16",
+          "text": "I'll send the image block here, I'll send the casting separately to the producer.",
+          "title": "",
+          "time": "10:53",
+          "date": "",
+          "sender": "Sofia Morozova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "office-kitchen",
+      "kind": "group",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "The Rings of Power · Work chat",
+      "name": "Makeup and extras",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795430640000,
+      "messages": [
+        {
+          "id": "scenario-world-office-kitchen-r4-0",
+          "text": "Grim, on the elven extras: are the short haircuts finally approved?",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-1",
+          "text": "No one should have long hair.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-2",
+          "text": "Do I have to cut the scotch between the scenes?",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Ismael Cruz Cordoba",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-3",
+          "text": "Yeah, the picture's on continuity first, and check your ears before you go out, but the extras don't read like elves at all.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-4",
+          "text": "We don't put hair on the general plan later, do we? So I don't have to keep a reserve for it.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Danil Kozlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-5",
+          "text": "That's right. There's no agreed-upon hair work.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-6",
+          "text": "Did dise have a beard on the test or not? The character sheet says \"barely noticeable.\"",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-7",
+          "text": "They left thin hairs on the sides, and you can see on the portrait sample, there's almost none on the middle plane.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-8",
+          "text": "We leave the approved makeup, we don't return the full beard.",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-9",
+          "text": "Then you need the final color-corrected shot, otherwise you write one thing in the description, and the viewer sees another.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-10",
+          "text": "Do you have any fresh photos of the suits on the mokhnopods? Yesterday there were branches on the hair, today there are more berries and dry grass.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Danil Kozlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-11",
+          "text": "Today's final version, just seal it all down to the cart scene, two people fall apart after each take.",
+          "title": "",
+          "time": "10:38",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-12",
+          "text": "What time is my fight scene? I've been in makeup since seven.",
+          "title": "",
+          "time": "10:41",
+          "date": "",
+          "sender": "Ismael Cruz Cordoba",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-13",
+          "text": "Now they're fixing the cart, and it's getting pulled back by the wheel.",
+          "title": "",
+          "time": "10:44",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "astra-research",
+      "kind": "group",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "The Rings of Power · Work chat",
+      "name": "LOR consultation",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795430280000,
+      "messages": [
+        {
+          "id": "scenario-world-astra-research-r4-0",
+          "text": "I need a short reference for the director: where Galadriel jumps from the ship and how long it is from there to the shore.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-1",
+          "text": "We've already calculated that distance on the map. It's not a few hours of swimming.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-research-r4-2",
+          "text": "We care about her refusal to return to Valinor.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-3",
+          "text": "I can play that the decision is impulsive, but does she have a plan after the jump?",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "morphidd clark",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-4",
+          "text": "Not until she meets the raft. She counts on herself.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-5",
+          "text": "Then I'm removing the shore from the production plan, and I've got it from the early version.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-research-r4-6",
+          "text": "We're leaving a song about no one walking alone in front of a scene where Nori's family is put at the end of a caravan?",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Danil Kozlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-7",
+          "text": "It's a tradition for the community, and it's a punishment for her family.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-8",
+          "text": "He's just a father with a leg injury, and they know he can't go at that pace.",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Danil Kozlov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-9",
+          "text": "That's the pressure on Nori, if the community waits for them, we'll lose our bets.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Pavel Novikov",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-10",
+          "text": "In the reference, then, we don't write, \"They never leave their own,\" which is still in the description for artists.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-research-r4-11",
+          "text": "I left the nomadic community and the strict rules of transition.",
+          "title": "",
+          "time": "10:38",
+          "date": "",
+          "sender": "Alice Kim",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "example-folder-astra-team-0-0",
+      "kind": "channel",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "The Rings of Power · Work chat",
+      "name": "Advertisements from the set",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": false,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795428660000,
+      "messages": [
+        {
+          "id": "scenario-world-example-folder-astra-team-0-0-r4-0",
+          "text": "Tomorrow's 06:30, first shot at 08:00, first shoot the blacksmith, after lunch - extra Eregion.\n\nArt department: by 12:00, bring both rings to the set. Grimu - photo of Disa's beard after the last approval. Long wigs for the elven extras in the application, approved short version.",
+          "title": "Calling list · changes",
+          "time": "10:05",
+          "date": "November 19",
+          "sender": "The Rings of Power · Work chat",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-example-folder-astra-team-0-0-r4-1",
+          "text": "At 14:00, we're taking down Galadriel's release on a small playground, and we need Morfidd, Robert, the director and prop.\n\nThe kiss stays in the scene, the handover of the pin is filmed in a separate insert, please bring the work lock to check the action before the main take.",
+          "title": "Episode 7 - Rehearsal",
+          "time": "10:08",
+          "date": "21 November",
+          "sender": "The Rings of Power · Work chat",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-example-folder-astra-team-0-0-r4-2",
+          "text": "At 17:30 we watch episodes with the eruption and the transition of the Southern lands to Mordor.\n\nDepartments to check in advance: degree of burns and contaminated suits, continuity of ash, final credit with the name of the region, send notes with timecodes until 16:00.",
+          "title": "View assembly",
+          "time": "10:11",
+          "date": "23 November",
+          "sender": "The Rings of Power · Work chat",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "creator-sketches",
+      "kind": "group",
+      "context": "creator",
+      "spaceId": "creator-studio",
+      "spaceName": "One More Chapter",
+      "name": "Book chat",
+      "artwork": "spaces_b3f318ca30489d",
+      "tint": "#9a6787",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 2,
+      "order": 1795429200000,
+      "messages": [
+        {
+          "id": "scenario-world-creator-sketches-r2-0",
+          "text": "I went to the bookstore just to look at it. I looked at four books. They're home now.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Polina Sergeev",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-1",
+          "text": "Buying books and reading books are two different hobbies for me. The first one is somehow more regular.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-2",
+          "text": "I call it the library of opportunity. It looks at me very convincingly from the shelf.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-3",
+          "text": "He made a rule: one read, one read, one new, and a week later he started reading booklets.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Kirill Andreyev",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-4",
+          "text": "Okay, I'm at least reading a chapter today, not a review of the book, the book itself.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Polina Sergeev",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-5",
+          "text": "I also close the application with the reading list and open the text  😅 ",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        }
+      ],
+      "contextTint": "#d69cc5"
+    },
+    {
+      "id": "club-books",
+      "kind": "group",
+      "context": "creator",
+      "spaceId": "creator-studio",
+      "spaceName": "One More Chapter",
+      "name": "Reading \"Piranesi\"",
+      "artwork": "spaces_b3f318ca30489d",
+      "tint": "#9a6787",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-club-books-r2-0",
+          "text": "I was at the beginning of Piranesi, and I tried to memorize everything, and then I decided to just go get the lyrics.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-club-books-r2-1",
+          "text": "The atmosphere is more important than trying to draw the right diagram right away.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Kirill Andreyev",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-club-books-r2-2",
+          "text": "Good thing I did. I already pulled out my notebook and almost turned reading into a work project.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-club-books-r2-3",
+          "text": "No spoilers: you don't understand everything from chapter one. That's the fun.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Polina Sergeev",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-club-books-r2-4",
+          "text": "I'm not even putting a cursor in the finale yet.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#d69cc5"
+    },
+    {
+      "id": "book-exchange",
+      "kind": "group",
+      "context": "creator",
+      "spaceId": "creator-studio",
+      "spaceName": "One More Chapter",
+      "name": "Book exchange",
+      "artwork": "spaces_b3f318ca30489d",
+      "tint": "#9a6787",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-book-exchange-r2-0",
+          "text": "I'll give you \"Monday begins on Saturday,\" paper. Good condition, check bookmarks are gone.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Kirill Andreyev",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-exchange-r2-1",
+          "text": "I'll pick it up at a meeting! I can bring the Piranesi if anyone needs a paper copy.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Lina Orlova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-book-exchange-r2-2",
+          "text": "I'm ready to wait, I don't want to buy the third version of one book.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Eva Smirnova",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-exchange-r2-3",
+          "text": "We've got a queue, we've got books, we don't leave people on bail.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Polina Sergeev",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-exchange-r2-4",
+          "text": "Great. I'll bring it on Sunday, and a bigger package, just in case.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Kirill Andreyev",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#d69cc5"
+    },
+    {
+      "id": "book-announcements",
+      "kind": "channel",
+      "context": "creator",
+      "spaceId": "creator-studio",
+      "spaceName": "One More Chapter",
+      "name": "Club announcements",
+      "artwork": "spaces_b3f318ca30489d",
+      "tint": "#9a6787",
+      "visibleAtStart": true,
+      "canWrite": false,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795428660000,
+      "messages": [
+        {
+          "id": "scenario-world-book-announcements-r2-0",
+          "text": "We're reading Susanna Clarke's novel, and you can go at your own pace, because there's a separate theme in the band without spoilers.\n\nYou don't have to buy a new edition. The library is also considered a bookstore with a good return system.",
+          "title": "Book of the Month - Piranesi",
+          "time": "10:05",
+          "date": "November 19",
+          "sender": "One More Chapter",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-announcements-r2-1",
+          "text": "At 17:00, we're going to discuss the book of the month, and if you haven't finished reading it, you can come and listen to the spoiler warning before the discussion, not after.\n\nQuestions and participation are noted in the theme “To the meeting”.",
+          "title": "Meet me on Sunday",
+          "time": "10:08",
+          "date": "21 November",
+          "sender": "One More Chapter",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-announcements-r2-2",
+          "text": "We've set up a separate book-sharing group, write your name, city, and state, and arrange your home addresses in person.\n\nYou can bring a book to a meeting. You can only carry one, which is an optional but beautiful goal.",
+          "title": "Exchange of paper books",
+          "time": "10:11",
+          "date": "23 November",
+          "sender": "One More Chapter",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#d69cc5"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-artem",
+      "publisher": "artem",
+      "space": false,
+      "context": "personal",
+      "image": "identity_lake",
+      "time": "25 minutes ago",
+      "text": "Morning by the water, no plans or notifications.",
+      "seen": false
+    },
+    {
+      "id": "story-anna",
+      "publisher": "anna",
+      "space": false,
+      "context": "personal",
+      "image": "feed_d0d8a3af212241dbdc6d",
+      "time": "1 hour ago",
+      "text": "The perfect company for the evening  📖 ",
+      "seen": false
+    },
+    {
+      "id": "story-sofia",
+      "publisher": "sofia",
+      "space": false,
+      "context": "astra",
+      "image": "identity_workspace",
+      "time": "40 minutes ago",
+      "text": "We're preparing a demo of the new version, today at 15:00.",
+      "seen": false
+    },
+    {
+      "id": "story-max",
+      "publisher": "max",
+      "space": false,
+      "context": "personal",
+      "image": "feed_7a774783a8646b899994",
+      "time": "2 hours ago",
+      "text": "I think we found a route for the weekend.",
+      "seen": true
+    },
+    {
+      "id": "story-ivan",
+      "publisher": "ivan",
+      "space": false,
+      "context": "north",
+      "image": "identity_workspace",
+      "time": "1 hour ago",
+      "text": "We agreed on a concept. A small win for the team.",
+      "seen": false
+    },
+    {
+      "id": "story-eva",
+      "publisher": "eva",
+      "space": false,
+      "context": "creator",
+      "image": "feed_e35387073ed48b8ab001",
+      "time": "30 minutes ago",
+      "text": "Collecting a new story for the channel.",
+      "seen": false
+    },
+    {
+      "id": "story-maria",
+      "publisher": "maria",
+      "space": false,
+      "context": "personal",
+      "image": "identity_career_trail_cover",
+      "time": "15 minutes ago",
+      "text": "Long walk and no work notices  ✨ ",
+      "seen": false
+    },
+    {
+      "id": "story-alisa",
+      "publisher": "alisa",
+      "space": false,
+      "context": "astra",
+      "image": "feed_d0d8a3af212241dbdc6d",
+      "time": "15 minutes ago",
+      "text": "We're reading the results. We'll show the team tomorrow.",
+      "seen": false
+    },
+    {
+      "id": "story-polina",
+      "publisher": "polina",
+      "space": false,
+      "context": "creator",
+      "image": "feed_7a774783a8646b899994",
+      "time": "15 minutes ago",
+      "text": "Looking for Colors for a New Series of Illustrations",
+      "seen": false
+    },
+    {
+      "id": "context-story-design",
+      "publisher": "design",
+      "space": true,
+      "context": "personal",
+      "image": "spaces_telegram_mark",
+      "time": "Today",
+      "text": "Application news, help and conversations with other users",
+      "seen": false
+    },
+    {
+      "id": "context-story-personal",
+      "publisher": "personal",
+      "space": true,
+      "context": "personal",
+      "image": "spaces_98494f53d96708",
+      "time": "Today",
+      "text": "Mindset, personal branding and coffee at Patriarch's Ponds",
+      "seen": false
+    },
+    {
+      "id": "context-story-astra-team",
+      "publisher": "astra-team",
+      "space": true,
+      "context": "astra",
+      "image": "spaces_2009f825b24196",
+      "time": "Today",
+      "text": "Film crew · seasons 1–2",
+      "seen": false
+    },
+    {
+      "id": "context-story-creator-studio",
+      "publisher": "creator-studio",
+      "space": true,
+      "context": "creator",
+      "image": "spaces_b3f318ca30489d",
+      "time": "Today",
+      "text": "Book Club · Read, discuss and exchange",
+      "seen": false
+    }
+  ],
+  "contacts": {
+    "artem": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Direct"
+        }
+      ],
+      "online": true
+    },
+    "anna": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Direct"
+        }
+      ],
+      "online": false
+    },
+    "max": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Direct"
+        }
+      ],
+      "online": false
+    },
+    "maria": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Direct"
+        }
+      ],
+      "online": true
+    },
+    "sofia": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Colleagues"
+        }
+      ],
+      "online": true
+    },
+    "danil": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Colleagues"
+        }
+      ],
+      "online": false
+    },
+    "ivan": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Colleagues"
+        }
+      ],
+      "online": true
+    },
+    "eva": {
+      "tags": [
+        {
+          "id": "tag_3",
+          "label": "Creativity"
+        }
+      ],
+      "online": true
+    },
+    "kirill": {
+      "tags": [
+        {
+          "id": "tag_3",
+          "label": "Creativity"
+        }
+      ],
+      "online": false
+    },
+    "olga": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Direct"
+        }
+      ],
+      "online": false
+    },
+    "nikita": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Direct"
+        }
+      ],
+      "online": true
+    },
+    "alisa": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Colleagues"
+        }
+      ],
+      "online": false
+    },
+    "pavel": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Colleagues"
+        }
+      ],
+      "online": true
+    },
+    "daria": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Colleagues"
+        }
+      ],
+      "online": false
+    },
+    "roman": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Colleagues"
+        }
+      ],
+      "online": false
+    },
+    "polina": {
+      "tags": [
+        {
+          "id": "tag_3",
+          "label": "Creativity"
+        }
+      ],
+      "online": true
+    },
+    "rop-galadriel": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Film crew"
+        }
+      ],
+      "online": true
+    },
+    "rop-sauron": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Film crew"
+        }
+      ],
+      "online": true
+    },
+    "rop-elrond": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Film crew"
+        }
+      ],
+      "online": true
+    },
+    "rop-celebrimbor": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Film crew"
+        }
+      ],
+      "online": true
+    },
+    "rop-arondir": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Film crew"
+        }
+      ],
+      "online": true
+    }
+  }
+}

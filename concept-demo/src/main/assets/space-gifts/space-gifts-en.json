@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "sourceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "products": [
+    {
+      "id": "heart-locket",
+      "authorId": "design",
+      "author": "Telegram",
+      "name": "Heart Locket",
+      "caption": "A little love in one gift",
+      "limited": false,
+      "supply": 0,
+      "issued": 0,
+      "stars": 0,
+      "art": "gift_heart",
+      "tint": "#bf96ba"
+    },
+    {
+      "id": "eternal-rose",
+      "authorId": "design",
+      "author": "Telegram",
+      "name": "Eternal Rose",
+      "caption": "The flower that will stay with you",
+      "limited": false,
+      "supply": 0,
+      "issued": 0,
+      "stars": 0,
+      "art": "gift_rose",
+      "tint": "#a0c5a6"
+    },
+    {
+      "id": "toy-bear",
+      "authorId": "design",
+      "author": "Telegram",
+      "name": "Toy Bear",
+      "caption": "Warm attention",
+      "limited": false,
+      "supply": 0,
+      "issued": 0,
+      "stars": 0,
+      "art": "gift_bear",
+      "tint": "#8cbfbc"
+    },
+    {
+      "id": "diamond-ring",
+      "authorId": "design",
+      "author": "Telegram",
+      "name": "Diamond Ring",
+      "caption": "For a special occasion",
+      "limited": false,
+      "supply": 0,
+      "issued": 0,
+      "stars": 0,
+      "art": "gift_ring",
+      "tint": "#c3a5b0"
+    },
+    {
+      "id": "legends-throne",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "Bans Are Coming",
+      "caption": "Game of Thrones. Airplane mode.",
+      "limited": true,
+      "supply": 300,
+      "issued": 4,
+      "stars": 250,
+      "art": "gift_legends_throne"
+    },
+    {
+      "id": "legends-neo",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "There’s a Way Out",
+      "caption": "You can leave the system. And the chat.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_neo"
+    },
+    {
+      "id": "legends-prometheus",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "Spark of Defiance",
+      "caption": "Brought the fire. The rest is up to you.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_prometheus"
+    },
+    {
+      "id": "legends-venetian",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "Working on my channels",
+      "caption": "Some channels need an on-site visit.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_venetian"
+    },
+    {
+      "id": "legends-north",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "Nothing Suspicious",
+      "caption": "Just a new profile picture. Why the looks?",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_north"
+    },
+    {
+      "id": "legends-shepherd",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "Divinely Reserved",
+      "caption": "Please find another seat.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_shepherd"
+    },
+    {
+      "id": "growth-point",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "Growth Point",
+      "caption": "A golden key with a turquoise stone and a sprout is a symbol of opening opportunities.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_growth",
+      "tint": "#d8b76c"
+    },
+    {
+      "id": "balance",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "Balance",
+      "caption": "A crystal swan with golden accents is a symbol of inner balance.",
+      "limited": true,
+      "supply": 200,
+      "issued": 2,
+      "stars": 500,
+      "art": "gift_balance",
+      "tint": "#b3a1df"
+    },
+    {
+      "id": "patriki-coffee",
+      "authorId": "personal",
+      "author": "Lina Orlova · Business coach",
+      "name": "Coffee at Patriarch's Ponds",
+      "caption": "A gold-rimmed porcelain cup is for the conversations that start it all.",
+      "limited": true,
+      "supply": 500,
+      "issued": 1,
+      "stars": 150,
+      "art": "gift_coffee",
+      "tint": "#d6a370"
+    }
+  ],
+  "spaces": [
+    {
+      "id": "design",
+      "owned": [
+        {
+          "id": "gift-example-space-design-legends-throne",
+          "designId": "legends-throne",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 3,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-design-0",
+          "designId": "eternal-rose",
+          "sender": "Sofia",
+          "anonymous": false,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-design-1",
+          "designId": "toy-bear",
+          "sender": "Artem",
+          "anonymous": false,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-design-2",
+          "designId": "diamond-ring",
+          "sender": "",
+          "anonymous": true,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        }
+      ],
+      "initialAvatar": "gift-example-space-design-legends-throne",
+      "initialName": ""
+    },
+    {
+      "id": "personal",
+      "owned": [
+        {
+          "id": "gift-example-space-personal-legends-throne",
+          "designId": "legends-throne",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-neo",
+          "designId": "legends-neo",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-prometheus",
+          "designId": "legends-prometheus",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-venetian",
+          "designId": "legends-venetian",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-north",
+          "designId": "legends-north",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-shepherd",
+          "designId": "legends-shepherd",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-growth-point",
+          "designId": "growth-point",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-balance",
+          "designId": "balance",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-patriki-coffee",
+          "designId": "patriki-coffee",
+          "sender": "Lina Orlova · Business coach",
+          "anonymous": false,
+          "serial": 1,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-0",
+          "designId": "eternal-rose",
+          "sender": "Sofia",
+          "anonymous": false,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-1",
+          "designId": "toy-bear",
+          "sender": "Artem",
+          "anonymous": false,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-2",
+          "designId": "diamond-ring",
+          "sender": "",
+          "anonymous": true,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        }
+      ],
+      "initialAvatar": "gift-example-space-personal-legends-throne",
+      "initialName": ""
+    },
+    {
+      "id": "astra-team",
+      "owned": [],
+      "initialAvatar": "",
+      "initialName": ""
+    },
+    {
+      "id": "creator-studio",
+      "owned": [],
+      "initialAvatar": "",
+      "initialName": ""
+    }
+  ],
+  "collectionSourceCommit": "a1c7e633dab9e24b825942a265e51cd218ff815c",
+  "collections": [
+    {
+      "id": "legends",
+      "spaceId": "personal",
+      "name": "Legends",
+      "releaseIds": [
+        "legends-throne",
+        "legends-neo",
+        "legends-prometheus",
+        "legends-venetian",
+        "legends-north",
+        "legends-shepherd"
+      ]
+    },
+    {
+      "id": "symbols-of-growth",
+      "spaceId": "personal",
+      "name": "Symbols of Growth",
+      "releaseIds": [
+        "growth-point",
+        "balance",
+        "patriki-coffee"
+      ]
+    }
+  ]
+}

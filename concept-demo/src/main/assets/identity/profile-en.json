@@ -1,0 +1,1646 @@
+{
+  "referenceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "language": "en",
+  "profiles": [
+    {
+      "id": "personal",
+      "owned": true,
+      "subprofile": false,
+      "identityLabel": "Main",
+      "name": "Lina Orlova",
+      "username": "lina_orlova",
+      "occupation": "Business coach · personal brand mentor",
+      "bio": "Self-Development · Thinking · Personal Brand\nHelp me choose my new normal",
+      "about": "Hi! I'm Lina, I'm 19, developing a personal brand and helping girls show up, find their uniqueness and get out of the \"I'm not ready yet\" scenario.\n\nI share my thinking practices, my observations about money capacity and my lifestyle, and I believe that growth begins with the inner permission to choose more and with the people we surround ourselves with.",
+      "city": "Moscow",
+      "status": "",
+      "emojiStatus": "",
+      "tint": "",
+      "photo": "avatar_lina",
+      "nameGift": "gift_ring",
+      "avatarGift": "gift_legends_throne",
+      "nameGiftId": "gift-example-profile-lina-2",
+      "avatarGiftId": "gift-example-profile-personal-legends-throne",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com/na-million",
+      "interests": [
+        "Self-development",
+        "psychology",
+        "entrepreneurship",
+        "personal brand",
+        "travel"
+      ],
+      "skills": [
+        "Personal brand",
+        "coaching",
+        "Identity unpacking",
+        "Public interventions"
+      ],
+      "experience": [
+        {
+          "title": "Business coach and mentor",
+          "company": "Personal Brand · Lina Orlova",
+          "period": "2025"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "personal",
+        "design"
+      ],
+      "contextIds": [],
+      "savedContact": false,
+      "headerTint": "#99d6e8"
+    },
+    {
+      "id": "astra",
+      "owned": true,
+      "subprofile": true,
+      "identityLabel": "Filming",
+      "name": "Lina O.",
+      "username": "lina_orlova",
+      "occupation": "Production designer",
+      "bio": "Decorations, props and preparation of film sets.",
+      "about": "",
+      "city": "St. Petersburg",
+      "status": "",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "identity_lina_production_designer",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": false,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "research",
+        "digital products"
+      ],
+      "skills": [
+        "Product design",
+        "Research",
+        "Prototyping"
+      ],
+      "experience": [
+        {
+          "title": "Leading product designer",
+          "company": "The Rings of Power · Work chat",
+          "period": "Since 2024"
+        }
+      ],
+      "openToWork": true,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [],
+      "savedContact": false,
+      "headerTint": "#b69af2"
+    },
+    {
+      "id": "creator",
+      "owned": true,
+      "subprofile": true,
+      "identityLabel": "Book club",
+      "name": "Lina",
+      "username": "lina_orlova",
+      "occupation": "Book club member",
+      "bio": "One more chapter and sleep. I promise it's the third hour.",
+      "about": "",
+      "city": "St. Petersburg",
+      "status": "",
+      "emojiStatus": "",
+      "tint": "purple",
+      "photo": "identity_lina_book_club",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": false,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "research",
+        "digital products"
+      ],
+      "skills": [
+        "Product design",
+        "Research",
+        "Prototyping"
+      ],
+      "experience": [
+        {
+          "title": "Author · Design and travel",
+          "company": "Personal blog",
+          "period": "Since 2024"
+        }
+      ],
+      "openToWork": true,
+      "spaceIds": [
+        "creator-studio"
+      ],
+      "contextIds": [],
+      "savedContact": false,
+      "headerTint": "#d69cc5"
+    },
+    {
+      "id": "artem",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Artem Sokolov",
+      "username": "artem_demo",
+      "occupation": "UX/UI designer",
+      "bio": "UX/UI designer",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "purple",
+      "photo": "home_avatar_artem",
+      "nameGift": "gift_legends_throne",
+      "avatarGift": "",
+      "nameGiftId": "gift-example-artem-legends-throne",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "UX/UI designer",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "design"
+      ],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "anna",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Anna Belova",
+      "username": "anna_demo",
+      "occupation": "Friends · St. Petersburg",
+      "bio": "Friends · St. Petersburg",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "5 minutes ago",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_anna",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Friends · St. Petersburg",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "personal",
+        "design"
+      ],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "max",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Maxim Volkov",
+      "username": "max_demo",
+      "occupation": "Travels · Photographer",
+      "bio": "Travels · Photographer",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "recently",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "identity_avatar_max",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Travels · Photographer",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "design"
+      ],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "maria",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Maria Lebedeva",
+      "username": "maria_demo",
+      "occupation": "Design community",
+      "bio": "Design community",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "purple",
+      "photo": "identity_avatar_maria",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Design community",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "personal"
+      ],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "sofia",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Sofia Morozova",
+      "username": "sofia_demo",
+      "occupation": "PR and communication",
+      "bio": "PR and Communications: The Ring of Power, Seasons 1-2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "St. Petersburg",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "identity_avatar_sofia",
+      "nameGift": "",
+      "avatarGift": "gift_heart",
+      "nameGiftId": "",
+      "avatarGiftId": "gift-example-profile-sofia-1",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "PR and communication",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "danil",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Danil Kozlov",
+      "username": "danil_demo",
+      "occupation": "VFX and post-production",
+      "bio": "VFX and post-production, The Ring of Power, seasons 1-2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "St. Petersburg",
+      "status": "It was 12 minutes ago",
+      "emojiStatus": "",
+      "tint": "purple",
+      "photo": "identity_avatar_danil",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "VFX and post-production",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "ivan",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Ivan Pavlov",
+      "username": "ivan_demo",
+      "occupation": "Book club member",
+      "bio": "Reading, discussing, exchanging books",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_ivan",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "North Studio · Art Director",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "creator-studio"
+      ],
+      "contextIds": [
+        "creator"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "eva",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Eva Smirnova",
+      "username": "eva_demo",
+      "occupation": "Editor · Design and Products",
+      "bio": "Editor · Design and Products",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_eva",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Editor · Design and Products",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "creator-studio",
+        "personal",
+        "design"
+      ],
+      "contextIds": [
+        "creator"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "kirill",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Kirill Andreyev",
+      "username": "kirill_demo",
+      "occupation": "Video and photo",
+      "bio": "Video and photo",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "recently",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "identity_avatar_kirill",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Video and photo",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "creator-studio"
+      ],
+      "contextIds": [
+        "creator"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "olga",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Olga Mironova",
+      "username": "olga_demo",
+      "occupation": "Editor · Books and Films",
+      "bio": "Editor · Books and Films",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "It was 20 minutes ago",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_olga",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Friends · St. Petersburg",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "nikita",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Nikita Zaitsev",
+      "username": "nikita_demo",
+      "occupation": "Friend · Music and bicycles",
+      "bio": "Friend · Music and bicycles",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_nikita",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Friends · St. Petersburg",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "alisa",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Alice Kim",
+      "username": "alisa_demo",
+      "occupation": "Screenwriter",
+      "bio": "Writer: The Ring of Power, Seasons 1-2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "St. Petersburg",
+      "status": "It was 8 minutes ago",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_alisa",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Screenwriter",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "pavel",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Pavel Novikov",
+      "username": "pavel_demo",
+      "occupation": "Showrunner",
+      "bio": "Showrunner, The Ring of Power, Seasons 1-2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "St. Petersburg",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_pavel",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Showrunner",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "daria",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Daria Sokolova",
+      "username": "daria_demo",
+      "occupation": "North Studio - Designer",
+      "bio": "North Studio - Designer",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "recently",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_daria",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Friends · St. Petersburg",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [],
+      "contextIds": [
+        "north"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "roman",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Roman Ilyin",
+      "username": "roman_demo",
+      "occupation": "North Studio - Strategy",
+      "bio": "North Studio - Strategy",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "15 minutes ago",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_roman",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Friends · St. Petersburg",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [],
+      "contextIds": [
+        "north"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "polina",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Polina Sergeev",
+      "username": "polina_demo",
+      "occupation": "Illustrator · Creative Workshop",
+      "bio": "Illustrator · Creative Workshop",
+      "about": "Here are my projects, thoughts and people with whom it is interesting to do new things.",
+      "city": "St. Petersburg",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_polina",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Design",
+        "projects",
+        "travel"
+      ],
+      "skills": [
+        "Design",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Friends · St. Petersburg",
+          "company": "Projects and cooperation",
+          "period": "Now"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "creator-studio"
+      ],
+      "contextIds": [
+        "creator"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-galadriel",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "morphidd clark",
+      "username": "",
+      "occupation": "Galadriel Actress",
+      "bio": "Galadriel Actress, The Ring of Power, Seasons 1-2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Galadriel Actress",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-sauron",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Charlie Vickers",
+      "username": "",
+      "occupation": "Sauron/Halbrand · Actor",
+      "bio": "Sauron/Halbrand · Actor, The Ring of Power, Seasons 1-2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Sauron/Halbrand · Actor",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-elrond",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Robert Aramayo",
+      "username": "",
+      "occupation": "Elrond - actor",
+      "bio": "Elrond · Actor: The Ring of Power, Seasons 1-2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Elrond - actor",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-celebrimbor",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Charles Edwards",
+      "username": "",
+      "occupation": "Celebrimbor · Actor",
+      "bio": "Celebrimbor · Actor. The Rings of Power, seasons 1–2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Celebrimbor · Actor",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-arondir",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Ismael Cruz Cordoba",
+      "username": "",
+      "occupation": "Arondir - actor",
+      "bio": "Arondir · Actor: The Ring of Power, Seasons 1-2.",
+      "about": "Working questions on filming, rehearsals and scene preparation.",
+      "city": "",
+      "status": "online",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Cinema",
+        "books",
+        "theater"
+      ],
+      "skills": [
+        "Filmmaking",
+        "Teamwork"
+      ],
+      "experience": [
+        {
+          "title": "Arondir - actor",
+          "company": "\"Rings of Power\"",
+          "period": "Seasons 1-2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    }
+  ],
+  "spaces": [
+    {
+      "id": "personal",
+      "title": "Lina Orlova · Business coach",
+      "description": "Mindset, personal branding and coffee at Patriarch's Ponds",
+      "image": "space_lina",
+      "tint": "pink",
+      "public": true
+    },
+    {
+      "id": "design",
+      "title": "Telegram",
+      "description": "Application news, help and conversations with other users",
+      "image": "",
+      "tint": "purple",
+      "public": true
+    },
+    {
+      "id": "astra-team",
+      "title": "The Rings of Power · Work chat",
+      "description": "Film crew · seasons 1–2",
+      "image": "identity_rings_film_set",
+      "tint": "blue",
+      "public": false
+    },
+    {
+      "id": "creator-studio",
+      "title": "One More Chapter",
+      "description": "Book Club · Read, discuss and exchange",
+      "image": "identity_one_more_chapter",
+      "tint": "pink",
+      "public": true
+    }
+  ],
+  "posts": [
+    {
+      "id": "lina-mountains",
+      "authorId": "personal",
+      "text": "A few more shots from the trip. This place is definitely on the \"come back\" list  🏔️ ️",
+      "time": "3 days ago",
+      "image": "identity_lake",
+      "audience": "public",
+      "likes": 256,
+      "comments": 1,
+      "liked": false
+    },
+    {
+      "id": "lina-design",
+      "authorId": "personal",
+      "text": "The most interesting ideas usually come when you close all the tabs and take a regular notebook, and I'll leave that here as a little reminder to myself.",
+      "time": "5 days ago",
+      "image": "identity_workspace",
+      "audience": "public",
+      "likes": 84,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "artem-trip",
+      "authorId": "artem",
+      "text": "Back from a short trip to Karelia, incredible scenery, silence and a complete reboot.",
+      "time": "Yesterday at 20:14",
+      "image": "identity_lake",
+      "audience": "public",
+      "likes": 378,
+      "comments": 1,
+      "liked": false
+    },
+    {
+      "id": "artem-tools",
+      "authorId": "artem",
+      "text": "I've collected a selection of useful services for designers, from looking for references to working with color. I left a link in my channel - it will be useful for both beginners and professionals.",
+      "time": "4 days ago",
+      "image": "identity_workspace",
+      "audience": "public",
+      "likes": 125,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-china",
+      "authorId": "artem",
+      "text": "5 Places to Visit in China\n\nThe Great Wall of China · Jinshanling\n\nZhangjiajie · Rock pillars in the clouds\n\nLijiang · Old Town and narrow streets\n\nXi'an · Terracotta Army\n\nChengdu · big pandas",
+      "time": "Today",
+      "image": "identity_china_landscape_art",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 3,
+      "liked": false
+    },
+    {
+      "id": "read-guide",
+      "authorId": "artem",
+      "text": "How to put a giraffe in the refrigerator\n\nCondition: The elephant is already in the fridge.\n\n1. Open the fridge\nStart with the door. The elephant stays inside.\n\n2. Get the elephant\nThis step is easy to skip if you forget the condition of the previous puzzle.\n\n3.Plant a giraffe\nNow it's the giraffe's turn.\n\n4. Close the door\nThere's no one coming to the beasts' meeting now.",
+      "time": "Today",
+      "image": "identity_giraffe_guide_cover_v2",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-lake-weekend",
+      "authorId": "artem",
+      "text": "On Saturday, the After Work Club decided to get out to the lake, and each had their own reason: change the picture, shoot or just be around.\n\nInstead of a long program, they took one walk, and they stopped when they wanted to, and they didn't worry that the next point on the route would be unchecked.\n\nIn the evening, we put together a small series of water, a cabin by the woods, light between the trees, different photos — one day.\n\nWe discuss the route of the next walk in the chat \"Photo Walks and Meetings\", and you can join without a camera.",
+      "time": "Today",
+      "image": "identity_lake",
+      "audience": "public",
+      "likes": 46,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-event",
+      "authorId": "polina",
+      "text": "Friday at Midnight\n\nDJ NORA · Vinyl and cocktails\n\n20 November 2026 · Friday · 21:00 GMT\n\nMidnight Bar · Moscow\n\nWarm lights, favorite records and dances until late at night.",
+      "time": "Today",
+      "image": "identity_friday_dj_night",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-focus",
+      "authorId": "personal",
+      "text": "A revolution without dancing is not worth it.\n\nV - \"V\" means Vendetta",
+      "time": "Today",
+      "image": "identity_thought_vendetta_dance_v2",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-dragons",
+      "authorId": "artem",
+      "text": "AGI: Is the current foundation sufficient?\n\nThe two research stakes are to develop the current framework – or to look for a different principle of learning.\n\nThe current foundation may be sufficient\n\nThe name of the loss function does not set a limit on what the system can learn.\n\nWhat is learned in predicting\nOthello-GPT, trained to continue the game, found an internal representation of the board's state, and the interference with it changed the predictions, and this is a narrow experiment, but it shows that prediction is compatible with restoring the hidden structure of the environment.\n\nThe model is not the whole system\nIn R1-Zero, verifiable reward training has enhanced reasoning without human-labeled decision chains; memory, search, and interaction with the environment provide additional directions, and the transformer can remain the computational basis of such a system.\n\nContinuation bet\nHypothesis: The development of current learning models and methods will be sufficient for sustainable adaptation, and the main risk is to mistake a set of individual achievements for a system that reliably transfers experience to new classes of tasks.\n\nWhat adds to interpretability\nIn Anthropic's study on internal workspace, interventions in certain perceptions changed the multi-step reasoning, which is evidence of a mechanism in the models studied, rather than evidence of general intelligence, and makes the question of acquired computational mechanisms the subject of experimentation.\n\nCondition of success\nThis bet will support reproducible mastering of new task families with limited experience, retention of skill, and adaptation to rule change. It's important to consider the entire budget: pre-training, retraining, computation, and human assistance.\n\nExpressiveness does not guarantee learning\n\nThe network can represent the desired algorithm, and learning can not find it with the available resources.\n\nThe price of generalization\nA high score depends on the ability of the system, on the experience gained, and on the volume of search, so it is important to measure the acquisition of a new skill: how much data, attempts, and clues are required for a change of task.\n\nWho chooses the next experience?\nTwo causal models can explain observations the same way, but predict different consequences of actions. The growth of an observational sample is not enough, so the agent has to choose a discriminating experiment, recognize the error, and revise the explanation.\n\nBetting on a change of method\nHypothesis: Sustainable learning by experience will require a different way of organizing learning: memory may retain useful knowledge, but its presence does not yet prove transferability of skills, and current limitations may be surmountable — a fundamental barrier has not yet been established.\n\nWhere there is disagreement\nEven expressive architecture does not provide an effective algorithm for learning, and the skeptical bet is that the current program will face a high cost of adaptation before a sustainable generalization is made, and that is a prediction of learning achievability, not a proof that AGI is not possible on transformers.\n\nData and architecture\nThe ambiguity of the observational causal model is the limitation of available information, not the proof that the transformer is incapable of presenting causes. The text corpus may contain descriptions of experiments; the agent may collect data from interventions; the reliability of this process and the cost of acquiring new knowledge are essential.\n\nHow to check this bet\nWe need new environments created after the learning process is fixed, with previously unknown rules and controlled changes. We need to compare the quality, number of interactions, computations and human interventions; we need to separately test the retention and transfer of the skill. This experiment is not the final test of AGI, but allows meaningful comparisons of approaches. If current methods continue to pass these tests, the grounds for requiring a change of principle will weaken.",
+      "time": "Today",
+      "image": "identity_agi_portrait",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 3,
+      "liked": false
+    }
+  ],
+  "gifts": [
+    {
+      "id": "gift-example-profile-personal-legends-throne",
+      "profileId": "personal",
+      "designId": "legends-throne",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-neo",
+      "profileId": "personal",
+      "designId": "legends-neo",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-prometheus",
+      "profileId": "personal",
+      "designId": "legends-prometheus",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-venetian",
+      "profileId": "personal",
+      "designId": "legends-venetian",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-north",
+      "profileId": "personal",
+      "designId": "legends-north",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-shepherd",
+      "profileId": "personal",
+      "designId": "legends-shepherd",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-artem-legends-throne",
+      "profileId": "artem",
+      "designId": "legends-throne",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-lina-0",
+      "profileId": "personal",
+      "title": "Eternal Rose",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_rose",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-lina-1",
+      "profileId": "personal",
+      "title": "Toy Bear",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_bear",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-lina-2",
+      "profileId": "personal",
+      "title": "Diamond Ring",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_ring",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-lina-3",
+      "profileId": "personal",
+      "title": "Heart Locket",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_heart",
+      "visible": false,
+      "onShowcase": false
+    },
+    {
+      "id": "gift-example-profile-artem-0",
+      "profileId": "artem",
+      "title": "Toy Bear",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_bear",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-artem-1",
+      "profileId": "artem",
+      "title": "Heart Locket",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_heart",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-sofia-0",
+      "profileId": "sofia",
+      "title": "Toy Bear",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_bear",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-sofia-1",
+      "profileId": "sofia",
+      "title": "Heart Locket",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_heart",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-artem-growth-point",
+      "profileId": "artem",
+      "title": "Growth Point",
+      "author": "Lina Orlova · Business coach",
+      "authorSpaceId": "personal",
+      "artwork": "gift_growth",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-lina-balance",
+      "profileId": "personal",
+      "title": "Balance",
+      "author": "Lina Orlova · Business coach",
+      "authorSpaceId": "personal",
+      "artwork": "gift_balance",
+      "visible": true,
+      "onShowcase": true
+    }
+  ]
+}

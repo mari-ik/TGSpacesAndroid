@@ -1,0 +1,1646 @@
+{
+  "referenceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "language": "ru",
+  "profiles": [
+    {
+      "id": "personal",
+      "owned": true,
+      "subprofile": false,
+      "identityLabel": "Основной",
+      "name": "Лина Орлова",
+      "username": "lina_orlova",
+      "occupation": "Бизнес-коуч · наставник по личному бренду",
+      "bio": "Саморазвитие · мышление · личный бренд\nПомогаю выбрать свою новую норму ✨",
+      "about": "Привет! Я Лина, мне 19. Развиваю личный бренд и помогаю девушкам проявляться, находить свою уникальность и выходить из сценария «я ещё не готова».\n\nДелюсь практиками работы с мышлением, наблюдениями о денежной ёмкости и своим образом жизни. Верю, что рост начинается с внутреннего разрешения выбирать большее и с людей, которыми мы себя окружаем.",
+      "city": "Москва",
+      "status": "",
+      "emojiStatus": "",
+      "tint": "",
+      "photo": "avatar_lina",
+      "nameGift": "gift_ring",
+      "avatarGift": "gift_legends_throne",
+      "nameGiftId": "gift-example-profile-lina-2",
+      "avatarGiftId": "gift-example-profile-personal-legends-throne",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com/na-million",
+      "interests": [
+        "Саморазвитие",
+        "психология",
+        "предпринимательство",
+        "личный бренд",
+        "путешествия"
+      ],
+      "skills": [
+        "Личный бренд",
+        "Коучинг",
+        "Распаковка личности",
+        "Публичные выступления"
+      ],
+      "experience": [
+        {
+          "title": "Бизнес-коуч и наставник",
+          "company": "Личный бренд · Лина Орлова",
+          "period": "С 2025"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "personal",
+        "design"
+      ],
+      "contextIds": [],
+      "savedContact": false,
+      "headerTint": "#99d6e8"
+    },
+    {
+      "id": "astra",
+      "owned": true,
+      "subprofile": true,
+      "identityLabel": "Съёмки",
+      "name": "Лина О.",
+      "username": "lina_orlova",
+      "occupation": "Художник-постановщик",
+      "bio": "Декорации, реквизит и подготовка съёмочных площадок.",
+      "about": "",
+      "city": "Санкт-Петербург",
+      "status": "",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "identity_lina_production_designer",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": false,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "исследования",
+        "цифровые продукты"
+      ],
+      "skills": [
+        "Продуктовый дизайн",
+        "Исследования",
+        "Прототипирование"
+      ],
+      "experience": [
+        {
+          "title": "Ведущий продуктовый дизайнер",
+          "company": "Кольца власти · рабочий чат",
+          "period": "С 2024 года"
+        }
+      ],
+      "openToWork": true,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [],
+      "savedContact": false,
+      "headerTint": "#b69af2"
+    },
+    {
+      "id": "creator",
+      "owned": true,
+      "subprofile": true,
+      "identityLabel": "Книжный клуб",
+      "name": "Lina",
+      "username": "lina_orlova",
+      "occupation": "Участница книжного клуба",
+      "bio": "Ещё одну главу — и спать. Обещаю это уже третий час.",
+      "about": "",
+      "city": "Санкт-Петербург",
+      "status": "",
+      "emojiStatus": "",
+      "tint": "purple",
+      "photo": "identity_lina_book_club",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": false,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "исследования",
+        "цифровые продукты"
+      ],
+      "skills": [
+        "Продуктовый дизайн",
+        "Исследования",
+        "Прототипирование"
+      ],
+      "experience": [
+        {
+          "title": "Автор · дизайн и путешествия",
+          "company": "Личный блог",
+          "period": "С 2024 года"
+        }
+      ],
+      "openToWork": true,
+      "spaceIds": [
+        "creator-studio"
+      ],
+      "contextIds": [],
+      "savedContact": false,
+      "headerTint": "#d69cc5"
+    },
+    {
+      "id": "artem",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Артём Соколов",
+      "username": "artem_demo",
+      "occupation": "UX/UI-дизайнер",
+      "bio": "UX/UI-дизайнер",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "purple",
+      "photo": "home_avatar_artem",
+      "nameGift": "gift_legends_throne",
+      "avatarGift": "",
+      "nameGiftId": "gift-example-artem-legends-throne",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "UX/UI-дизайнер",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "design"
+      ],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "anna",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Анна Белова",
+      "username": "anna_demo",
+      "occupation": "Друзья · Санкт-Петербург",
+      "bio": "Друзья · Санкт-Петербург",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "была 5 минут назад",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_anna",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "personal",
+        "design"
+      ],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "max",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Максим Волков",
+      "username": "max_demo",
+      "occupation": "Путешествия · фотограф",
+      "bio": "Путешествия · фотограф",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "был недавно",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "identity_avatar_max",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Путешествия · фотограф",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "design"
+      ],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "maria",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Мария Лебедева",
+      "username": "maria_demo",
+      "occupation": "Дизайн-сообщество",
+      "bio": "Дизайн-сообщество",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "purple",
+      "photo": "identity_avatar_maria",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Дизайн-сообщество",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "personal"
+      ],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "sofia",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "София Морозова",
+      "username": "sofia_demo",
+      "occupation": "PR и коммуникации",
+      "bio": "PR и коммуникации. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "Санкт-Петербург",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "identity_avatar_sofia",
+      "nameGift": "",
+      "avatarGift": "gift_heart",
+      "nameGiftId": "",
+      "avatarGiftId": "gift-example-profile-sofia-1",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "PR и коммуникации",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "danil",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Данил Козлов",
+      "username": "danil_demo",
+      "occupation": "VFX и постпродакшен",
+      "bio": "VFX и постпродакшен. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "Санкт-Петербург",
+      "status": "был 12 минут назад",
+      "emojiStatus": "",
+      "tint": "purple",
+      "photo": "identity_avatar_danil",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "VFX и постпродакшен",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "ivan",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Иван Павлов",
+      "username": "ivan_demo",
+      "occupation": "Участник книжного клуба",
+      "bio": "Читаю, обсуждаю, обмениваюсь книгами",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_ivan",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "North Studio · арт-директор",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "creator-studio"
+      ],
+      "contextIds": [
+        "creator"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "eva",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Ева Смирнова",
+      "username": "eva_demo",
+      "occupation": "Редактор · Дизайн и продукты",
+      "bio": "Редактор · Дизайн и продукты",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_eva",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Редактор · Дизайн и продукты",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "creator-studio",
+        "personal",
+        "design"
+      ],
+      "contextIds": [
+        "creator"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "kirill",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Кирилл Андреев",
+      "username": "kirill_demo",
+      "occupation": "Видео и фотография",
+      "bio": "Видео и фотография",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "был недавно",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "identity_avatar_kirill",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Видео и фотография",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "creator-studio"
+      ],
+      "contextIds": [
+        "creator"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "olga",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Ольга Миронова",
+      "username": "olga_demo",
+      "occupation": "Редактор · книги и кино",
+      "bio": "Редактор · книги и кино",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "была 20 минут назад",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_olga",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "nikita",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Никита Зайцев",
+      "username": "nikita_demo",
+      "occupation": "Друг · музыка и велосипеды",
+      "bio": "Друг · музыка и велосипеды",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_nikita",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [],
+      "contextIds": [
+        "personal"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "alisa",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Алиса Ким",
+      "username": "alisa_demo",
+      "occupation": "Сценарист",
+      "bio": "Сценарист. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "Санкт-Петербург",
+      "status": "была 8 минут назад",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_alisa",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Сценарист",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "pavel",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Павел Новиков",
+      "username": "pavel_demo",
+      "occupation": "Шоураннер",
+      "bio": "Шоураннер. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "Санкт-Петербург",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_pavel",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Шоураннер",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "daria",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Дарья Соколова",
+      "username": "daria_demo",
+      "occupation": "North Studio · дизайнер",
+      "bio": "North Studio · дизайнер",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "была недавно",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_daria",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [],
+      "contextIds": [
+        "north"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "roman",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Роман Ильин",
+      "username": "roman_demo",
+      "occupation": "North Studio · стратегия",
+      "bio": "North Studio · стратегия",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "был 15 минут назад",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_roman",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [],
+      "contextIds": [
+        "north"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "polina",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Полина Сергеева",
+      "username": "polina_demo",
+      "occupation": "Иллюстратор · Творческая мастерская",
+      "bio": "Иллюстратор · Творческая мастерская",
+      "about": "Здесь — мои проекты, мысли и люди, с которыми интересно делать новое.",
+      "city": "Санкт-Петербург",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "identity_avatar_polina",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": true,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "example.com",
+      "interests": [
+        "Дизайн",
+        "проекты",
+        "путешествия"
+      ],
+      "skills": [
+        "Дизайн",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Друзья · Санкт-Петербург",
+          "company": "Проекты и сотрудничество",
+          "period": "Сейчас"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "creator-studio"
+      ],
+      "contextIds": [
+        "creator"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-galadriel",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Морфидд Кларк",
+      "username": "",
+      "occupation": "Галадриэль · актриса",
+      "bio": "Галадриэль · актриса. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Галадриэль · актриса",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-sauron",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Чарли Викерс",
+      "username": "",
+      "occupation": "Саурон / Халбранд · актёр",
+      "bio": "Саурон / Халбранд · актёр. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Саурон / Халбранд · актёр",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-elrond",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Роберт Арамайо",
+      "username": "",
+      "occupation": "Элронд · актёр",
+      "bio": "Элронд · актёр. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Элронд · актёр",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-celebrimbor",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Чарльз Эдвардс",
+      "username": "",
+      "occupation": "Келебримбор · актёр",
+      "bio": "Келебримбор · актёр. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "pink",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Келебримбор · актёр",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    },
+    {
+      "id": "rop-arondir",
+      "owned": false,
+      "subprofile": false,
+      "identityLabel": "",
+      "name": "Исмаэль Крус Кордова",
+      "username": "",
+      "occupation": "Арондир · актёр",
+      "bio": "Арондир · актёр. Съёмки «Колец власти», сезоны 1–2.",
+      "about": "Рабочие вопросы по съёмкам, репетициям и подготовке сцен.",
+      "city": "",
+      "status": "онлайн",
+      "emojiStatus": "",
+      "tint": "blue",
+      "photo": "",
+      "nameGift": "",
+      "avatarGift": "",
+      "nameGiftId": "",
+      "avatarGiftId": "",
+      "privacy": {
+        "audience": "everyone",
+        "contexts": [
+          "personal"
+        ],
+        "wall": true,
+        "career": false,
+        "spaces": true,
+        "mainLink": false,
+        "gifts": true
+      },
+      "websiteLabel": "",
+      "interests": [
+        "Кино",
+        "книги",
+        "театр"
+      ],
+      "skills": [
+        "Кинопроизводство",
+        "Командная работа"
+      ],
+      "experience": [
+        {
+          "title": "Арондир · актёр",
+          "company": "«Кольца власти»",
+          "period": "Сезоны 1–2"
+        }
+      ],
+      "openToWork": false,
+      "spaceIds": [
+        "astra-team"
+      ],
+      "contextIds": [
+        "astra"
+      ],
+      "savedContact": true
+    }
+  ],
+  "spaces": [
+    {
+      "id": "personal",
+      "title": "Лина Орлова · бизнес-коуч",
+      "description": "Мышление, личный бренд и кофе на Патриках",
+      "image": "space_lina",
+      "tint": "pink",
+      "public": true
+    },
+    {
+      "id": "design",
+      "title": "Telegram",
+      "description": "Новости приложения, помощь и разговоры с другими пользователями",
+      "image": "",
+      "tint": "purple",
+      "public": true
+    },
+    {
+      "id": "astra-team",
+      "title": "Кольца власти · рабочий чат",
+      "description": "Съёмочная группа · сезоны 1–2",
+      "image": "identity_rings_film_set",
+      "tint": "blue",
+      "public": false
+    },
+    {
+      "id": "creator-studio",
+      "title": "Ещё главу",
+      "description": "Книжный клуб · читаем, обсуждаем и обмениваемся",
+      "image": "identity_one_more_chapter",
+      "tint": "pink",
+      "public": true
+    }
+  ],
+  "posts": [
+    {
+      "id": "lina-mountains",
+      "authorId": "personal",
+      "text": "Ещё немного кадров из поездки. Это место точно в списке «вернуться» 🏔️",
+      "time": "3 дня назад",
+      "image": "identity_lake",
+      "audience": "public",
+      "likes": 256,
+      "comments": 1,
+      "liked": false
+    },
+    {
+      "id": "lina-design",
+      "authorId": "personal",
+      "text": "Самые интересные идеи обычно приходят, когда закрываешь все вкладки и берёшь обычный блокнот. Оставлю это здесь как маленькое напоминание себе.",
+      "time": "5 дней назад",
+      "image": "identity_workspace",
+      "audience": "public",
+      "likes": 84,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "artem-trip",
+      "authorId": "artem",
+      "text": "Вернулся из короткого путешествия по Карелии. Невероятные пейзажи, тишина и полная перезагрузка. Делюсь несколькими кадрами 📸",
+      "time": "Вчера в 20:14",
+      "image": "identity_lake",
+      "audience": "public",
+      "likes": 378,
+      "comments": 1,
+      "liked": false
+    },
+    {
+      "id": "artem-tools",
+      "authorId": "artem",
+      "text": "Собрал подборку полезных сервисов для дизайнеров: от поиска референсов до работы с цветом. Оставил ссылку в своём канале — будет полезно и новичкам, и профи. 👇",
+      "time": "4 дня назад",
+      "image": "identity_workspace",
+      "audience": "public",
+      "likes": 125,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-china",
+      "authorId": "artem",
+      "text": "5 мест, которые стоит посетить в Китае\n\nВеликая Китайская стена · Цзиньшаньлин\n\nЧжанцзяцзе · скальные столбы в облаках\n\nЛицзян · старый город и узкие улочки\n\nСиань · Терракотовая армия\n\nЧэнду · большие панды",
+      "time": "Сегодня",
+      "image": "identity_china_landscape_art",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 3,
+      "liked": false
+    },
+    {
+      "id": "read-guide",
+      "authorId": "artem",
+      "text": "Как посадить жирафа в холодильник\n\nУсловие: слон уже в холодильнике.\n\n1. Открыть холодильник\nНачинаем с двери. Слон пока остаётся внутри.\n\n2. Достать слона\nЭтот шаг легко пропустить, если забыть условие предыдущей загадки.\n\n3. Посадить жирафа\nМесто освободилось. Теперь очередь жирафа.\n\n4. Закрыть дверь\nГотово. А на собрание всех зверей теперь кто-то точно не придёт.",
+      "time": "Сегодня",
+      "image": "identity_giraffe_guide_cover_v2",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-lake-weekend",
+      "authorId": "artem",
+      "text": "В субботу в клубе «После работы» решили выбраться к озеру. У каждого была своя причина: сменить картинку, поснимать или просто побыть рядом.\n\nВместо длинной программы выбрали одну прогулку. Останавливались, когда хотелось, и не переживали, что следующий пункт маршрута останется без галочки.\n\nК вечеру собрали маленькую общую серию: вода, домик у леса, свет между деревьями. Фотографии разные — день один.\n\nМаршрут следующей прогулки обсуждаем в чате «Фотопрогулки и встречи». Присоединиться можно и без камеры.",
+      "time": "Сегодня",
+      "image": "identity_lake",
+      "audience": "public",
+      "likes": 46,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-event",
+      "authorId": "polina",
+      "text": "Пятница в «Полночи»\n\nDJ NORA · винил и коктейли\n\n20 ноября 2026 · пятница · 21:00 мск\n\nБар «Полночь» · Москва\n\nТёплый свет, любимые пластинки и танцы до поздней ночи. Приходите с друзьями.",
+      "time": "Сегодня",
+      "image": "identity_friday_dj_night",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-focus",
+      "authorId": "personal",
+      "text": "Революция без танцев не стоит того, чтобы её устраивать.\n\nV · «V» значит Вендетта",
+      "time": "Сегодня",
+      "image": "identity_thought_vendetta_dance_v2",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 0,
+      "liked": false
+    },
+    {
+      "id": "read-dragons",
+      "authorId": "artem",
+      "text": "AGI: достаточно ли нынешнего фундамента?\n\nДве исследовательские ставки: развивать нынешнюю основу — или искать другой принцип обучения.\n\nНынешнего фундамента может хватить\n\nНазвание функции потерь не устанавливает предел того, чему система способна научиться.\n\nЧто выучивается при предсказании\nВ Othello‑GPT, обученной продолжать партии, обнаружили внутреннее представление состояния доски. Вмешательства в него меняли предсказания. Это узкий эксперимент, но он показывает: предсказание совместимо с восстановлением скрытой структуры среды.\n\nМодель — ещё не вся система\nВ R1‑Zero дообучение с проверяемой наградой усилило рассуждение без размеченных человеком цепочек решения. Память, поиск и взаимодействие со средой дают дополнительные направления развития. Трансформер может остаться вычислительной основой такой системы.\n\nСтавка на продолжение\nГипотеза: развитие нынешних моделей и способов обучения окажется достаточным для устойчивой адаптации. Главный риск — принять набор отдельных достижений за систему, которая надёжно переносит опыт на новые классы задач.\n\nЧто добавляет интерпретируемость\nВ исследовании Anthropic о внутреннем рабочем пространстве вмешательства в определённые представления меняли многошаговое рассуждение. Это свидетельство о механизме в изученных моделях, а не доказательство общего интеллекта. Оно делает вопрос о приобретённых вычислительных механизмах предметом эксперимента.\n\nУсловие успеха\nЭту ставку поддержит воспроизводимое освоение новых семейств задач с ограниченным опытом, сохранением навыка и адаптацией к изменению правил. Важно учитывать весь бюджет: предобучение, дообучение, вычисления при решении и помощь человека. Одной удачной демонстрации недостаточно.\n\nВыразительность не гарантирует обучаемость\n\nСеть может представлять нужный алгоритм, а обучение — не находить его при доступных ресурсах.\n\nЦена обобщения\nВысокий результат зависит и от способностей системы, и от накопленного опыта, и от объёма поиска. Поэтому важно измерять приобретение нового навыка: сколько данных, попыток и подсказок требуется при смене задачи.\n\nКто выбирает следующий опыт?\nДве причинные модели могут одинаково объяснять наблюдения, но предсказывать разные последствия действий. Одного роста наблюдательной выборки тогда недостаточно. Агенту нужно выбрать различающий эксперимент, распознать ошибку и пересмотреть объяснение.\n\nСтавка на смену метода\nГипотеза: для устойчивого обучения на собственном опыте понадобится иной принцип организации обучения. Память может сохранять полезные знания, но её наличие ещё не доказывает переноса навыков. При этом нынешние ограничения могут оказаться преодолимыми — принципиального барьера пока не установлено.\n\nГде проходит разногласие\nДаже выразительная архитектура не задаёт эффективного алгоритма приобретения знаний. Скептическая ставка состоит в том, что нынешняя программа столкнётся с высокой ценой адаптации раньше, чем даст устойчивое обобщение. Это прогноз о достижимости обучения, не доказательство невозможности AGI на трансформерах.\n\nДанные и архитектура\nНеоднозначность причинной модели по наблюдениям — ограничение доступной информации, а не доказательство неспособности трансформера представлять причины. Текстовый корпус может содержать описания экспериментов; агент может собирать данные вмешательств. Существенны надёжность этого процесса и цена приобретения нового знания.\n\nКак проверить эту ставку\nНужны новые среды, созданные после фиксации обучающего процесса, с заранее неизвестными правилами и контролируемыми изменениями. Сравнивать следует качество, число взаимодействий, вычисления и вмешательства человека; отдельно проверять сохранение и перенос навыка. Такой эксперимент не является окончательным тестом AGI, но позволяет содержательно сравнивать подходы. Если нынешние методы будут устойчиво проходить эти проверки, основания требовать смены принципа ослабнут.",
+      "time": "Сегодня",
+      "image": "identity_agi_portrait",
+      "audience": "public",
+      "likes": 2900,
+      "comments": 3,
+      "liked": false
+    }
+  ],
+  "gifts": [
+    {
+      "id": "gift-example-profile-personal-legends-throne",
+      "profileId": "personal",
+      "designId": "legends-throne",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-neo",
+      "profileId": "personal",
+      "designId": "legends-neo",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-prometheus",
+      "profileId": "personal",
+      "designId": "legends-prometheus",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-venetian",
+      "profileId": "personal",
+      "designId": "legends-venetian",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-north",
+      "profileId": "personal",
+      "designId": "legends-north",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-personal-legends-shepherd",
+      "profileId": "personal",
+      "designId": "legends-shepherd",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-artem-legends-throne",
+      "profileId": "artem",
+      "designId": "legends-throne",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-lina-0",
+      "profileId": "personal",
+      "title": "Eternal Rose",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_rose",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-lina-1",
+      "profileId": "personal",
+      "title": "Toy Bear",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_bear",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-lina-2",
+      "profileId": "personal",
+      "title": "Diamond Ring",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_ring",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-lina-3",
+      "profileId": "personal",
+      "title": "Heart Locket",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_heart",
+      "visible": false,
+      "onShowcase": false
+    },
+    {
+      "id": "gift-example-profile-artem-0",
+      "profileId": "artem",
+      "title": "Toy Bear",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_bear",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-artem-1",
+      "profileId": "artem",
+      "title": "Heart Locket",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_heart",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-sofia-0",
+      "profileId": "sofia",
+      "title": "Toy Bear",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_bear",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-profile-sofia-1",
+      "profileId": "sofia",
+      "title": "Heart Locket",
+      "author": "Telegram",
+      "authorSpaceId": "design",
+      "artwork": "gift_heart",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-artem-growth-point",
+      "profileId": "artem",
+      "title": "Точка роста",
+      "author": "Лина Орлова · бизнес-коуч",
+      "authorSpaceId": "personal",
+      "artwork": "gift_growth",
+      "visible": true,
+      "onShowcase": true
+    },
+    {
+      "id": "gift-example-lina-balance",
+      "profileId": "personal",
+      "title": "Баланс",
+      "author": "Лина Орлова · бизнес-коуч",
+      "authorSpaceId": "personal",
+      "artwork": "gift_balance",
+      "visible": true,
+      "onShowcase": true
+    }
+  ]
+}

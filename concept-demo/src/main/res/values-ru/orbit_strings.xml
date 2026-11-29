@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="orbit_intro">Помогу найти нужное в пространстве. Выберите вопрос.</string>
+    <string name="orbit_unavailable">Помощник недоступен</string>
+    <string name="orbit_members_only">Для участников пространства</string>
+    <string name="orbit_subtitle">Ассистент</string>
+    <string name="orbit_notice">%1$s · Ответ виден только вам</string>
+    <string name="orbit_sources_note">Использует только выбранные материалы.</string>
+    <string name="orbit_back">Назад</string>
+    <string name="orbit_welcome">Чем помочь?</string>
+    <string name="orbit_composer">Сообщение ассистенту</string>
+    <string name="orbit_question_orientation">Как здесь всё устроено?</string>
+    <string name="orbit_question_materials">Где найти материалы?</string>
+    <string name="orbit_question_members">К кому обратиться?</string>
+    <string name="orbit_conversations">Чаты пространства</string>
+    <string name="orbit_members">Участники</string>
+    <string name="orbit_materials_answer">Вот материалы, с которых удобно начать. Откройте нужный документ.</string>
+    <string name="orbit_no_materials">Все доступные документы собраны в разделе «Материалы» пространства.</string>
+    <string name="orbit_members_answer">В разделе участников можно найти людей команды и их роли. По организационным вопросам обращайтесь к администратору.</string>
+</resources>

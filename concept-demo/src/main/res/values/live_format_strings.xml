@@ -1,0 +1,26 @@
+<resources>
+    <string name="live_format_longread">Long read</string>
+    <string name="live_format_checklist">Checklist</string>
+    <string name="live_format_poll">Poll</string>
+    <string name="live_format_serial">Series</string>
+    <string name="live_format_guide">Guide</string>
+    <string name="live_format_collection">Collection</string>
+    <string name="live_format_perspectives">Two perspectives</string>
+    <string name="live_format_quote">Quote</string>
+    <string name="live_format_thought">Thought</string>
+    <string name="live_event_label">Event</string>
+    <string name="live_moscow_time">MSK</string>
+    <string name="live_update_title_intro">9 new</string>
+    <string name="live_update_title_end">feed formats</string>
+    <string name="live_poll_votes">%1$s votes</string>
+    <string name="live_poll_voted">your vote is counted</string>
+    <string name="live_format_record">Post</string>
+    <string name="live_comment_hint">Comment…</string>
+    <string name="live_save_checklist">Save to my checklists</string>
+    <string name="live_checklist_saved">Checklist added to Saved</string>
+    <string name="live_checklist_already_saved">Checklist already in Saved</string>
+    <string name="live_save_fragment">Save the fragment in notes</string>
+    <string name="live_fragment_saved">Thought saved to notes</string>
+    <string name="live_fragment_source">View source</string>
+    <string name="live_back_to_slide">Back to the slide</string>
+</resources>

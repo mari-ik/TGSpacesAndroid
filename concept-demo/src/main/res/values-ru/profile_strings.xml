@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="identity_profile_title">Профиль</string>
+    <string name="identity_profile_subprofile">Субпрофиль</string>
+    <string name="identity_profile_choose">Выбрать профиль</string>
+    <string name="identity_profile_back">Назад</string>
+    <string name="identity_profile_menu">Меню профиля</string>
+    <string name="identity_profile_guest_view">Просмотр как гость</string>
+    <string name="identity_profile_finish_preview">Завершить</string>
+    <string name="identity_profile_closed">Профиль закрыт</string>
+    <string name="identity_profile_closed_description">Владелец ограничил доступ к этой карточке.</string>
+    <string name="identity_profile_in_contacts">В контактах</string>
+    <string name="identity_profile_edit">Редактировать</string>
+    <string name="identity_profile_message">Сообщение</string>
+    <string name="identity_profile_share">Поделиться профилем</string>
+    <string name="identity_profile_video">Видеозвонок</string>
+    <string name="identity_profile_call">Позвонить</string>
+    <string name="identity_profile_open_main">Открыть основной профиль</string>
+    <string name="identity_profile_spaces">Пространства</string>
+    <string name="identity_profile_saved">Избранное</string>
+    <string name="identity_profile_media">Медиа</string>
+    <string name="identity_profile_assistant">Ассистент</string>
+    <string name="identity_profile_assistant_summary">%1$s, %2$s</string>
+    <string name="identity_profile_choose_assistant">Выбрать ассистента</string>
+    <string name="identity_profile_add_assistant">Добавить ассистента</string>
+    <string name="identity_profile_assistant_disconnected">Модель не подключена</string>
+    <string name="identity_profile_assistant_telegram">Через Telegram · Автовыбор</string>
+    <string name="identity_profile_assistant_own">Своя модель · Моё подключение</string>
+    <string name="identity_profile_wall">Стена</string>
+    <string name="identity_profile_about">О себе</string>
+    <string name="identity_profile_career">Карьера</string>
+    <string name="identity_profile_no_media">Пока нет медиа</string>
+    <string name="identity_profile_no_posts">Пока нет публикаций</string>
+    <string name="identity_profile_no_spaces">Пока нет пространств</string>
+    <string name="identity_profile_city">Город</string>
+    <string name="identity_profile_occupation">Занятие</string>
+    <string name="identity_profile_website">Личный сайт</string>
+    <string name="identity_profile_interests">Интересы</string>
+    <string name="identity_profile_career_restricted">Карьера доступна по запросу</string>
+    <string name="identity_profile_career_restricted_description">Владелец ограничил доступ к этому разделу.</string>
+    <string name="identity_profile_current_work">Текущая работа</string>
+    <string name="identity_profile_work_history">Опыт работы</string>
+    <string name="identity_profile_skills">Навыки</string>
+    <string name="identity_profile_open_work">Открыта к сотрудничеству</string>
+    <string name="identity_profile_in_team">Сейчас в команде</string>
+    <string name="identity_profile_cooperation">Интересные проекты и новые знакомства</string>
+    <string name="identity_profile_open_post">Открыть публикацию</string>
+    <string name="identity_profile_cancel">Отмена</string>
+    <string name="identity_profile_privacy">Приватность и доступ</string>
+    <string name="identity_profile_everyone">Все</string>
+    <string name="identity_profile_my_contacts">Мои контакты</string>
+    <string name="identity_profile_nobody">Никто</string>
+    <string name="identity_profile_contact_contexts">Контакты каких профилей</string>
+    <string name="identity_profile_show_spaces">Показывать пространства</string>
+    <string name="identity_profile_show_career">Показывать карьеру</string>
+    <string name="identity_profile_show_main">Показывать ссылку на основной профиль</string>
+    <string name="identity_profile_save">Сохранить</string>
+    <string name="identity_profile_name">Имя</string>
+    <string name="identity_profile_name_required">Введите имя</string>
+    <string name="identity_profile_copied">Скопировано</string>
+    <string name="identity_profile_done">Готово</string>
+    <string name="identity_profile_offline_call">Звонки недоступны в офлайн-демо.</string>
+    <string name="identity_profile_gifts">Подарки</string>
+    <string name="identity_profile_return_subprofile">Вернуться к субпрофилю</string>
+    <string name="identity_profile_show_wall">Показывать стену</string>
+    <string name="identity_profile_private_wall">Это личное пространство</string>
+    <string name="identity_profile_private_wall_description">Владелец ограничил просмотр стены.</string>
+    <string name="identity_profile_share_subprofile">Поделиться субпрофилем</string>
+    <string name="identity_profile_share_main">Поделиться основным профилем</string>
+    <string name="identity_profile_share_telegram">В Telegram</string>
+    <string name="identity_profile_share_link">Ссылка</string>
+    <string name="identity_profile_share_qr">Демонстрационный QR-код</string>
+    <string name="identity_profile_new_post">Что нового?</string>
+    <string name="identity_profile_publish_local">Опубликовать</string>
+    <string name="identity_profile_just_now">Только что</string>
+    <string name="identity_profile_post_editor">Новая публикация</string>
+    <string name="identity_profile_post_title">Заголовок — необязательно</string>
+    <string name="identity_profile_post_text">Текст</string>
+    <string name="identity_profile_post_style">Оформление записи</string>
+    <string name="identity_profile_post_standard">Обычная запись</string>
+    <string name="identity_profile_post_quote">Цитата</string>
+    <string name="identity_profile_post_required">Введите текст публикации</string>
+    <string name="identity_privacy_main_profile">Основной профиль</string>
+    <string name="identity_privacy_main_audience">Кто видит основной профиль</string>
+    <string name="identity_privacy_subprofile_audience">Кто видит этот субпрофиль</string>
+    <string name="identity_privacy_contact_hint">Те, кого вы сохранили в выбранных профилях.</string>
+    <string name="identity_privacy_sections">Что видно в карточке</string>
+    <string name="identity_privacy_main_link_hint">Основной профиль открывается только тем, кому разрешён доступ к нему.</string>
+    <string name="identity_settings_title">Настройки</string>
+    <string name="identity_settings_edit">Редактировать профиль</string>
+    <string name="identity_settings_fields">Имя, фото и описание</string>
+    <string name="identity_profile_username">Имя пользователя</string>
+    <string name="identity_profile_avatar">Аватар</string>
+    <string name="identity_profile_short_description">Короткое описание</string>
+    <string-array name="identity_profile_interest_options">
+        <item>Искусство</item>
+        <item>Музыка</item>
+        <item>Книги</item>
+        <item>Кино</item>
+        <item>Дизайн</item>
+        <item>Фотография</item>
+        <item>Путешествия</item>
+        <item>Технологии</item>
+        <item>Наука</item>
+        <item>Спорт</item>
+        <item>Бег</item>
+        <item>Игры</item>
+        <item>Природа</item>
+        <item>Кулинария</item>
+        <item>Проекты</item>
+        <item>Саморазвитие</item>
+        <item>Психология</item>
+        <item>Предпринимательство</item>
+        <item>Личный бренд</item>
+    </string-array>
+</resources>

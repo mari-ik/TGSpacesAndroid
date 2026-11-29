@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "language": "ru",
+  "sourceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "products": [
+    {
+      "id": "heart-locket",
+      "authorId": "design",
+      "author": "Telegram",
+      "name": "Heart Locket",
+      "caption": "Немного любви в одном подарке",
+      "limited": false,
+      "supply": 0,
+      "issued": 0,
+      "stars": 0,
+      "art": "gift_heart",
+      "tint": "#bf96ba"
+    },
+    {
+      "id": "eternal-rose",
+      "authorId": "design",
+      "author": "Telegram",
+      "name": "Eternal Rose",
+      "caption": "Цветок, который останется с вами",
+      "limited": false,
+      "supply": 0,
+      "issued": 0,
+      "stars": 0,
+      "art": "gift_rose",
+      "tint": "#a0c5a6"
+    },
+    {
+      "id": "toy-bear",
+      "authorId": "design",
+      "author": "Telegram",
+      "name": "Toy Bear",
+      "caption": "Тёплый знак внимания",
+      "limited": false,
+      "supply": 0,
+      "issued": 0,
+      "stars": 0,
+      "art": "gift_bear",
+      "tint": "#8cbfbc"
+    },
+    {
+      "id": "diamond-ring",
+      "authorId": "design",
+      "author": "Telegram",
+      "name": "Diamond Ring",
+      "caption": "Для особенного повода",
+      "limited": false,
+      "supply": 0,
+      "issued": 0,
+      "stars": 0,
+      "art": "gift_ring",
+      "tint": "#c3a5b0"
+    },
+    {
+      "id": "legends-throne",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Блокировки близко",
+      "caption": "Игра престолов. Режим полёта.",
+      "limited": true,
+      "supply": 300,
+      "issued": 4,
+      "stars": 250,
+      "art": "gift_legends_throne"
+    },
+    {
+      "id": "legends-neo",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Выход есть",
+      "caption": "Из системы можно выйти. Из чата тоже.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_neo"
+    },
+    {
+      "id": "legends-prometheus",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Искра неподчинения",
+      "caption": "Огонь принёс. Дальше сами.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_prometheus"
+    },
+    {
+      "id": "legends-venetian",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Работа над каналами",
+      "caption": "Каналы требуют личного присутствия.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_venetian"
+    },
+    {
+      "id": "legends-north",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Вне подозрений",
+      "caption": "Просто новая аватарка. Что вы так смотрите?",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_north"
+    },
+    {
+      "id": "legends-shepherd",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Свято место занято",
+      "caption": "Просьба не занимать.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_legends_shepherd"
+    },
+    {
+      "id": "growth-point",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Точка роста",
+      "caption": "Золотой ключ с бирюзовым камнем и ростком — символ открывающихся возможностей.",
+      "limited": true,
+      "supply": 300,
+      "issued": 2,
+      "stars": 250,
+      "art": "gift_growth",
+      "tint": "#d8b76c"
+    },
+    {
+      "id": "balance",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Баланс",
+      "caption": "Хрустальный лебедь с золотыми акцентами — символ внутреннего равновесия.",
+      "limited": true,
+      "supply": 200,
+      "issued": 2,
+      "stars": 500,
+      "art": "gift_balance",
+      "tint": "#b3a1df"
+    },
+    {
+      "id": "patriki-coffee",
+      "authorId": "personal",
+      "author": "Лина Орлова · бизнес-коуч",
+      "name": "Кофе на Патриках",
+      "caption": "Фарфоровая чашка с золотой каймой — для разговоров, с которых всё начинается.",
+      "limited": true,
+      "supply": 500,
+      "issued": 1,
+      "stars": 150,
+      "art": "gift_coffee",
+      "tint": "#d6a370"
+    }
+  ],
+  "spaces": [
+    {
+      "id": "design",
+      "owned": [
+        {
+          "id": "gift-example-space-design-legends-throne",
+          "designId": "legends-throne",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 3,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-design-0",
+          "designId": "eternal-rose",
+          "sender": "София",
+          "anonymous": false,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-design-1",
+          "designId": "toy-bear",
+          "sender": "Артём",
+          "anonymous": false,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-design-2",
+          "designId": "diamond-ring",
+          "sender": "",
+          "anonymous": true,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        }
+      ],
+      "initialAvatar": "gift-example-space-design-legends-throne",
+      "initialName": ""
+    },
+    {
+      "id": "personal",
+      "owned": [
+        {
+          "id": "gift-example-space-personal-legends-throne",
+          "designId": "legends-throne",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-neo",
+          "designId": "legends-neo",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-prometheus",
+          "designId": "legends-prometheus",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-venetian",
+          "designId": "legends-venetian",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-north",
+          "designId": "legends-north",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-legends-shepherd",
+          "designId": "legends-shepherd",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-growth-point",
+          "designId": "growth-point",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-balance",
+          "designId": "balance",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 2,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-patriki-coffee",
+          "designId": "patriki-coffee",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "anonymous": false,
+          "serial": 1,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-0",
+          "designId": "eternal-rose",
+          "sender": "София",
+          "anonymous": false,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-1",
+          "designId": "toy-bear",
+          "sender": "Артём",
+          "anonymous": false,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        },
+        {
+          "id": "gift-example-space-personal-2",
+          "designId": "diamond-ring",
+          "sender": "",
+          "anonymous": true,
+          "serial": 0,
+          "visible": true,
+          "showcase": true
+        }
+      ],
+      "initialAvatar": "gift-example-space-personal-legends-throne",
+      "initialName": ""
+    },
+    {
+      "id": "astra-team",
+      "owned": [],
+      "initialAvatar": "",
+      "initialName": ""
+    },
+    {
+      "id": "creator-studio",
+      "owned": [],
+      "initialAvatar": "",
+      "initialName": ""
+    }
+  ],
+  "collectionSourceCommit": "a1c7e633dab9e24b825942a265e51cd218ff815c",
+  "collections": [
+    {
+      "id": "legends",
+      "spaceId": "personal",
+      "name": "Легенды",
+      "releaseIds": [
+        "legends-throne",
+        "legends-neo",
+        "legends-prometheus",
+        "legends-venetian",
+        "legends-north",
+        "legends-shepherd"
+      ]
+    },
+    {
+      "id": "symbols-of-growth",
+      "spaceId": "personal",
+      "name": "Символы роста",
+      "releaseIds": [
+        "growth-point",
+        "balance",
+        "patriki-coffee"
+      ]
+    }
+  ]
+}

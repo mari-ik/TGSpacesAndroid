@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "referenceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "language": "en",
+  "home": {
+    "shortcuts": [
+      {
+        "id": "spaces",
+        "label": "My spaces",
+        "subtitle": "All my spaces",
+        "icon": "layers",
+        "destination": "spaces",
+        "logo": null,
+        "unread": 0
+      },
+      {
+        "id": "chat:artem",
+        "label": "Artem Sokolov",
+        "subtitle": "Personal chat",
+        "icon": "chat",
+        "destination": "chat:artem",
+        "logo": "home_avatar_artem",
+        "unread": 4
+      },
+      {
+        "id": "saved",
+        "label": "Saved Messages",
+        "subtitle": "Notes and lists",
+        "icon": "bookmark",
+        "destination": "saved",
+        "logo": null,
+        "unread": 0
+      },
+      {
+        "id": "assistant",
+        "label": "My assistant",
+        "subtitle": "Personal assistant",
+        "icon": "bot",
+        "destination": "assistant:personal",
+        "logo": null,
+        "unread": 0
+      },
+      {
+        "id": "updates",
+        "label": "Telegram updates",
+        "subtitle": "Telegram",
+        "icon": "send",
+        "destination": "chat:design-feedback",
+        "logo": null,
+        "unread": 3
+      }
+    ],
+    "features": [
+      {
+        "id": "premium",
+        "title": "Premium",
+        "summary": "Telegram subscription",
+        "icon": "sparkle",
+        "destination": "info:premium",
+        "installed": null,
+        "logo": null
+      },
+      {
+        "id": "stars",
+        "title": "Stars",
+        "summary": "Shopping and gifts",
+        "icon": "star",
+        "destination": "info:stars",
+        "installed": null,
+        "logo": null
+      },
+      {
+        "id": "gifts",
+        "title": "Gifts",
+        "summary": "Received",
+        "icon": "gift",
+        "destination": "profile-gifts",
+        "installed": null,
+        "logo": null
+      },
+      {
+        "id": "wallet",
+        "title": "Wallet",
+        "summary": "TON and crypto",
+        "icon": "ton",
+        "destination": "market:miniapps:wallet",
+        "installed": true,
+        "logo": null
+      },
+      {
+        "id": "fragment",
+        "title": "Fragment",
+        "summary": "Names and numbers",
+        "icon": "fragment",
+        "destination": "info:fragment",
+        "installed": null,
+        "logo": null
+      },
+      {
+        "id": "cocoon",
+        "title": "Cocoon",
+        "summary": "Computing",
+        "icon": "ton",
+        "destination": "market:miniapps:cocoon",
+        "installed": false,
+        "logo": "home_cocoon"
+      }
+    ],
+    "marketBanner": {
+      "title": "Telegram for your tasks",
+      "subtitle": "Bots, mini-apps and assistants",
+      "logo": "home_market_puzzle"
+    },
+    "marketCategories": [
+      {
+        "id": "bots",
+        "label": "Bots",
+        "kind": "bots",
+        "tag": "",
+        "icon": "chat"
+      },
+      {
+        "id": "miniapps",
+        "label": "Mini apps",
+        "kind": "miniapps",
+        "tag": "",
+        "icon": "grid"
+      },
+      {
+        "id": "assistants",
+        "label": "Assistants",
+        "kind": "assistants",
+        "tag": "",
+        "icon": "sparkle"
+      },
+      {
+        "id": "work",
+        "label": "Work",
+        "kind": "bots",
+        "tag": "Planning",
+        "icon": "briefcase"
+      }
+    ]
+  },
+  "catalog": {
+    "defaultKind": "miniapps",
+    "entries": [
+      {
+        "id": "botfather",
+        "kind": "bots",
+        "public": true,
+        "name": "BotFather",
+        "tagline": "Creating and configuring bots",
+        "description": "The official Telegram tool: create a bot, set a name, description and commands, manage its settings.",
+        "icon": "settings",
+        "logo": "extension_botfather",
+        "tint": "#83b6ee",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "For developers",
+          "Automation"
+        ],
+        "searchNames": [],
+        "username": "BotFather",
+        "rating": 4.9,
+        "ratingCount": 12400,
+        "downloads": 8070000,
+        "rankingDownloads": 8070000,
+        "rankingRating": 4.9,
+        "features": [
+          "Create and customize bots",
+          "Change name, description and commands",
+          "Manage existing bots"
+        ],
+        "previewTasks": [
+          "Create a new bot",
+          "Update description and commands"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Created a bot and set up teams without unnecessary transitions."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Convenient to manage multiple bots in one place."
+          }
+        ]
+      },
+      {
+        "id": "skeddy",
+        "kind": "bots",
+        "public": true,
+        "name": "Skeddy",
+        "tagline": "Reminders of the usual message",
+        "description": "Write what to remind you of and when. Skeddy will send you a message at the right time; you can set up repeated reminders and notes in the web interface.",
+        "icon": "bell",
+        "logo": "extension_skeddy",
+        "tint": "#b6b3ec",
+        "letter": null,
+        "developer": "Skeddy",
+        "official": false,
+        "tags": [
+          "Planning",
+          "Notes"
+        ],
+        "searchNames": [],
+        "username": "SkeddyBot",
+        "rating": 4.7,
+        "ratingCount": 1800,
+        "downloads": 214000,
+        "rankingDownloads": 214000,
+        "rankingRating": 4.7,
+        "features": [
+          "Create reminders from the text",
+          "Set-up repetition",
+          "Keep notes without a date"
+        ],
+        "previewTasks": [
+          "Remind me of the call tomorrow",
+          "Repeat the payment of the Internet every month"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "I wrote a reminder in the usual message - very convenient."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Repetitive tasks help not to forget the little things."
+          }
+        ]
+      },
+      {
+        "id": "gif",
+        "kind": "bots",
+        "public": true,
+        "name": "GIF",
+        "tagline": "Search GIF directly in correspondence",
+        "description": "Enter @gif and the search word in the message field of any chat. Select a GIF and send it to the interlocutor.",
+        "icon": "image",
+        "logo": "extension_gif",
+        "tint": "#94c8bc",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Creativity",
+          "Communication"
+        ],
+        "searchNames": [],
+        "username": "gif",
+        "rating": 4.8,
+        "ratingCount": 9600,
+        "downloads": 5200000,
+        "rankingDownloads": 5200000,
+        "rankingRating": 4.8,
+        "features": [
+          "Search GIFs by Keyword",
+          "Select the result before sending",
+          "Working in the message line"
+        ],
+        "previewTasks": [
+          "Find a GIF to congratulate",
+          "Send the reaction to the chat"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "I quickly find the right reactions in the chat."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Search for a short query works well."
+          }
+        ]
+      },
+      {
+        "id": "wallet",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Wallet",
+        "tagline": "Crypto Wallet in Telegram",
+        "description": "The wallet from The Open Platform for the purchase, storage and transfer of crypto assets in Telegram. Wallet is renamed Walt; the conditions and availability of transactions depend on the service.",
+        "icon": "briefcase",
+        "logo": "extension_wallet",
+        "tint": "#83b6ee",
+        "letter": null,
+        "developer": "The Open Platform",
+        "official": false,
+        "tags": [
+          "Finance"
+        ],
+        "searchNames": [
+          "Walt",
+          "Wallet"
+        ],
+        "username": "wallet",
+        "rating": 4.9,
+        "ratingCount": 32000,
+        "downloads": 12400000,
+        "rankingDownloads": 12400000,
+        "rankingRating": 4.9,
+        "features": [
+          "Receiving and sending crypto assets",
+          "Manage assets inside Telegram",
+          "Use the available wallet functions"
+        ],
+        "previewTasks": [
+          "Get a translation",
+          "Look at your assets"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Everything you need to work with a wallet is collected on one screen."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "It is convenient to quickly return to the history of operations."
+          }
+        ]
+      },
+      {
+        "id": "cocoon",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Cocoon",
+        "tagline": "Telegram's computing network",
+        "description": "Provide the power of compatible GPU servers to process AI requests and get rewarded in TON. Cocoon connects hardware owners and developers to a network with secure model execution.",
+        "icon": "layers",
+        "logo": "extension_cocoon",
+        "tint": "#b8a3ec",
+        "letter": null,
+        "developer": "Telegram",
+        "official": false,
+        "tags": [
+          "Computing",
+          "For developers"
+        ],
+        "searchNames": [],
+        "username": null,
+        "rating": 4.8,
+        "ratingCount": 4100,
+        "downloads": 326000,
+        "rankingDownloads": 326000,
+        "rankingRating": 4.8,
+        "features": [
+          "Processing AI queries on your GPUs",
+          "Protected Model Execution (TEE)",
+          "Remuneration in TON for calculations"
+        ],
+        "previewTasks": [
+          "Prepare a compatible GPU server",
+          "Understand how Cocoon nodes work"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Clear panel: I see the state of nodes and accruals in one place."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Conveniently, the Worker installation is broken down into consecutive steps."
+          }
+        ]
+      },
+      {
+        "id": "tribute",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Tribute",
+        "tagline": "Subscriptions and sponsorship",
+        "description": "Telegram monetization service: paid subscriptions, donations and sales of goods. The author manages offers and payments in a mini-app.",
+        "icon": "heart",
+        "logo": "extension_tribute",
+        "tint": "#dda7b6",
+        "letter": null,
+        "developer": "TRBT Limited · The Open Platform",
+        "official": false,
+        "tags": [
+          "For creators",
+          "Finance"
+        ],
+        "searchNames": [],
+        "username": "tribute",
+        "rating": 4.8,
+        "ratingCount": 5600,
+        "downloads": 1800000,
+        "rankingDownloads": 1800000,
+        "rankingRating": 4.8,
+        "features": [
+          "Create paid subscriptions",
+          "Accept donations",
+          "Selling digital and physical goods"
+        ],
+        "previewTasks": [
+          "Open a subscription to a closed channel",
+          "Add an opportunity to support the author"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Subscriptions are conveniently managed from Telegram."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "It is good that the author’s support does not require a separate application."
+          }
+        ]
+      },
+      {
+        "id": "stickers",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Stickers",
+        "tagline": "Your sticker and emoji kits",
+        "description": "Telegram's official mini-app for creating and managing sticker sets and emojis.core features are also available by bot teams.",
+        "icon": "sparkle",
+        "logo": "extension_stickers",
+        "tint": "#c9b1e6",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Creativity",
+          "For creators"
+        ],
+        "searchNames": [],
+        "username": "Stickers",
+        "rating": 4.9,
+        "ratingCount": 8400,
+        "downloads": 3100000,
+        "rankingDownloads": 3100000,
+        "rankingRating": 4.9,
+        "features": [
+          "Create sticker and emoji sets",
+          "Manage your own sets",
+          "View usage statistics"
+        ],
+        "previewTasks": [
+          "Collecting an author's sticker pack",
+          "Upload animated emoji"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "All my kits are easy to find and update."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Creating your own sticker pack was not difficult."
+          }
+        ]
+      },
+      {
+        "id": "durgerking",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Durger King",
+        "tagline": "Example of a Telegram store",
+        "description": "The official example of the Mini App is the choice of fictional dishes and checkout. Shows how the store can work inside Telegram; real food does not deliver.",
+        "icon": "box",
+        "logo": "extension_durgerking",
+        "tint": "#e1bd8b",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Purchases",
+          "For developers"
+        ],
+        "searchNames": [],
+        "username": "DurgerKingBot",
+        "rating": 4.6,
+        "ratingCount": 760,
+        "downloads": 124000,
+        "rankingDownloads": 124000,
+        "rankingRating": 4.6,
+        "features": [
+          "Select products from the menu",
+          "Picking up a basket",
+          "Examine an example of ordering"
+        ],
+        "previewTasks": [
+          "See an example of a store",
+          "Collect a training order"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "This is a good example of what a store might look like."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Clear menu and comfortable basket."
+          }
+        ]
+      },
+      {
+        "id": "mira",
+        "kind": "assistants",
+        "public": true,
+        "name": "Mira",
+        "tagline": "Tasks, summaries and work with services",
+        "description": "An AI agent from The Open Platform, which helps in personal and group chats: makes summaries, reminds about things and performs tasks through connected services.",
+        "icon": "sparkle",
+        "logo": "extension_mira",
+        "tint": "#bca6e9",
+        "letter": null,
+        "developer": "The Open Platform",
+        "official": false,
+        "tags": [
+          "Planning",
+          "Summaries",
+          "Automation"
+        ],
+        "searchNames": [],
+        "username": "mira",
+        "rating": 4.8,
+        "ratingCount": 2400,
+        "downloads": 738000,
+        "rankingDownloads": 738000,
+        "rankingRating": 4.8,
+        "features": [
+          "To summarize the discussion",
+          "Create reminders",
+          "Performing tasks through connected services"
+        ],
+        "previewTasks": [
+          "Collect decisions after discussion",
+          "Remind the team of a deadline"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Helps not to lose the agreement after the discussion in the team."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "The summary is short and clear, it is easy to highlight the next step."
+          }
+        ]
+      },
+      {
+        "id": "vote",
+        "kind": "bots",
+        "public": true,
+        "name": "Vote",
+        "tagline": "Surveys for friends and teams",
+        "description": "Create surveys and share them in chats. Participants choose the answer, and the results help make the overall decision.",
+        "icon": "list",
+        "logo": "extension_vote",
+        "tint": "#8ebde8",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Polls",
+          "Teams"
+        ],
+        "searchNames": [],
+        "username": "vote",
+        "rating": 4.7,
+        "ratingCount": 2400,
+        "downloads": 980000,
+        "rankingDownloads": 980000,
+        "rankingRating": 4.7,
+        "features": [
+          "Creation of surveys",
+          "Sending to chats",
+          "Collection of responses"
+        ],
+        "previewTasks": [
+          "Selecting a meeting time",
+          "Get the team's opinion"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "It is convenient to choose the time of the meeting with the whole team."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "A simple way to gather the opinions of the participants."
+          }
+        ]
+      },
+      {
+        "id": "quiz",
+        "kind": "bots",
+        "public": true,
+        "name": "Quiz Bot",
+        "tagline": "quiz and tests in Telegram",
+        "description": "Telegram's Quiz Bot lets you create tests with multiple questions, illustrations and answers. Share the test with friends or share it with a group.",
+        "icon": "list",
+        "logo": "extension_quiz",
+        "tint": "#b9a9e5",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Training",
+          "Polls"
+        ],
+        "searchNames": [],
+        "username": "QuizBot",
+        "rating": 4.8,
+        "ratingCount": 5200,
+        "downloads": 1630000,
+        "rankingDownloads": 1630000,
+        "rankingRating": 4.8,
+        "features": [
+          "Multi-question tests",
+          "Media in questions",
+          "Results and participant table"
+        ],
+        "previewTasks": [
+          "Check your knowledge after class",
+          "Create a quiz for the community"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "We use it for short tests after class."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "I like that you can add images to the questions."
+          }
+        ]
+      },
+      {
+        "id": "controller",
+        "kind": "bots",
+        "public": true,
+        "name": "Controller Bot",
+        "tagline": "Channel posts and statistics",
+        "description": "This is a tool for Telegram channel writers. Create a post and look at your channel's statistics.",
+        "icon": "send",
+        "logo": "extension_controller",
+        "tint": "#90bad6",
+        "letter": null,
+        "developer": "Team Controller Bot",
+        "official": false,
+        "tags": [
+          "For creators",
+          "Posts"
+        ],
+        "searchNames": [],
+        "username": "ControllerBot",
+        "rating": 4.7,
+        "ratingCount": 1800,
+        "downloads": 605000,
+        "rankingDownloads": 605000,
+        "rankingRating": 4.7,
+        "features": [
+          "Processing of posts",
+          "Channel management",
+          "Statistics"
+        ],
+        "previewTasks": [
+          "Prepare a post for the channel",
+          "View the results of posts"
+        ],
+        "reviews": [
+          {
+            "author": "Alexei",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "It’s easier to write posts for the channel."
+          },
+          {
+            "author": "Maria",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "The right tools for the author in one place."
+          }
+        ]
+      },
+      {
+        "id": "trail",
+        "kind": "miniapps",
+        "public": false,
+        "name": "Trail",
+        "tagline": "Routes and travel",
+        "description": "Routes and travel",
+        "icon": "compass",
+        "logo": null,
+        "tint": "#368ba5",
+        "letter": "↗",
+        "developer": "Prototype team",
+        "official": false,
+        "tags": [
+          "travel"
+        ],
+        "searchNames": [],
+        "username": null,
+        "rating": 4.9,
+        "ratingCount": 1400,
+        "downloads": 98000,
+        "rankingDownloads": 0,
+        "rankingRating": 4.9,
+        "features": [
+          "Routes and travel"
+        ],
+        "previewTasks": [],
+        "reviews": []
+      },
+      {
+        "id": "focus",
+        "kind": "miniapps",
+        "public": false,
+        "name": "Focus",
+        "tagline": "Focus and habits",
+        "description": "Focus and habits",
+        "icon": "clock",
+        "logo": null,
+        "tint": "#7d60d8",
+        "letter": "◉",
+        "developer": "Prototype team",
+        "official": false,
+        "tags": [
+          "tools"
+        ],
+        "searchNames": [],
+        "username": null,
+        "rating": 4.8,
+        "ratingCount": 1400,
+        "downloads": 98000,
+        "rankingDownloads": 0,
+        "rankingRating": 4.8,
+        "features": [
+          "Focus and habits"
+        ],
+        "previewTasks": [],
+        "reviews": []
+      },
+      {
+        "id": "writer",
+        "kind": "assistants",
+        "public": true,
+        "name": "Editor",
+        "tagline": "Makes your thoughts clearer by keeping your voice",
+        "description": "Shorten long text, help with a post or a business message, work with the text you give it.",
+        "icon": "edit",
+        "logo": null,
+        "tint": "#b2c79a",
+        "letter": null,
+        "developer": "Prototype team",
+        "official": false,
+        "tags": [
+          "Writing"
+        ],
+        "searchNames": [],
+        "username": null,
+        "rating": 4.7,
+        "ratingCount": 1400,
+        "downloads": 98000,
+        "rankingDownloads": 0,
+        "rankingRating": 0.0,
+        "features": [
+          "Makes your thoughts clearer by keeping your voice"
+        ],
+        "previewTasks": [],
+        "reviews": []
+      }
+    ],
+    "installed": {
+      "miniapps": [
+        "trail",
+        "focus",
+        "wallet"
+      ],
+      "bots": [],
+      "assistants": [
+        "mira"
+      ]
+    }
+  },
+  "assistants": {
+    "scopeId": "profile:lina",
+    "preferredId": "mira",
+    "plan": {
+      "priceStars": 300,
+      "periodDays": 30,
+      "requests": 500
+    },
+    "modes": [
+      {
+        "id": "telegram",
+        "title": "Via Telegram",
+        "subtitle": "No API key required",
+        "icon": "send"
+      },
+      {
+        "id": "own",
+        "title": "Your own connection",
+        "subtitle": "Your service and model",
+        "icon": "sliders"
+      }
+    ],
+    "conversations": {
+      "mira": {
+        "requiresModel": false,
+        "prompts": [
+          {
+            "id": 0,
+            "question": "Summarize meeting decisions",
+            "answer": "Send messages from the meeting. I'll highlight the decisions, deadlines and questions that remain open."
+          },
+          {
+            "id": 1,
+            "question": "Remind me of the meeting",
+            "answer": "What meeting to remember and for how long?"
+          },
+          {
+            "id": 2,
+            "question": "Make a plan of the day",
+            "answer": "Write down tasks and appointments for today. I'll help you spread your time and make room for important things."
+          }
+        ]
+      },
+      "writer": {
+        "requiresModel": true,
+        "prompts": [
+          {
+            "id": 0,
+            "question": "Shorten my message",
+            "answer": "Send me a message and tell me who it's for, and I'll cut it down, keeping the meaning and your tone."
+          },
+          {
+            "id": 1,
+            "question": "Help with a post",
+            "answer": "Send me a draft or the main idea, I'll prepare the text of the post, and I'll note the controversial wording separately."
+          },
+          {
+            "id": 2,
+            "question": "Make this sound natural",
+            "answer": "For example, instead of saying, \"Due to the circumstances, I suggest we reschedule our meeting,\" you might say, \"Let's reschedule the meeting. When is it convenient?\""
+          }
+        ]
+      }
+    }
+  }
+}

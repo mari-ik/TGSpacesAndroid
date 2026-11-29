@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_gift_catalog_summary">Browse and buy</string>
+    <string name="telegram_gift_catalog_title">Gifts</string>
+    <string name="telegram_gift_catalog_heading">Telegram Gifts</string>
+    <string name="telegram_gift_catalog_examples">Gift previews</string>
+    <string name="telegram_gift_catalog_caption">Current gifts and prices are available in the Telegram app.</string>
+    <string name="telegram_gift_catalog_buy">Buy in Telegram</string>
+    <string name="telegram_gift_for_self">For me</string>
+    <string name="telegram_gift_for_someone">For someone else</string>
+    <string name="telegram_gift_catalog_unavailable">Open the gift catalog on a device with Telegram installed.</string>
+</resources>

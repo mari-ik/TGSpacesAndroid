@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "referenceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "referenceSha256": {
+    "ru": "5ed7594bf190bd624f96595349cf67b1effe87303316ffdfbf18ca61b0c8ab43",
+    "en": "91f31645dc4fb747886f7da32b19abc4634f1e27e0b08fc3ccbef1fe9c312479"
+  },
+  "webSourceSha256": {
+    "assistant-directory.js": "5d8cdbb28f2eda5e28342089beac43d3bbb3492ed7a57ee5f66aed74af3d76e5",
+    "assistant-model-connection.js": "adaa07e44ca05a2240a4d75cc73e91698f1b206c5aa07358c361157ba6c3371c",
+    "locales/en.json": "205b515c6f9bb51ae1eadb47ea6c5a9fea6878079a69b97af27121f946c40d5c"
+  },
+  "assets": {
+    "home_avatar_artem": {
+      "source": "web/assets/avatar-artem.jpg",
+      "sha256": "317cf93edec858303f9177ed91e7ebe7fcbec8083b6f4f81ac08b88edf65982d"
+    },
+    "home_cocoon": {
+      "source": "web/assets/home/cocoon.svg",
+      "sha256": "a1e4eb5346753234112f011e7748a98c53c4062528b1f8d5a535be0c784b934f"
+    },
+    "home_market_puzzle": {
+      "source": "web/assets/home/puzzle.svg",
+      "sha256": "ca9b97b7efc110eb0994530d9706af5e00aad724ab9e71cc7ecaf034c2a49bf6"
+    },
+    "extension_botfather": {
+      "source": "web/assets/extensions/botfather.jpg",
+      "sha256": "d3e48e891dce598767356a3e5dc199b4cf7c9bbae8ac92fe49fdebf9ce328292"
+    },
+    "extension_skeddy": {
+      "source": "web/assets/extensions/skeddy.jpg",
+      "sha256": "31b502650d60f499c0bd81d02e7f12a13fe16ba00c858d00aab833554bb21716"
+    },
+    "extension_gif": {
+      "source": "web/assets/extensions/gif.jpg",
+      "sha256": "a453d1ebc1df98b9aa2c581b4563afb22021ddc024b94be3345831abb6e35366"
+    },
+    "extension_wallet": {
+      "source": "web/assets/extensions/wallet.jpg",
+      "sha256": "6375f2729585ba1e3d0a83d704654624c48ec620e473406c41064dc6bebdefe0"
+    },
+    "extension_cocoon": {
+      "source": "web/assets/extensions/cocoon.png",
+      "sha256": "00d239e46ac877f8f2a87d104ceb2be1f313e25ec2057fef3756e1f1f074fc7a"
+    },
+    "extension_tribute": {
+      "source": "web/assets/extensions/tribute.jpg",
+      "sha256": "f64d7dedb963bb0651ca5a9608c20d8193bdd0ea07aec9e8cbcc0ec92d0bc0ed"
+    },
+    "extension_stickers": {
+      "source": "web/assets/extensions/stickers.jpg",
+      "sha256": "ff1c014541c7357459e896acaef7d789430244c51dd48d2c7c3376fe303ceaa0"
+    },
+    "extension_durgerking": {
+      "source": "web/assets/extensions/durgerking.jpg",
+      "sha256": "bbf6baad491928cbb324bd4dc71aaa1ab12aebb270aa3ecf61278a5352eb4cf4"
+    },
+    "extension_mira": {
+      "source": "web/assets/extensions/mira.jpg",
+      "sha256": "e1c4e49c642a3b4e3ba8bc0b96ecfc1990846a0733d033f681f06e4c0a9dfc88"
+    },
+    "extension_vote": {
+      "source": "web/assets/extensions/vote.jpg",
+      "sha256": "7dbc928c51df3cfa8b956fb8d6eb6ae44b490825a6462797a989814261334964"
+    },
+    "extension_quiz": {
+      "source": "web/assets/extensions/quiz.jpg",
+      "sha256": "c68dc4d6799156788a80b2f6d44e2a027c62f82af7f68f460214a74378ca8d09"
+    },
+    "extension_controller": {
+      "source": "web/assets/extensions/controller.jpg",
+      "sha256": "e55acd67068ccefeec8b3d93dfb30ef341b1084065a798bf72a84e428ebbcbab"
+    }
+  }
+}

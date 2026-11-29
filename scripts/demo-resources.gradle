@@ -1,0 +1,140 @@
+import groovy.json.JsonSlurper
+
+def resourceRoots = [file('src/main/res'), rootProject.file('concept-ui/src/main/res')]
+def fixtures = fileTree('src/main/assets') { include '**/*.json' }
+def generatedResources = layout.buildDirectory.dir('generated/source/demoResources')
+
+def generateDemoResources = tasks.register('generateDemoResources') {
+    inputs.files(resourceRoots.collect { fileTree(it) })
+    inputs.files(fixtures)
+    inputs.files(fileTree('src/main/assets/gifts'))
+    inputs.file(rootProject.file('scripts/demo-resources.gradle'))
+    outputs.dir(generatedResources)
+
+    doLast {
+        def drawables = new TreeMap<String, String>()
+        def strings = new TreeMap<String, String>()
+        resourceRoots.eachWithIndex { directory, index ->
+            def owner = index == 0 ? 'dev.enodia.spaces.demo.R' : 'dev.enodia.spaces.ui.R'
+            fileTree(directory).files.each { resource ->
+                def type = resource.parentFile.name.split('-')[0]
+                if (type == 'drawable') {
+                    drawables.putIfAbsent(resource.name.replaceFirst(/\.[^.]+$/, '').replaceFirst(/\.9$/, ''), owner)
+                } else if (type == 'values' && resource.name.endsWith('.xml')) {
+                    def xml = new XmlParser(false, false).parse(resource)
+                    xml.string.each { entry -> strings.putIfAbsent(entry.attribute('name').toString(), owner) }
+                    xml.drawable.each { entry -> drawables.putIfAbsent(entry.attribute('name').toString(), owner) }
+                    xml.item.findAll { it.attribute('type') == 'drawable' }.each { entry ->
+                        drawables.putIfAbsent(entry.attribute('name').toString(), owner)
+                    }
+                }
+            }
+        }
+
+        def fail = { String location, String message ->
+            throw new GradleException("Invalid demo fixture ${location}: ${message}")
+        }
+        def require = { boolean condition, String location, String message ->
+            if (!condition) fail(location, message)
+        }
+        def imageListKeys = ['images', 'photos'] as Set
+        def imageKeys = ['art', 'artwork', 'photo', 'image', 'logo', 'cover', 'avatarGift', 'nameGift'] as Set
+        def validateImage = { String name, String location ->
+            if (name.isEmpty() || drawables.containsKey(name)) return
+            require(name ==~ /[a-z][a-z0-9_]*/, location, "invalid artwork name ${name}")
+            if (name.startsWith('gift_legends_')) {
+                def basename = name.substring('gift_'.length()).replace('_', '-')
+                def extension = basename == 'legends-throne' ? '.gif' : '.webp'
+                require(file("src/main/assets/gifts/legends/${basename}${extension}").isFile(),
+                        location, "missing animated artwork ${name}")
+                if (extension == '.webp') {
+                    require(file("src/main/assets/gifts/legends/preview/${basename}.webp").isFile(),
+                            location, "missing Android 8 artwork preview ${name}")
+                }
+                return
+            }
+            fail(location, "unknown drawable ${name}")
+        }
+        Closure walk
+        walk = { Object value, String location ->
+            if (value instanceof Map) {
+                value.each { key, item ->
+                    def child = "${location}.${key}"
+                    if (imageKeys.contains(key) && item instanceof String) validateImage(item, child)
+                    if (imageListKeys.contains(key) && item instanceof List) {
+                        item.eachWithIndex { image, index ->
+                            if (image instanceof String) validateImage(image, "${child}[${index}]")
+                        }
+                    }
+                    walk(item, child)
+                }
+            } else if (value instanceof List) {
+                value.eachWithIndex { item, index -> walk(item, "${location}[${index}]") }
+            }
+        }
+
+        fixtures.files.sort().each { fixture ->
+            def data = new JsonSlurper().parse(fixture, 'UTF-8')
+            def location = project.relativePath(fixture)
+            walk(data, location)
+            if (!fixture.name.startsWith('space-gifts-')) return
+            def products = [:]
+            data.products.each { product ->
+                require(product.id instanceof String && !product.id.isEmpty() && !products.containsKey(product.id),
+                        location, 'missing or duplicate gift design ID')
+                products[product.id] = product
+                require(product.issued >= 0 && product.supply >= 0 && product.stars >= 0,
+                        location, "negative gift terms ${product.id}")
+                require(!product.limited || product.supply > 0 && product.issued <= product.supply,
+                        location, "invalid finite supply ${product.id}")
+            }
+            def inventories = new HashSet<String>()
+            data.spaces.each { inventory ->
+                require(inventories.add(inventory.id), location, "duplicate inventory ${inventory.id}")
+                def owned = new HashSet<String>()
+                inventory.owned.each { gift ->
+                    require(owned.add(gift.id) && products.containsKey(gift.designId),
+                            location, "invalid owned gift ${gift.id}")
+                }
+                ['initialAvatar', 'initialName'].each { placement ->
+                    def selected = inventory[placement]
+                    require(!selected || owned.contains(selected), location,
+                            "${placement} is not owned by ${inventory.id}")
+                }
+            }
+            def collections = new HashSet<String>()
+            data.collections.each { collection ->
+                require(collections.add("${collection.spaceId}:${collection.id}"),
+                        location, "duplicate collection ${collection.id}")
+                def releases = new HashSet<String>()
+                collection.releaseIds.each { id ->
+                    require(releases.add(id) && products.containsKey(id) && products[id].authorId == collection.spaceId,
+                            location, "invalid collection release ${id}")
+                }
+            }
+        }
+
+        def lookup = { String method, String type, Map<String, String> names ->
+            def cases = names.collect { name, owner -> "            case \"${name}\": return ${owner}.${type}.${name};" }.join('\n')
+            """    static int ${method}(String name) {
+        if (name == null) return 0;
+        switch (name) {
+${cases}
+            default: return 0;
+        }
+    }
+"""
+        }
+        def labels = strings.findAll { name, owner ->
+            ['home_', 'messaging_', 'orbit_', 'subprofile_'].any { name.startsWith(it) }
+        }
+        def target = generatedResources.get().file('dev/enodia/spaces/demo/DemoResources.java').asFile
+        target.parentFile.mkdirs()
+        target.setText('package dev.enodia.spaces.demo;\n\nfinal class DemoResources {\n' +
+                '    private DemoResources() {}\n\n' + lookup('drawable', 'drawable', drawables) + '\n' +
+                lookup('string', 'string', labels) + '}\n', 'UTF-8')
+    }
+}
+
+android.sourceSets.main.java.srcDir(generatedResources)
+tasks.named('preBuild').configure { dependsOn(generateDemoResources) }

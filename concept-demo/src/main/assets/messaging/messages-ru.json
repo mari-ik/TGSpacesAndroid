@@ -1,0 +1,2334 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "language": "ru",
+  "threads": [
+    {
+      "id": "artem",
+      "kind": "direct",
+      "context": "personal",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Артём Соколов",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": true,
+      "muted": false,
+      "unread": 4,
+      "order": 120,
+      "messages": [
+        {
+          "id": "scenario-direct-artem-0",
+          "text": "Посмотрела твои кадры из Карелии. Очень красиво ✨",
+          "title": "",
+          "time": "09:10",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-artem-1",
+          "text": "Спасибо! Там невероятно спокойно. Думаю, тебе бы понравилось.",
+          "title": "",
+          "time": "09:14",
+          "date": "",
+          "sender": "Артём Соколов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-direct-artem-2",
+          "text": "Особенно понравилась серия у воды. Ты снимал утром?",
+          "title": "",
+          "time": "09:18",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-artem-3",
+          "text": "Да, вышел к озеру до рассвета. Свет меняется буквально за несколько минут.",
+          "title": "",
+          "time": "09:22",
+          "date": "",
+          "sender": "Артём Соколов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-direct-artem-4",
+          "text": "Сохранила идею для следующей поездки. Потом спрошу про маршрут.",
+          "title": "",
+          "time": "09:26",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-artem-5",
+          "text": "Конечно, пришлю точки и расскажу, куда лучше заехать.",
+          "title": "",
+          "time": "09:30",
+          "date": "",
+          "sender": "Артём Соколов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "anna",
+      "kind": "direct",
+      "context": "personal",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Анна Белова",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 110,
+      "messages": [
+        {
+          "id": "scenario-world-anna-r2-0",
+          "text": "На Патриках забронировала стол на двенадцать. Снимаем анонс наставничества?",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-anna-r2-1",
+          "text": "Да. Нужны короткое видео про окружение и фото для страницы программы.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-anna-r2-2",
+          "text": "Тогда возьму петличку. План разговора пришли сегодня, чтобы не писать его на месте.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-anna-r2-3",
+          "text": "Пришлю после разборов. Основной запрос — почему человек всё знает, но не выходит на новый доход.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-anna-r2-4",
+          "text": "Окей. И подтвердим заранее, можно ли снимать внутри, я администратору написала.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "sofia",
+      "kind": "direct",
+      "context": "astra",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "София Морозова",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": false,
+      "muted": false,
+      "unread": 3,
+      "order": 115,
+      "messages": [
+        {
+          "id": "scenario-world-sofia-r3-0",
+          "text": "Лина, пришли финальную пробу Дисы, пожалуйста. В пресс-папке лежат три почти одинаковые версии.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "София Морозова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-sofia-r3-1",
+          "text": "Сейчас найду ту, которую вчера утвердили на просмотре. Там добавили волоски по бокам.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-sofia-r3-2",
+          "text": "Да, нужна именно она. В интервью опять вопрос про бороду, а на приложенном фото её вообще не видно.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "София Морозова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-sofia-r3-3",
+          "text": "Отправлю и средний план из сборки, на нём она тоже почти не читается.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-sofia-r3-4",
+          "text": "Спасибо. Тогда сначала покажу материалы продюсеру, чтобы мы не отвечали по старой пробе.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "София Морозова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "ivan",
+      "kind": "direct",
+      "context": "creator",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Иван Павлов",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": false,
+      "muted": false,
+      "unread": 2,
+      "order": 95,
+      "messages": [
+        {
+          "id": "scenario-world-ivan-0",
+          "text": "Ты в воскресенье в книжный клуб идёшь? Я уже дочитал.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Иван Павлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-ivan-1",
+          "text": "Да. Только, пожалуйста, никаких намёков на финал.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-ivan-2",
+          "text": "Хорошо. Могу обсудить качество бумаги и драматургию закладки.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Иван Павлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-ivan-3",
+          "text": "Вот это безопасный уровень спойлеров. В пять у кофейни?",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-ivan-4",
+          "text": "Да. Возьму книгу для обмена.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Иван Павлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#d69cc5"
+    },
+    {
+      "id": "max",
+      "kind": "direct",
+      "context": "personal",
+      "spaceId": "",
+      "spaceName": "",
+      "name": "Максим Волков",
+      "artwork": "",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": true,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 80,
+      "messages": [
+        {
+          "id": "scenario-direct-max-0",
+          "text": "На выезд к озеру едешь? У меня в машине ещё два места.",
+          "title": "",
+          "time": "09:10",
+          "date": "",
+          "sender": "Максим Волков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-direct-max-1",
+          "text": "Да! Одно место можно за мной оставить?",
+          "title": "",
+          "time": "09:14",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-max-2",
+          "text": "Конечно. Встречаемся у станции, точка есть в теме про транспорт.",
+          "title": "",
+          "time": "09:18",
+          "date": "",
+          "sender": "Максим Волков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-direct-max-3",
+          "text": "Нашла. Возьму термос с кофе и камеру.",
+          "title": "",
+          "time": "09:22",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-direct-max-4",
+          "text": "Тогда до встречи. Если прогноз изменится, напишем в группе поездки.",
+          "title": "",
+          "time": "09:26",
+          "date": "",
+          "sender": "Максим Волков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "design-general",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "design",
+      "spaceName": "Telegram",
+      "name": "Помощь",
+      "artwork": "spaces_telegram_mark",
+      "tint": "#796ca0",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": true,
+      "unread": 12,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-design-general-0",
+          "text": "У меня в сохранённом 800 ссылок. Каждая на тот случай, когда у меня появится свободное время.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-general-1",
+          "text": "Проблема в том, что ссылка на организацию свободного времени тоже где-то там.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Максим Волков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-general-2",
+          "text": "Я начала с одного списка «На этой неделе». Не со всей жизни сразу. Уже легче.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-design-general-3",
+          "text": "Хороший подход. Вопросы по функциям лучше оставлять в теме «Как это работает» — там их проще потом найти.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Артём Соколов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-general-4",
+          "text": "Перенесла туда вопрос про уведомления. Ссылку на тайм-менеджмент пока не нашла 😅",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "telegram-authors",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "design",
+      "spaceName": "Telegram",
+      "name": "Авторы каналов",
+      "artwork": "spaces_telegram_mark",
+      "tint": "#796ca0",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-telegram-authors-0",
+          "text": "Как вы выбираете время публикации? Мой лучший пост почему-то всегда тот, который я выложила случайно.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-authors-1",
+          "text": "У меня пост, который писала два часа, собрал три реакции. Фото кружки — сорок.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-authors-2",
+          "text": "Кружка хотя бы не просит дочитать до конца. Попробуй вынести вывод в первую строку.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-telegram-authors-3",
+          "text": "И сравнивайте похожие темы, а не аналитическую статью с котом. У кота отдельная редакция.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Артём Соколов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-authors-4",
+          "text": "Ладно, сегодня проверю короткое вступление. Кота оставлю на резерв.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "telegram-bots",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "design",
+      "spaceName": "Telegram",
+      "name": "Боты и мини-аппы",
+      "artwork": "spaces_telegram_mark",
+      "tint": "#796ca0",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-telegram-bots-0",
+          "text": "Ищу мини-апп для выбора даты встречи. Нас шестеро, сейчас у каждого своё «мне в целом удобно».",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Максим Волков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-bots-1",
+          "text": "Для начала можно обычный опрос с несколькими вариантами. Без подключения чего-нибудь ещё.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-bots-2",
+          "text": "Да, а место уже выберете отдельно. Я однажды собрала идеальную форму на событие, на которое никто не смог прийти.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-telegram-bots-3",
+          "text": "Если всё-таки нужен бот, проверь, какую задачу он решает и какие данные запрашивает.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Артём Соколов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-telegram-bots-4",
+          "text": "Сделал опрос. Пятеро выбрали пятницу, шестой спросил, какую. Всё по плану.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Максим Волков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "design-feedback",
+      "kind": "channel",
+      "context": "personal",
+      "spaceId": "design",
+      "spaceName": "Telegram",
+      "name": "Обновления Telegram",
+      "artwork": "spaces_telegram_mark",
+      "tint": "#796ca0",
+      "visibleAtStart": true,
+      "canWrite": false,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 3,
+      "order": 1787616000000,
+      "messages": [
+        {
+          "id": "scenario-world-design-feedback-r2-0",
+          "text": "Версия Telegram для Apple Watch и смарт-часов на Android",
+          "title": "Приложения для смарт-часов, форматирование текста для ботов, ИИ-защитники групп и многое другое",
+          "time": "",
+          "date": "11 июня 2026",
+          "sender": "Telegram",
+          "forwardedFrom": "",
+          "photo": "message_watch_apps",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-feedback-r2-1",
+          "text": "Расширенное форматирование для создания блогов, статей и длинных постов.",
+          "title": "Расширенный текстовый редактор, сообщества, исчезающие сообщения в группах, 350 миллионов GIF-анимаций",
+          "time": "",
+          "date": "14 июля 2026",
+          "sender": "Telegram",
+          "forwardedFrom": "",
+          "photo": "message_communities_editor",
+          "own": false
+        },
+        {
+          "id": "scenario-world-design-feedback-r2-2",
+          "text": "Telegram исполнилось 13 лет, но это не повод прекращать ежемесячные обновления.",
+          "title": "Приветственные сообщения, кнопки в сообщениях и подписи к подаркам",
+          "time": "",
+          "date": "25 августа 2026",
+          "sender": "Telegram",
+          "forwardedFrom": "",
+          "photo": "message_welcome_messages",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "personal-notes",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "personal",
+      "spaceName": "Лина Орлова · бизнес-коуч",
+      "name": "Денежное мышление",
+      "artwork": "spaces_98494f53d96708",
+      "tint": "#9a6787",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795430100000,
+      "messages": [
+        {
+          "id": "scenario-world-personal-notes-r3-0",
+          "text": "Девочки, кто уже делал задание с новым чеком? Вчера написала клиентке 30 тысяч и потом полчаса хотелось отправить, что можно дешевле.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-1",
+          "text": "Я пока застряла на том, чтобы вообще произнести сумму вслух. Когда пишу в блокноте — нормально.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Мария Лебедева",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-2",
+          "text": "Аня, ты выдержала момент после отправки? Не стала объяснять цену и заранее давать скидку?",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-3",
+          "text": "Не стала. Она пока не ответила, и я уже думаю, что надо было оставить старую цену.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-4",
+          "text": "Вот здесь и начинается работа с ёмкостью. Ты уже сделала действие из новой точки, а внутри ещё хочется вернуться в знакомую. Запиши, чего именно боишься лишиться.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-5",
+          "text": "У меня вчера так же. Сказала стоимость и сразу начала перечислять всё, что ещё могу добавить бесплатно.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-6",
+          "text": "А если у клиента действительно нет такого бюджета? Это тоже мой блок?",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Мария Лебедева",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-7",
+          "text": "Чужой бюджет мы не контролируем. На разборе смотрим на твоё состояние: можешь ли ты спокойно назвать свою цену и выдержать любой ответ.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-8",
+          "text": "Поняла. Отправила наблюдения в домашку. Скидку не предлагаю.",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-9",
+          "text": "Лина, а голосом можно? У меня получилось шесть минут, текстом не собирается.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-personal-notes-r3-10",
+          "text": "Да, до эфира послушаю. В начале назови свой запрос одной фразой, чтобы я могла сразу взять тебя в разбор.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "photo-preparation",
+      "kind": "group",
+      "context": "personal",
+      "spaceId": "personal",
+      "spaceName": "Лина Орлова · бизнес-коуч",
+      "name": "Клуб 5:00",
+      "artwork": "spaces_98494f53d96708",
+      "tint": "#9a6787",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429920000,
+      "messages": [
+        {
+          "id": "scenario-world-photo-preparation-r3-0",
+          "text": "Доброе утро 🤍 Встала в 5:10. Воду, дыхание и дневник сделала. Сегодня намерение — не откладывать проявленность.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Мария Лебедева",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-1",
+          "text": "Тоже здесь. Вчера записала сторис и так и не выложила. Сегодня хочу всё-таки выйти с ними.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-2",
+          "text": "Аня, попробуй сегодня записывать не для тех, кто будет оценивать, а для той девушки, которой сейчас нужен именно твой опыт.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-3",
+          "text": "Я сделала настройку, но в пять пока очень тяжело. Вчера легла после часа.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-4",
+          "text": "Тогда начни с вечера: заверши дела и убери телефон за час до сна. Утреннее состояние мы создаём заранее.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-5",
+          "text": "Аудиопрактика на сегодня та же или будет новая?",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Мария Лебедева",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-6",
+          "text": "Сегодня повторяем настройку на новую норму. После неё запишите одно решение, которое приняли бы уже из точки Б.",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-7",
+          "text": "Выложила. Пока руки трясутся, но уже есть два ответа на сторис.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Анна Белова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-8",
+          "text": "Я решила забронировать съёмку для блога. Три месяца ждала, когда буду достаточно готова.",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-preparation-r3-9",
+          "text": "Сохраните эти сообщения. На встрече в конце недели посмотрим, как меняется ваша опора, когда вы выбираете действие.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "photo-delivery",
+      "kind": "channel",
+      "context": "personal",
+      "spaceId": "personal",
+      "spaceName": "Лина Орлова · бизнес-коуч",
+      "name": "Успех дня",
+      "artwork": "spaces_98494f53d96708",
+      "tint": "#9a6787",
+      "visibleAtStart": false,
+      "canWrite": false,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795428660000,
+      "messages": [
+        {
+          "id": "scenario-world-photo-delivery-r4-0",
+          "text": "Эту неделю провожу в Монако. Здесь особенно чувствуется, как окружение меняет масштаб мышления. Разговоры, решения, отношение к своему времени — всё на другом уровне.\n\nКогда ты постоянно выбираешь из позиции «мне пока рано», жизнь возвращает тебя в ту же точку. На новом уровне сначала нужно разрешить себе быть, а уже потом искать инструменты.\n\nОткрываю 12 мест в наставничество «На миллион» 🤍\n\nЗа четыре недели распакуем твою личность, найдём ограничения в денежной ёмкости и соберём позиционирование из твоей уникальности. С личными разборами и поддержкой в закрытом клубе.\n\nЕсли внутри уже есть отклик — оставляй заявку. На знакомстве посмотрим, подходим ли мы друг другу.",
+          "title": "✨ Твоя новая норма начинается с окружения",
+          "time": "10:05",
+          "date": "19 ноября",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "forwardedFrom": "",
+          "photo": "spaces_98494f53d96708",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-delivery-r4-1",
+          "text": "Практика на денежную ёмкость. Возьми блокнот и ответь честно, без попытки написать «правильно».\n\n1️⃣ Какой доход в месяц для тебя сейчас норма?\n2️⃣ На какой сумме появляется напряжение: «За что мне столько?»\n3️⃣ Какая ты в версии, для которой эта сумма — обычная жизнь?\n\nЗапиши первое ощущение в теле и мысль, которая пришла следом. Пока не объясняй её рынком, нишей или сезонностью. Сегодня мы смотрим на внутреннее разрешение принимать больше.\n\nВ клубе поделись своей точкой А и одним действием из новой версии себя. На вечернем разборе посмотрим, где ты сама удерживаешь прежний потолок.",
+          "title": "💸 Какую сумму тебе спокойно назвать?",
+          "time": "10:08",
+          "date": "21 ноября",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-photo-delivery-r4-2",
+          "text": "«Я не понимаю, чем отличаюсь от других» — самый частый запрос на личных разборах.\n\nТвоя уникальность уже есть. Она в твоём опыте, выборе, ценностях и том, что ты считаешь слишком обычным, чтобы об этом говорить.\n\nВ четверг в 19:00 будем доставать эти смыслы и собирать из них личный бренд ✨\n\nПодготовь три истории, после которых ты стала другой, и ответ на вопрос: какую трансформацию люди получают рядом с тобой?\n\n🎙 Возьму несколько участниц в живой разбор. Вопросы оставляйте в клубе. Запись получат все участницы наставничества.",
+          "title": "☕️ Распаковка личности: эфир в четверг",
+          "time": "10:11",
+          "date": "23 ноября",
+          "sender": "Лина Орлова · бизнес-коуч",
+          "forwardedFrom": "",
+          "photo": "message_lina_slow_morning",
+          "own": false
+        }
+      ],
+      "contextTint": ""
+    },
+    {
+      "id": "astra-product",
+      "kind": "group",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "Кольца власти · рабочий чат",
+      "name": "Сценарный отдел",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": true,
+      "muted": false,
+      "unread": 7,
+      "order": 1795430100000,
+      "messages": [
+        {
+          "id": "scenario-world-astra-product-r4-0",
+          "text": "Коллеги, замечания по лору теперь присылайте мне. Васю из согласования сценариев убрали.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-1",
+          "text": "А что случилось? Он вчера ещё присылал мне размеры эльфийских дверей.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-product-r4-2",
+          "text": "На планёрке опять сказал, что так не было у Толкина.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Данил Козлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-3",
+          "text": "Так он консультант по Толкину.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-product-r4-4",
+          "text": "Нам нужны варианты, как снять сцену, а не ещё один список, почему её нельзя снимать. По дверям он остаётся на связи.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-5",
+          "text": "Поняла. Тогда по хронологии сама сведу. Исильдур уже есть, кольца ещё не готовы. Даты в диалогах убираю.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-6",
+          "text": "И уточните, сколько лет мы с Дурином не виделись. Для меня это одна поездка, для него полжизни. На читке были две версии.",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Роберт Арамайо",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-7",
+          "text": "Оставляем двадцать лет. Цифра есть в сцене, по ней и играем.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-8",
+          "text": "По кузне нужен ответ до обеда. Декорация собирается под два рабочих места или под одно?",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-product-r4-9",
+          "text": "Два. Халбранд всё ещё работает рядом с Келебримбором.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-product-r4-10",
+          "text": "Тогда пришлите актуальную сцену, пожалуйста. У меня он пока объясняет, что такое сплав.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Чарльз Эдвардс",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "office-help",
+      "kind": "group",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "Кольца власти · рабочий чат",
+      "name": "Монтаж и PR",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795431180000,
+      "messages": [
+        {
+          "id": "scenario-world-office-help-r4-0",
+          "text": "Пришёл вопрос по титру «Мордор». Мы действительно показываем, как одно название стирается и появляется другое? Это финальная графика?",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "София Морозова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-1",
+          "text": "Да, вариант из последнего согласования. Без карты, прямо поверх кадра.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Данил Козлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-2",
+          "text": "После извержения и вида вулкана? Там уже всё понятно по картинке.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-help-r4-3",
+          "text": "Оставляем. Нужно явно зафиксировать новое название региона.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-4",
+          "text": "Хорошо. По облаку пепла тогда нужен ответ: оно проходит прямо через Галадриэль, а в следующей сцене на ней только грязь. Ожоги добавлять?",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Данил Козлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-5",
+          "text": "На ней нет. На части массовки остаются, как в гримёрных пробах.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-6",
+          "text": "Я поэтому и спрашивала про температуру облака. Костюм у неё тоже целый, мы даже края не подпалили.",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-help-r4-7",
+          "text": "Пересъёмки не будет. Держимся отснятого материала.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-8",
+          "text": "Ещё для интервью нужна формулировка про орка с семьёй. Почему он сомневается, стоит ли идти на войну, если отряд продолжает жечь поселения?",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "София Морозова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-9",
+          "text": "Для него свой дом и семья важнее приказа. Хотели показать, что не все орки одинаково хотят воевать.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-10",
+          "text": "Поняла. Тогда пишу именно про его личный мотив. Общую фразу «они просто хотят, чтобы их оставили в покое» лучше не давать.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "София Морозова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-11",
+          "text": "Скиньте финальный текст, пожалуйста. Его ещё будут резать в короткий ролик, там контекст легко потеряется.",
+          "title": "",
+          "time": "10:38",
+          "date": "",
+          "sender": "Данил Козлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-12",
+          "text": "И приложите актуальный кадр Дисы. В пресс-папке до сих пор проба без последних правок грима.",
+          "title": "",
+          "time": "10:41",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-help-r4-13",
+          "text": "По интервью ещё вопрос. В документе одним блоком идут цвет кожи актёров, стрижки эльфов и борода Дисы. На всё оставляем общий ответ про разнообразие?",
+          "title": "",
+          "time": "10:44",
+          "date": "",
+          "sender": "София Морозова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-14",
+          "text": "Нет. Кастинг не пересматриваем. По волосам и гриму — решение художественного департамента.",
+          "title": "",
+          "time": "10:47",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-help-r4-15",
+          "text": "Тогда уберите мой отдел из ответа про кастинг, пожалуйста. Я согласовывала парики и грим, не состав актёров.",
+          "title": "",
+          "time": "10:50",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-help-r4-16",
+          "text": "Разнесу. Сюда пришлю блок про образы, кастинг отдельно отправлю продюсеру.",
+          "title": "",
+          "time": "10:53",
+          "date": "",
+          "sender": "София Морозова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "office-kitchen",
+      "kind": "group",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "Кольца власти · рабочий чат",
+      "name": "Грим и массовка",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795430640000,
+      "messages": [
+        {
+          "id": "scenario-world-office-kitchen-r4-0",
+          "text": "Грим, по эльфийской массовке: короткие стрижки уже финально утверждены? Парики из прошлой заявки снимаю?",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-1",
+          "text": "Да, снимаем. Длинные волосы не должны быть у всех.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-2",
+          "text": "Мне между сценами подравнивать виски? На досъёмке сейчас будет заметна разница.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Исмаэль Крус Кордова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-3",
+          "text": "Да, сначала фото на continuity. И уши проверьте до выхода, на общем плане часть массовки совсем не читается как эльфы.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-4",
+          "text": "Волосы на общем плане потом не добавляем, верно? Чтобы я не держал под это резерв.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Данил Козлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-5",
+          "text": "Верно. Дополнительные работы по волосам не согласованы.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-6",
+          "text": "Дисе на пробе добавили бороду или нет? В листе персонажа написано «едва заметная».",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-7",
+          "text": "Оставили тонкие волоски по бокам. На портретной пробе видно, на среднем плане почти нет.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-8",
+          "text": "Оставляем утверждённый грим. Полноценную бороду не возвращаем.",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-9",
+          "text": "Тогда нужен финальный кадр с цветокоррекцией. Иначе в описании пишем одно, а зритель видит другое.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-10",
+          "text": "По мохноногам есть свежие фото костюмов? Вчера на волосах были ветки, сегодня ещё ягоды и сухая трава.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Данил Козлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-11",
+          "text": "Сегодняшний вариант финальный. Только закрепите всё до сцены с телегой, у двух человек после каждого дубля осыпается.",
+          "title": "",
+          "time": "10:38",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-12",
+          "text": "Мою боевую сцену во сколько? Сижу в гриме с семи.",
+          "title": "",
+          "time": "10:41",
+          "date": "",
+          "sender": "Исмаэль Крус Кордова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-office-kitchen-r4-13",
+          "text": "После общего. Сейчас поправляют телегу, у неё снова уводит колесо.",
+          "title": "",
+          "time": "10:44",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "astra-research",
+      "kind": "group",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "Кольца власти · рабочий чат",
+      "name": "Лор-консультация",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795430280000,
+      "messages": [
+        {
+          "id": "scenario-world-astra-research-r4-0",
+          "text": "Нужна короткая справка для режиссёра: где Галадриэль прыгает с корабля и сколько ей оттуда до берега.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-1",
+          "text": "Мы это расстояние на карте уже считали. Там не несколько часов вплавь.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-research-r4-2",
+          "text": "На экране расстояния не будет. Нам важен её отказ вернуться в Валинор.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-3",
+          "text": "Я могу сыграть, что решение импульсивное. Но у неё есть какой-то план после прыжка?",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Морфидд Кларк",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-4",
+          "text": "До встречи с плотом — нет. Она рассчитывает на себя.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-5",
+          "text": "Тогда убираю из постановочного плана берег. У меня он остался с ранней версии.",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-research-r4-6",
+          "text": "По мохноногам тоже уточнение. Мы оставляем песню про то, что никто не идёт один, перед сценой, где семью Нори ставят в конец каравана?",
+          "title": "",
+          "time": "10:23",
+          "date": "",
+          "sender": "Данил Козлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-7",
+          "text": "Да. Для общины это традиция, а для её семьи — наказание.",
+          "title": "",
+          "time": "10:26",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-8",
+          "text": "Просто отец с травмой ноги. Они же понимают, что он не сможет идти в этом темпе.",
+          "title": "",
+          "time": "10:29",
+          "date": "",
+          "sender": "Данил Козлов",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-9",
+          "text": "Это и есть давление на Нори. Если община будет их ждать, у нас пропадут ставки.",
+          "title": "",
+          "time": "10:32",
+          "date": "",
+          "sender": "Павел Новиков",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-astra-research-r4-10",
+          "text": "В справке тогда не пишем «они никогда не бросают своих». Эта фраза ещё стоит в описании для художников.",
+          "title": "",
+          "time": "10:35",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-astra-research-r4-11",
+          "text": "Убрала. Оставила кочевую общину и строгие правила перехода.",
+          "title": "",
+          "time": "10:38",
+          "date": "",
+          "sender": "Алиса Ким",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "example-folder-astra-team-0-0",
+      "kind": "channel",
+      "context": "astra",
+      "spaceId": "astra-team",
+      "spaceName": "Кольца власти · рабочий чат",
+      "name": "Объявления со съёмок",
+      "artwork": "spaces_2009f825b24196",
+      "tint": "#54728f",
+      "visibleAtStart": true,
+      "canWrite": false,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795428660000,
+      "messages": [
+        {
+          "id": "scenario-world-example-folder-astra-team-0-0-r4-0",
+          "text": "Завтра сбор в 06:30, первый кадр в 08:00. Сначала снимаем кузню, после обеда — массовку Эрегиона.\n\nХудожественный отдел: к 12:00 принести на площадку оба варианта колец. Гриму — фото бороды Дисы после последнего согласования. Длинные парики для эльфийской массовки в заявку не включать, утверждён короткий вариант.",
+          "title": "Вызывной лист · изменения",
+          "time": "10:05",
+          "date": "19 ноября",
+          "sender": "Кольца власти · рабочий чат",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-example-folder-astra-team-0-0-r4-1",
+          "text": "В 14:00 на малой площадке разбираем освобождение Галадриэль. Нужны Морфидд, Роберт, режиссёр и реквизитор.\n\nПоцелуй остаётся в сцене. Передачу булавки снимаем отдельной вставкой. Просьба принести рабочий замок, чтобы проверить действие до основного дубля.",
+          "title": "Эпизод 7 · репетиция",
+          "time": "10:08",
+          "date": "21 ноября",
+          "sender": "Кольца власти · рабочий чат",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-example-folder-astra-team-0-0-r4-2",
+          "text": "В 17:30 смотрим эпизоды с извержением и переходом Южных земель в Мордор.\n\nОтделам заранее проверить: степень ожогов и загрязнения костюмов, непрерывность пепла, финальный титр с названием региона. Замечания присылайте с таймкодами до 16:00.",
+          "title": "Просмотр сборки",
+          "time": "10:11",
+          "date": "23 ноября",
+          "sender": "Кольца власти · рабочий чат",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#b69af2"
+    },
+    {
+      "id": "creator-sketches",
+      "kind": "group",
+      "context": "creator",
+      "spaceId": "creator-studio",
+      "spaceName": "Ещё главу",
+      "name": "Книжный чат",
+      "artwork": "spaces_b3f318ca30489d",
+      "tint": "#9a6787",
+      "visibleAtStart": true,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 2,
+      "order": 1795429200000,
+      "messages": [
+        {
+          "id": "scenario-world-creator-sketches-r2-0",
+          "text": "Зашла в книжный просто посмотреть. Посмотрела четыре книги. Теперь они дома.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Полина Сергеева",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-1",
+          "text": "Покупать книги и читать книги — у меня два разных хобби. Первое почему-то получается регулярнее.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-2",
+          "text": "Я называю это библиотекой возможностей. Она очень убедительно смотрит на меня с полки.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-3",
+          "text": "Поставил правило: одна прочитанная — одна новая. Через неделю начал считать буклеты.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Кирилл Андреев",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-4",
+          "text": "Ладно, сегодня читаю хотя бы главу. Не отзыв на книгу. Саму книгу.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Полина Сергеева",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-creator-sketches-r2-5",
+          "text": "Поддерживаю. Я тоже закрываю приложение со списком чтения и открываю текст 😅",
+          "title": "",
+          "time": "10:20",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        }
+      ],
+      "contextTint": "#d69cc5"
+    },
+    {
+      "id": "club-books",
+      "kind": "group",
+      "context": "creator",
+      "spaceId": "creator-studio",
+      "spaceName": "Ещё главу",
+      "name": "Читаем «Пиранези»",
+      "artwork": "spaces_b3f318ca30489d",
+      "tint": "#9a6787",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-club-books-r2-0",
+          "text": "Я в самом начале «Пиранези». Сначала пыталась всё запомнить, потом решила просто идти за текстом.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-club-books-r2-1",
+          "text": "Мне так было лучше. Атмосфера важнее попытки сразу нарисовать правильную схему.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Кирилл Андреев",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-club-books-r2-2",
+          "text": "Хорошо, что сказала. Я уже достала блокнот и едва не превратила чтение в рабочий проект.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-club-books-r2-3",
+          "text": "Без спойлеров: можно не понимать всё с первой главы. В этом и есть удовольствие.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Полина Сергеева",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-club-books-r2-4",
+          "text": "Тогда продолжаю. В тему с финалом пока даже курсор не заношу.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#d69cc5"
+    },
+    {
+      "id": "book-exchange",
+      "kind": "group",
+      "context": "creator",
+      "spaceId": "creator-studio",
+      "spaceName": "Ещё главу",
+      "name": "Книгообмен",
+      "artwork": "spaces_b3f318ca30489d",
+      "tint": "#9a6787",
+      "visibleAtStart": false,
+      "canWrite": true,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795429020000,
+      "messages": [
+        {
+          "id": "scenario-world-book-exchange-r2-0",
+          "text": "Отдам «Понедельник начинается в субботу», бумага. Состояние хорошее, закладок из чеков внутри уже нет.",
+          "title": "",
+          "time": "10:05",
+          "date": "",
+          "sender": "Кирилл Андреев",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-exchange-r2-1",
+          "text": "Заберу на встрече! Могу принести «Пиранези», если кому-то нужен бумажный экземпляр.",
+          "title": "",
+          "time": "10:08",
+          "date": "",
+          "sender": "Лина Орлова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": true
+        },
+        {
+          "id": "scenario-world-book-exchange-r2-2",
+          "text": "Можно мне после тебя? Готова ждать, не хочу покупать третью версию одной книги.",
+          "title": "",
+          "time": "10:11",
+          "date": "",
+          "sender": "Ева Смирнова",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-exchange-r2-3",
+          "text": "Записала очередь. Книги передаём, людей в залог не оставляем.",
+          "title": "",
+          "time": "10:14",
+          "date": "",
+          "sender": "Полина Сергеева",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-exchange-r2-4",
+          "text": "Отлично. В воскресенье принесу. И пакет побольше — на всякий случай.",
+          "title": "",
+          "time": "10:17",
+          "date": "",
+          "sender": "Кирилл Андреев",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#d69cc5"
+    },
+    {
+      "id": "book-announcements",
+      "kind": "channel",
+      "context": "creator",
+      "spaceId": "creator-studio",
+      "spaceName": "Ещё главу",
+      "name": "Анонсы клуба",
+      "artwork": "spaces_b3f318ca30489d",
+      "tint": "#9a6787",
+      "visibleAtStart": true,
+      "canWrite": false,
+      "needsReply": false,
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "order": 1795428660000,
+      "messages": [
+        {
+          "id": "scenario-world-book-announcements-r2-0",
+          "text": "Читаем роман Сюзанны Кларк. Можно идти в своём темпе: в группе есть отдельная тема без спойлеров.\n\nПокупать новое издание не обязательно. Библиотека тоже считается книжным магазином с хорошей системой возврата.",
+          "title": "Книга месяца — «Пиранези»",
+          "time": "10:05",
+          "date": "19 ноября",
+          "sender": "Ещё главу",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-announcements-r2-1",
+          "text": "В 17:00 собираемся обсудить книгу месяца. Кто не успел дочитать, может прийти послушать: предупреждение о спойлерах будет до обсуждения, а не после.\n\nВопросы и участие отмечаем в теме «К встрече».",
+          "title": "Встречаемся в воскресенье",
+          "time": "10:08",
+          "date": "21 ноября",
+          "sender": "Ещё главу",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        },
+        {
+          "id": "scenario-world-book-announcements-r2-2",
+          "text": "Открыли отдельную группу для книгообмена. Пишите название, город и состояние. Домашние адреса согласовывайте лично.\n\nМожно принести книгу на встречу. Унести только одну — необязательная, но красивая цель.",
+          "title": "Обмен бумажными книгами",
+          "time": "10:11",
+          "date": "23 ноября",
+          "sender": "Ещё главу",
+          "forwardedFrom": "",
+          "photo": "",
+          "own": false
+        }
+      ],
+      "contextTint": "#d69cc5"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-artem",
+      "publisher": "artem",
+      "space": false,
+      "context": "personal",
+      "image": "identity_lake",
+      "time": "25 минут назад",
+      "text": "Утро у воды. Без планов и уведомлений.",
+      "seen": false
+    },
+    {
+      "id": "story-anna",
+      "publisher": "anna",
+      "space": false,
+      "context": "personal",
+      "image": "feed_d0d8a3af212241dbdc6d",
+      "time": "1 час назад",
+      "text": "Идеальная компания на вечер 📖",
+      "seen": false
+    },
+    {
+      "id": "story-sofia",
+      "publisher": "sofia",
+      "space": false,
+      "context": "astra",
+      "image": "identity_workspace",
+      "time": "40 минут назад",
+      "text": "Готовим демо новой версии. Сегодня в 15:00.",
+      "seen": false
+    },
+    {
+      "id": "story-max",
+      "publisher": "max",
+      "space": false,
+      "context": "personal",
+      "image": "feed_7a774783a8646b899994",
+      "time": "2 часа назад",
+      "text": "Кажется, мы нашли маршрут на выходные.",
+      "seen": true
+    },
+    {
+      "id": "story-ivan",
+      "publisher": "ivan",
+      "space": false,
+      "context": "north",
+      "image": "identity_workspace",
+      "time": "1 час назад",
+      "text": "Согласовали концепцию. Маленькая победа команды.",
+      "seen": false
+    },
+    {
+      "id": "story-eva",
+      "publisher": "eva",
+      "space": false,
+      "context": "creator",
+      "image": "feed_e35387073ed48b8ab001",
+      "time": "30 минут назад",
+      "text": "Собираем новую историю для канала.",
+      "seen": false
+    },
+    {
+      "id": "story-maria",
+      "publisher": "maria",
+      "space": false,
+      "context": "personal",
+      "image": "identity_career_trail_cover",
+      "time": "15 минут назад",
+      "text": "Длинная прогулка и ни одного рабочего уведомления ✨",
+      "seen": false
+    },
+    {
+      "id": "story-alisa",
+      "publisher": "alisa",
+      "space": false,
+      "context": "astra",
+      "image": "feed_d0d8a3af212241dbdc6d",
+      "time": "15 минут назад",
+      "text": "Читаем результаты исследования. Завтра покажем команде.",
+      "seen": false
+    },
+    {
+      "id": "story-polina",
+      "publisher": "polina",
+      "space": false,
+      "context": "creator",
+      "image": "feed_7a774783a8646b899994",
+      "time": "15 минут назад",
+      "text": "Ищу цвета для новой серии иллюстраций 🌿",
+      "seen": false
+    },
+    {
+      "id": "context-story-design",
+      "publisher": "design",
+      "space": true,
+      "context": "personal",
+      "image": "spaces_telegram_mark",
+      "time": "Сегодня",
+      "text": "Новости приложения, помощь и разговоры с другими пользователями",
+      "seen": false
+    },
+    {
+      "id": "context-story-personal",
+      "publisher": "personal",
+      "space": true,
+      "context": "personal",
+      "image": "spaces_98494f53d96708",
+      "time": "Сегодня",
+      "text": "Мышление, личный бренд и кофе на Патриках",
+      "seen": false
+    },
+    {
+      "id": "context-story-astra-team",
+      "publisher": "astra-team",
+      "space": true,
+      "context": "astra",
+      "image": "spaces_2009f825b24196",
+      "time": "Сегодня",
+      "text": "Съёмочная группа · сезоны 1–2",
+      "seen": false
+    },
+    {
+      "id": "context-story-creator-studio",
+      "publisher": "creator-studio",
+      "space": true,
+      "context": "creator",
+      "image": "spaces_b3f318ca30489d",
+      "time": "Сегодня",
+      "text": "Книжный клуб · читаем, обсуждаем и обмениваемся",
+      "seen": false
+    }
+  ],
+  "contacts": {
+    "artem": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Личные"
+        }
+      ],
+      "online": true
+    },
+    "anna": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Личные"
+        }
+      ],
+      "online": false
+    },
+    "max": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Личные"
+        }
+      ],
+      "online": false
+    },
+    "maria": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Личные"
+        }
+      ],
+      "online": true
+    },
+    "sofia": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Коллеги"
+        }
+      ],
+      "online": true
+    },
+    "danil": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Коллеги"
+        }
+      ],
+      "online": false
+    },
+    "ivan": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Коллеги"
+        }
+      ],
+      "online": true
+    },
+    "eva": {
+      "tags": [
+        {
+          "id": "tag_3",
+          "label": "Творчество"
+        }
+      ],
+      "online": true
+    },
+    "kirill": {
+      "tags": [
+        {
+          "id": "tag_3",
+          "label": "Творчество"
+        }
+      ],
+      "online": false
+    },
+    "olga": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Личные"
+        }
+      ],
+      "online": false
+    },
+    "nikita": {
+      "tags": [
+        {
+          "id": "tag_1",
+          "label": "Личные"
+        }
+      ],
+      "online": true
+    },
+    "alisa": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Коллеги"
+        }
+      ],
+      "online": false
+    },
+    "pavel": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Коллеги"
+        }
+      ],
+      "online": true
+    },
+    "daria": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Коллеги"
+        }
+      ],
+      "online": false
+    },
+    "roman": {
+      "tags": [
+        {
+          "id": "tag_0",
+          "label": "Коллеги"
+        }
+      ],
+      "online": false
+    },
+    "polina": {
+      "tags": [
+        {
+          "id": "tag_3",
+          "label": "Творчество"
+        }
+      ],
+      "online": true
+    },
+    "rop-galadriel": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Съёмочная группа"
+        }
+      ],
+      "online": true
+    },
+    "rop-sauron": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Съёмочная группа"
+        }
+      ],
+      "online": true
+    },
+    "rop-elrond": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Съёмочная группа"
+        }
+      ],
+      "online": true
+    },
+    "rop-celebrimbor": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Съёмочная группа"
+        }
+      ],
+      "online": true
+    },
+    "rop-arondir": {
+      "tags": [
+        {
+          "id": "tag_2",
+          "label": "Съёмочная группа"
+        }
+      ],
+      "online": true
+    }
+  }
+}

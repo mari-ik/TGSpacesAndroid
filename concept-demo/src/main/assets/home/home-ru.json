@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "referenceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "language": "ru",
+  "home": {
+    "shortcuts": [
+      {
+        "id": "spaces",
+        "label": "Мои пространства",
+        "subtitle": "Все мои пространства",
+        "icon": "layers",
+        "destination": "spaces",
+        "logo": null,
+        "unread": 0
+      },
+      {
+        "id": "chat:artem",
+        "label": "Артём Соколов",
+        "subtitle": "Личный чат",
+        "icon": "chat",
+        "destination": "chat:artem",
+        "logo": "home_avatar_artem",
+        "unread": 4
+      },
+      {
+        "id": "saved",
+        "label": "Избранное",
+        "subtitle": "Заметки и списки",
+        "icon": "bookmark",
+        "destination": "saved",
+        "logo": null,
+        "unread": 0
+      },
+      {
+        "id": "assistant",
+        "label": "Мой ассистент",
+        "subtitle": "Личный помощник",
+        "icon": "bot",
+        "destination": "assistant:personal",
+        "logo": null,
+        "unread": 0
+      },
+      {
+        "id": "updates",
+        "label": "Обновления Telegram",
+        "subtitle": "Telegram",
+        "icon": "send",
+        "destination": "chat:design-feedback",
+        "logo": null,
+        "unread": 3
+      }
+    ],
+    "features": [
+      {
+        "id": "premium",
+        "title": "Premium",
+        "summary": "Подписка Telegram",
+        "icon": "sparkle",
+        "destination": "info:premium",
+        "installed": null,
+        "logo": null
+      },
+      {
+        "id": "stars",
+        "title": "Stars",
+        "summary": "Покупки и подарки",
+        "icon": "star",
+        "destination": "info:stars",
+        "installed": null,
+        "logo": null
+      },
+      {
+        "id": "gifts",
+        "title": "Подарки",
+        "summary": "Полученные",
+        "icon": "gift",
+        "destination": "profile-gifts",
+        "installed": null,
+        "logo": null
+      },
+      {
+        "id": "wallet",
+        "title": "Кошелёк",
+        "summary": "TON и крипто",
+        "icon": "ton",
+        "destination": "market:miniapps:wallet",
+        "installed": true,
+        "logo": null
+      },
+      {
+        "id": "fragment",
+        "title": "Fragment",
+        "summary": "Имена и номера",
+        "icon": "fragment",
+        "destination": "info:fragment",
+        "installed": null,
+        "logo": null
+      },
+      {
+        "id": "cocoon",
+        "title": "Cocoon",
+        "summary": "Вычисления",
+        "icon": "ton",
+        "destination": "market:miniapps:cocoon",
+        "installed": false,
+        "logo": "home_cocoon"
+      }
+    ],
+    "marketBanner": {
+      "title": "Telegram под ваши задачи",
+      "subtitle": "Боты, мини-аппы и ассистенты",
+      "logo": "home_market_puzzle"
+    },
+    "marketCategories": [
+      {
+        "id": "bots",
+        "label": "Боты",
+        "kind": "bots",
+        "tag": "",
+        "icon": "chat"
+      },
+      {
+        "id": "miniapps",
+        "label": "Мини-аппы",
+        "kind": "miniapps",
+        "tag": "",
+        "icon": "grid"
+      },
+      {
+        "id": "assistants",
+        "label": "Ассистенты",
+        "kind": "assistants",
+        "tag": "",
+        "icon": "sparkle"
+      },
+      {
+        "id": "work",
+        "label": "Работа",
+        "kind": "bots",
+        "tag": "Планирование",
+        "icon": "briefcase"
+      }
+    ]
+  },
+  "catalog": {
+    "defaultKind": "miniapps",
+    "entries": [
+      {
+        "id": "botfather",
+        "kind": "bots",
+        "public": true,
+        "name": "BotFather",
+        "tagline": "Создание и настройка ботов",
+        "description": "Официальный инструмент Telegram: создайте бота, задайте имя, описание и команды, управляйте его настройками.",
+        "icon": "settings",
+        "logo": "extension_botfather",
+        "tint": "#83b6ee",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Для разработчиков",
+          "Автоматизация"
+        ],
+        "searchNames": [],
+        "username": "BotFather",
+        "rating": 4.9,
+        "ratingCount": 12400,
+        "downloads": 8070000,
+        "rankingDownloads": 8070000,
+        "rankingRating": 4.9,
+        "features": [
+          "Создавать и настраивать ботов",
+          "Менять имя, описание и команды",
+          "Управлять существующими ботами"
+        ],
+        "previewTasks": [
+          "Создать нового бота",
+          "Обновить описание и команды"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Создала бота и настроила команды без лишних переходов."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Удобно управлять несколькими ботами в одном месте."
+          }
+        ]
+      },
+      {
+        "id": "skeddy",
+        "kind": "bots",
+        "public": true,
+        "name": "Skeddy",
+        "tagline": "Напоминания обычным сообщением",
+        "description": "Напишите, о чём и когда напомнить. Skeddy пришлёт сообщение в нужное время; повторяющиеся напоминания и заметки можно настроить в веб-интерфейсе.",
+        "icon": "bell",
+        "logo": "extension_skeddy",
+        "tint": "#b6b3ec",
+        "letter": null,
+        "developer": "Skeddy",
+        "official": false,
+        "tags": [
+          "Планирование",
+          "Заметки"
+        ],
+        "searchNames": [],
+        "username": "SkeddyBot",
+        "rating": 4.7,
+        "ratingCount": 1800,
+        "downloads": 214000,
+        "rankingDownloads": 214000,
+        "rankingRating": 4.7,
+        "features": [
+          "Создавать напоминания из текста",
+          "Настраивать повторение",
+          "Хранить заметки без даты"
+        ],
+        "previewTasks": [
+          "Напомнить о звонке завтра",
+          "Повторять оплату интернета каждый месяц"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Написала напоминание обычным сообщением — очень удобно."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Повторяющиеся задачи помогают не забывать о мелочах."
+          }
+        ]
+      },
+      {
+        "id": "gif",
+        "kind": "bots",
+        "public": true,
+        "name": "GIF",
+        "tagline": "Поиск GIF прямо в переписке",
+        "description": "Введите @gif и поисковое слово в поле сообщения любого чата. Выберите GIF и отправьте его собеседнику.",
+        "icon": "image",
+        "logo": "extension_gif",
+        "tint": "#94c8bc",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Творчество",
+          "Общение"
+        ],
+        "searchNames": [],
+        "username": "gif",
+        "rating": 4.8,
+        "ratingCount": 9600,
+        "downloads": 5200000,
+        "rankingDownloads": 5200000,
+        "rankingRating": 4.8,
+        "features": [
+          "Искать GIF по ключевому слову",
+          "Выбирать результат перед отправкой",
+          "Работать в строке сообщения"
+        ],
+        "previewTasks": [
+          "Найти GIF для поздравления",
+          "Отправить реакцию в чат"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Быстро нахожу подходящие реакции прямо в чате."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Хорошо работает поиск по короткому запросу."
+          }
+        ]
+      },
+      {
+        "id": "wallet",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Wallet",
+        "tagline": "Криптокошелёк в Telegram",
+        "description": "Кошелёк от The Open Platform для покупки, хранения и переводов криптоактивов в Telegram. Wallet переименован в Walt; условия и доступность операций зависят от сервиса.",
+        "icon": "briefcase",
+        "logo": "extension_wallet",
+        "tint": "#83b6ee",
+        "letter": null,
+        "developer": "The Open Platform",
+        "official": false,
+        "tags": [
+          "Финансы"
+        ],
+        "searchNames": [
+          "Walt",
+          "Кошелёк"
+        ],
+        "username": "wallet",
+        "rating": 4.9,
+        "ratingCount": 32000,
+        "downloads": 12400000,
+        "rankingDownloads": 12400000,
+        "rankingRating": 4.9,
+        "features": [
+          "Получать и отправлять криптоактивы",
+          "Управлять активами внутри Telegram",
+          "Использовать доступные функции кошелька"
+        ],
+        "previewTasks": [
+          "Получить перевод",
+          "Посмотреть свои активы"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Всё нужное для работы с кошельком собрано на одном экране."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Удобно быстро вернуться к истории операций."
+          }
+        ]
+      },
+      {
+        "id": "cocoon",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Cocoon",
+        "tagline": "Вычислительная сеть Telegram",
+        "description": "Предоставляйте мощности совместимых GPU-серверов для обработки ИИ-запросов и получайте вознаграждение в TON. Cocoon объединяет владельцев оборудования и разработчиков в сеть с защищённым исполнением моделей.",
+        "icon": "layers",
+        "logo": "extension_cocoon",
+        "tint": "#b8a3ec",
+        "letter": null,
+        "developer": "Telegram",
+        "official": false,
+        "tags": [
+          "Вычисления",
+          "Для разработчиков"
+        ],
+        "searchNames": [],
+        "username": null,
+        "rating": 4.8,
+        "ratingCount": 4100,
+        "downloads": 326000,
+        "rankingDownloads": 326000,
+        "rankingRating": 4.8,
+        "features": [
+          "Обработка ИИ-запросов на ваших GPU",
+          "Защищённое выполнение моделей (TEE)",
+          "Вознаграждение в TON за вычисления"
+        ],
+        "previewTasks": [
+          "Подготовить совместимый GPU-сервер",
+          "Разобраться, как работают узлы Cocoon"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Понятная панель: вижу состояние узлов и начисления в одном месте."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Удобно, что установка Worker разбита на последовательные шаги."
+          }
+        ]
+      },
+      {
+        "id": "tribute",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Tribute",
+        "tagline": "Подписки и поддержка авторов",
+        "description": "Сервис монетизации Telegram-каналов: платные подписки, донаты и продажа товаров. Автор управляет предложениями и платежами в мини-аппе.",
+        "icon": "heart",
+        "logo": "extension_tribute",
+        "tint": "#dda7b6",
+        "letter": null,
+        "developer": "TRBT Limited · The Open Platform",
+        "official": false,
+        "tags": [
+          "Для авторов",
+          "Финансы"
+        ],
+        "searchNames": [],
+        "username": "tribute",
+        "rating": 4.8,
+        "ratingCount": 5600,
+        "downloads": 1800000,
+        "rankingDownloads": 1800000,
+        "rankingRating": 4.8,
+        "features": [
+          "Создавать платные подписки",
+          "Принимать донаты",
+          "Продавать цифровые и физические товары"
+        ],
+        "previewTasks": [
+          "Открыть подписку на закрытый канал",
+          "Добавить возможность поддержать автора"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Подписками удобно управлять из Telegram."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Хорошо, что поддержка автора не требует отдельного приложения."
+          }
+        ]
+      },
+      {
+        "id": "stickers",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Stickers",
+        "tagline": "Ваши наборы стикеров и эмодзи",
+        "description": "Официальный мини-апп Telegram для создания и управления наборами стикеров и эмодзи. Основные функции также доступны командами бота.",
+        "icon": "sparkle",
+        "logo": "extension_stickers",
+        "tint": "#c9b1e6",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Творчество",
+          "Для авторов"
+        ],
+        "searchNames": [],
+        "username": "Stickers",
+        "rating": 4.9,
+        "ratingCount": 8400,
+        "downloads": 3100000,
+        "rankingDownloads": 3100000,
+        "rankingRating": 4.9,
+        "features": [
+          "Создавать наборы стикеров и эмодзи",
+          "Управлять своими наборами",
+          "Смотреть статистику использования"
+        ],
+        "previewTasks": [
+          "Собрать авторский стикерпак",
+          "Загрузить анимированные эмодзи"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Все мои наборы легко найти и обновить."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Создать свой стикерпак оказалось совсем несложно."
+          }
+        ]
+      },
+      {
+        "id": "durgerking",
+        "kind": "miniapps",
+        "public": true,
+        "name": "Durger King",
+        "tagline": "Пример магазина от Telegram",
+        "description": "Официальный пример Mini App: выбор вымышленных блюд и оформление заказа. Показывает, как магазин может работать внутри Telegram; настоящую еду не доставляет.",
+        "icon": "box",
+        "logo": "extension_durgerking",
+        "tint": "#e1bd8b",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Покупки",
+          "Для разработчиков"
+        ],
+        "searchNames": [],
+        "username": "DurgerKingBot",
+        "rating": 4.6,
+        "ratingCount": 760,
+        "downloads": 124000,
+        "rankingDownloads": 124000,
+        "rankingRating": 4.6,
+        "features": [
+          "Выбирать товары из меню",
+          "Собирать корзину",
+          "Изучить пример оформления заказа"
+        ],
+        "previewTasks": [
+          "Посмотреть пример магазина",
+          "Собрать учебный заказ"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Хороший пример того, как может выглядеть магазин."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Понятное меню и удобная корзина."
+          }
+        ]
+      },
+      {
+        "id": "mira",
+        "kind": "assistants",
+        "public": true,
+        "name": "Mira",
+        "tagline": "Задачи, сводки и работа с сервисами",
+        "description": "ИИ-агент от The Open Platform, который помогает в личных и групповых чатах: делает сводки, напоминает о делах и выполняет задачи через подключённые сервисы.",
+        "icon": "sparkle",
+        "logo": "extension_mira",
+        "tint": "#bca6e9",
+        "letter": null,
+        "developer": "The Open Platform",
+        "official": false,
+        "tags": [
+          "Планирование",
+          "Сводки",
+          "Автоматизация"
+        ],
+        "searchNames": [],
+        "username": "mira",
+        "rating": 4.8,
+        "ratingCount": 2400,
+        "downloads": 738000,
+        "rankingDownloads": 738000,
+        "rankingRating": 4.8,
+        "features": [
+          "Подводить итоги обсуждения",
+          "Создавать напоминания",
+          "Выполнять задачи через подключённые сервисы"
+        ],
+        "previewTasks": [
+          "Собрать решения после обсуждения",
+          "Напомнить команде о сроке"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Помогает не терять договорённости после обсуждения в команде."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Сводки короткие и понятные, легко выделить следующий шаг."
+          }
+        ]
+      },
+      {
+        "id": "vote",
+        "kind": "bots",
+        "public": true,
+        "name": "Vote",
+        "tagline": "Опросы для друзей и команд",
+        "description": "Создавайте опросы и делитесь ими в чатах. Участники выбирают ответ, а результаты помогают принять общее решение.",
+        "icon": "list",
+        "logo": "extension_vote",
+        "tint": "#8ebde8",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Опросы",
+          "Команды"
+        ],
+        "searchNames": [],
+        "username": "vote",
+        "rating": 4.7,
+        "ratingCount": 2400,
+        "downloads": 980000,
+        "rankingDownloads": 980000,
+        "rankingRating": 4.7,
+        "features": [
+          "Создание опросов",
+          "Отправка в чаты",
+          "Сбор ответов"
+        ],
+        "previewTasks": [
+          "Выбрать время встречи",
+          "Узнать мнение команды"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Удобно выбрать время встречи сразу всей командой."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Простой способ собрать мнение участников."
+          }
+        ]
+      },
+      {
+        "id": "quiz",
+        "kind": "bots",
+        "public": true,
+        "name": "Quiz Bot",
+        "tagline": "Викторины и тесты в Telegram",
+        "description": "Quiz Bot от Telegram позволяет создавать тесты с несколькими вопросами, иллюстрациями и вариантами ответа. Делитесь тестом с друзьями или публикуйте его в группе.",
+        "icon": "list",
+        "logo": "extension_quiz",
+        "tint": "#b9a9e5",
+        "letter": null,
+        "developer": "Telegram",
+        "official": true,
+        "tags": [
+          "Обучение",
+          "Опросы"
+        ],
+        "searchNames": [],
+        "username": "QuizBot",
+        "rating": 4.8,
+        "ratingCount": 5200,
+        "downloads": 1630000,
+        "rankingDownloads": 1630000,
+        "rankingRating": 4.8,
+        "features": [
+          "Тесты с несколькими вопросами",
+          "Медиа в вопросах",
+          "Результаты и таблица участников"
+        ],
+        "previewTasks": [
+          "Проверить знания после занятия",
+          "Создать викторину для сообщества"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Используем для коротких тестов после занятий."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Нравится, что можно добавить изображения к вопросам."
+          }
+        ]
+      },
+      {
+        "id": "controller",
+        "kind": "bots",
+        "public": true,
+        "name": "Controller Bot",
+        "tagline": "Публикации и статистика каналов",
+        "description": "Инструмент для авторов Telegram-каналов. Создавайте оформленные публикации и смотрите статистику своего канала.",
+        "icon": "send",
+        "logo": "extension_controller",
+        "tint": "#90bad6",
+        "letter": null,
+        "developer": "Команда Controller Bot",
+        "official": false,
+        "tags": [
+          "Для авторов",
+          "Публикации"
+        ],
+        "searchNames": [],
+        "username": "ControllerBot",
+        "rating": 4.7,
+        "ratingCount": 1800,
+        "downloads": 605000,
+        "rankingDownloads": 605000,
+        "rankingRating": 4.7,
+        "features": [
+          "Оформление публикаций",
+          "Управление каналами",
+          "Статистика"
+        ],
+        "previewTasks": [
+          "Подготовить публикацию для канала",
+          "Посмотреть результаты публикаций"
+        ],
+        "reviews": [
+          {
+            "author": "Алексей",
+            "rating": 5,
+            "date": "2026-11-09",
+            "text": "Проще готовить публикации для канала."
+          },
+          {
+            "author": "Мария",
+            "rating": 4,
+            "date": "2026-11-06",
+            "text": "Нужные инструменты для автора в одном месте."
+          }
+        ]
+      },
+      {
+        "id": "trail",
+        "kind": "miniapps",
+        "public": false,
+        "name": "Trail",
+        "tagline": "Маршруты и путешествия",
+        "description": "Маршруты и путешествия",
+        "icon": "compass",
+        "logo": null,
+        "tint": "#368ba5",
+        "letter": "↗",
+        "developer": "Команда прототипа",
+        "official": false,
+        "tags": [
+          "travel"
+        ],
+        "searchNames": [],
+        "username": null,
+        "rating": 4.9,
+        "ratingCount": 1400,
+        "downloads": 98000,
+        "rankingDownloads": 0,
+        "rankingRating": 4.9,
+        "features": [
+          "Маршруты и путешествия"
+        ],
+        "previewTasks": [],
+        "reviews": []
+      },
+      {
+        "id": "focus",
+        "kind": "miniapps",
+        "public": false,
+        "name": "Focus",
+        "tagline": "Фокус и привычки",
+        "description": "Фокус и привычки",
+        "icon": "clock",
+        "logo": null,
+        "tint": "#7d60d8",
+        "letter": "◉",
+        "developer": "Команда прототипа",
+        "official": false,
+        "tags": [
+          "tools"
+        ],
+        "searchNames": [],
+        "username": null,
+        "rating": 4.8,
+        "ratingCount": 1400,
+        "downloads": 98000,
+        "rankingDownloads": 0,
+        "rankingRating": 4.8,
+        "features": [
+          "Фокус и привычки"
+        ],
+        "previewTasks": [],
+        "reviews": []
+      },
+      {
+        "id": "writer",
+        "kind": "assistants",
+        "public": true,
+        "name": "Редактор",
+        "tagline": "Делает мысли яснее, сохраняя ваш голос",
+        "description": "Сократит длинный текст, поможет с публикацией или деловым сообщением. Работает с текстом, который вы ему передадите.",
+        "icon": "edit",
+        "logo": null,
+        "tint": "#b2c79a",
+        "letter": null,
+        "developer": "Команда прототипа",
+        "official": false,
+        "tags": [
+          "Тексты"
+        ],
+        "searchNames": [],
+        "username": null,
+        "rating": 4.7,
+        "ratingCount": 1400,
+        "downloads": 98000,
+        "rankingDownloads": 0,
+        "rankingRating": 0.0,
+        "features": [
+          "Делает мысли яснее, сохраняя ваш голос"
+        ],
+        "previewTasks": [],
+        "reviews": []
+      }
+    ],
+    "installed": {
+      "miniapps": [
+        "trail",
+        "focus",
+        "wallet"
+      ],
+      "bots": [],
+      "assistants": [
+        "mira"
+      ]
+    }
+  },
+  "assistants": {
+    "scopeId": "profile:lina",
+    "preferredId": "mira",
+    "plan": {
+      "priceStars": 300,
+      "periodDays": 30,
+      "requests": 500
+    },
+    "modes": [
+      {
+        "id": "telegram",
+        "title": "Через Telegram",
+        "subtitle": "Без API-ключа",
+        "icon": "send"
+      },
+      {
+        "id": "own",
+        "title": "Своё подключение",
+        "subtitle": "Ваш сервис и модель",
+        "icon": "sliders"
+      }
+    ],
+    "conversations": {
+      "mira": {
+        "requiresModel": false,
+        "prompts": [
+          {
+            "id": 0,
+            "question": "Собери решения встречи",
+            "answer": "Передайте сообщения со встречи. Выделю решения, сроки и вопросы, которые остались открытыми."
+          },
+          {
+            "id": 1,
+            "question": "Напомни о встрече",
+            "answer": "О какой встрече напомнить и за сколько времени?"
+          },
+          {
+            "id": 2,
+            "question": "Составь план дня",
+            "answer": "Напишите задачи и встречи на сегодня. Помогу распределить время и оставить место для важных дел."
+          }
+        ]
+      },
+      "writer": {
+        "requiresModel": true,
+        "prompts": [
+          {
+            "id": 0,
+            "question": "Сократи сообщение",
+            "answer": "Пришлите сообщение и укажите, для кого оно. Сокращу, сохранив смысл и ваш тон."
+          },
+          {
+            "id": 1,
+            "question": "Помоги с публикацией",
+            "answer": "Пришлите черновик или основную мысль. Подготовлю текст публикации, а спорные формулировки отмечу отдельно."
+          },
+          {
+            "id": 2,
+            "question": "Убери канцелярит",
+            "answer": "Например, вместо «В связи с возникшими обстоятельствами предлагаю перенести нашу встречу» можно написать: «Давайте перенесём встречу. Когда вам удобно?»"
+          }
+        ]
+      }
+    }
+  }
+}

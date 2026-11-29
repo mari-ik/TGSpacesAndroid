@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_gift_catalog_summary">Каталог и покупка</string>
+    <string name="telegram_gift_catalog_title">Подарки</string>
+    <string name="telegram_gift_catalog_heading">Подарки Telegram</string>
+    <string name="telegram_gift_catalog_examples">Примеры подарков</string>
+    <string name="telegram_gift_catalog_caption">Актуальные подарки и цены доступны в приложении Telegram.</string>
+    <string name="telegram_gift_catalog_buy">Купить в Telegram</string>
+    <string name="telegram_gift_for_self">Для себя</string>
+    <string name="telegram_gift_for_someone">Другому человеку</string>
+    <string name="telegram_gift_catalog_unavailable">Откройте каталог на устройстве с установленным Telegram.</string>
+</resources>

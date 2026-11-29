@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="subprofile_back">Назад</string>
+    <string name="subprofile_create_title">Создать субпрофиль</string>
+    <string name="subprofile_edit_title">Субпрофиль</string>
+    <string name="subprofile_change_photo">Изменить фото</string>
+    <string name="subprofile_name">Имя</string>
+    <string name="subprofile_occupation">Должность</string>
+    <string name="subprofile_status">Краткий статус</string>
+    <string name="subprofile_colors">Цвет субпрофиля</string>
+    <string name="subprofile_create">Создать</string>
+    <string name="subprofile_save">Сохранить</string>
+    <string name="subprofile_name_required">Укажите имя</string>
+    <string name="subprofile_spaces">Используется в пространствах</string>
+    <string name="subprofile_no_spaces">Пока не используется.</string>
+    <string name="subprofile_initial">Инициал вместо фото</string>
+    <string name="subprofile_current_photo">Текущее фото</string>
+    <string name="subprofile_current_color">Текущий цвет</string>
+    <string name="subprofile_cancel">Отмена</string>
+    <string name="subprofile_ice">Голубой</string>
+    <string name="subprofile_rose">Розовый</string>
+    <string name="subprofile_violet">Фиолетовый</string>
+    <string name="subprofile_green">Зелёный</string>
+    <string name="subprofile_peach">Персиковый</string>
+    <string name="subprofile_blue">Синий</string>
+    <string name="subprofile_delete">Удалить субпрофиль</string>
+    <string name="subprofile_delete_title">Удалить субпрофиль?</string>
+    <string name="subprofile_delete_description">Удаление действует до перезапуска демо. Чаты и пространства сохранятся.</string>
+    <string name="subprofile_delete_confirm">Удалить</string>
+    <string name="subprofile_created">Субпрофиль создан</string>
+    <string name="subprofile_saved">Субпрофиль сохранён</string>
+</resources>

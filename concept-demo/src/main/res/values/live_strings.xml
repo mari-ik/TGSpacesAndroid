@@ -1,0 +1,14 @@
+<resources>
+    <string name="live_menu">Live menu</string>
+    <string name="live_back_to_feed">Back to feed</string>
+    <string name="live_post_menu">Publication menu</string>
+    <string name="live_telegram_update">Telegram update</string>
+    <string name="live_updates">Updates</string>
+    <string name="live_update_hint">A format for every idea.\nSwipe to find yours.</string>
+    <string name="live_chapter_count">Chapter %1$d of %2$d</string>
+    <string name="live_go_to_slide">Slide %1$d: %2$s</string>
+    <string name="live_read_full">Read in full</string>
+    <string name="live_perspectives_hint">Two views. Which is closer to yours?</string>
+    <string name="live_perspective_vote">This view is closer to mine</string>
+    <string name="live_perspective_selected">Your choice</string>
+</resources>

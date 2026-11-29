@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "sourceCommit": "ad52ca64637795552ec31cca39345ea9c89fc5b3",
+  "spaces": [
+    {
+      "id": "design",
+      "name": "Telegram",
+      "description": "Application news, help and conversations with other users",
+      "about": "A place for those who use Telegram and do something inside it.\n\nTelegram Updates has news from the official blog, Help discusses specific issues, channel writers and bot creators have chats: you don't have to scroll through the entire community to find colleagues.",
+      "membership": "member",
+      "role": "Member",
+      "roleId": "personal",
+      "identityName": "Lina Orlova",
+      "members": "3.1K",
+      "isPublic": true,
+      "colors": [
+        "#111c26",
+        "#8dc9ed",
+        "#143544",
+        "#174254"
+      ],
+      "chatPalette": "ice",
+      "logo": "spaces_telegram_mark",
+      "strongAccent": "#3b789f",
+      "headerPattern": false,
+      "contactId": "",
+      "contactIsSelf": false,
+      "hasAssistant": false,
+      "following": {
+        "mode": "selected",
+        "ids": [
+          "design-feedback"
+        ]
+      },
+      "folders": [
+        {
+          "id": "telegram-discussions",
+          "name": "Discussion",
+          "parentId": "",
+          "collapsed": false
+        },
+        {
+          "id": "telegram-tools",
+          "name": "Developers",
+          "parentId": "",
+          "collapsed": false
+        }
+      ],
+      "rooms": [
+        {
+          "id": "design-general",
+          "name": "Help",
+          "kind": "group",
+          "icon": "chat",
+          "folderIds": [
+            "telegram-discussions"
+          ],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "I moved the question about notifications there. I haven't found a link to time management yet.",
+          "unread": 12,
+          "pinned": false,
+          "order": 1795429020000,
+          "written": true
+        },
+        {
+          "id": "telegram-authors",
+          "name": "Channel writers",
+          "kind": "group",
+          "icon": "edit",
+          "folderIds": [
+            "telegram-discussions"
+          ],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "All right, I'll check out the short introduction tonight, and I'll keep the cat on reserve.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795429020000,
+          "written": true
+        },
+        {
+          "id": "telegram-bots",
+          "name": "Bots and mini-appas",
+          "kind": "group",
+          "icon": "bot",
+          "folderIds": [
+            "telegram-tools"
+          ],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "I did a survey. Five chose Friday, the sixth asked which one.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795429020000,
+          "written": true
+        },
+        {
+          "id": "design-feedback",
+          "name": "Telegram updates",
+          "kind": "channel",
+          "icon": "broadcast",
+          "folderIds": [],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "Telegram is 13 years old, but this is no reason to stop monthly updates.",
+          "unread": 3,
+          "pinned": false,
+          "order": 1787616000000,
+          "written": false
+        }
+      ],
+      "posts": [
+        {
+          "id": "world-telegram-map",
+          "title": "Updates - separately, questions - by topic.",
+          "format": "Post",
+          "text": "Updates - separately, questions - by topic.\n\nIn Review, first, there's the official update channel. Below are user discussions and chatbot creators. Choose what to follow: you don't have to subscribe to the entire space.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": ""
+        },
+        {
+          "id": "world-telegram-authors",
+          "title": "Authors of channels, share working techniques in your chat: design of long text,",
+          "format": "Post",
+          "text": "Authors of channels, share working techniques in your chat: design of long text, posts and communication with readers.\n\nYou can come with a small channel. A large number on the counter is not a pass to a conversation.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": ""
+        }
+      ],
+      "polls": [],
+      "materials": [
+        {
+          "id": "world-telegram-guide",
+          "title": "How the community works",
+          "kind": "document",
+          "content": "Telegram Updates is a separate channel at the beginning of the Review.\nDiscussions: assistance on functions and exchange of experience of authors.\nDevelopers: bots and mini-apps.\nSubscribing to a separate conversation does not automatically add the rest of the chat space.",
+          "pinned": true,
+          "items": []
+        },
+        {
+          "id": "world-telegram-question",
+          "title": "How to ask a question",
+          "kind": "document",
+          "content": "Write down what you wanted to do, what you got and on what device.\nDo not publish entry codes, phone numbers and personal correspondence.\nFor suggestions, use the relevant topic in \"Help\".",
+          "pinned": false,
+          "items": []
+        }
+      ],
+      "media": [],
+      "tags": [
+        "Technology",
+        "Communication",
+        "Authors"
+      ],
+      "facts": [
+        {
+          "label": "Format",
+          "value": "An open online community"
+        },
+        {
+          "label": "For whom?",
+          "value": "Users, channel writers and bot creators"
+        }
+      ],
+      "links": [
+        {
+          "title": "Telegram website",
+          "url": "https://telegram.org/"
+        },
+        {
+          "title": "Official blog",
+          "url": "https://telegram.org/blog"
+        },
+        {
+          "title": "Questions and answers",
+          "url": "https://telegram.org/faq"
+        }
+      ],
+      "hiddenBlocks": [],
+      "people": [
+        {
+          "id": "artem",
+          "name": "Artem Sokolov",
+          "occupation": "UX/UI designer",
+          "role": "Member"
+        },
+        {
+          "id": "anna",
+          "name": "Anna Belova",
+          "occupation": "Friends · St. Petersburg",
+          "role": "Member"
+        },
+        {
+          "id": "max",
+          "name": "Maxim Volkov",
+          "occupation": "Travels · Photographer",
+          "role": "Member"
+        },
+        {
+          "id": "eva",
+          "name": "Eva Smirnova",
+          "occupation": "Editor · Design and Products",
+          "role": "Member"
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "name": "Lina Orlova · Business coach",
+      "description": "Mindset, personal branding and coffee at Patriarch's Ponds",
+      "about": "Hi! I'm Lina Orlova, I'm 19, an entrepreneur, a business coach and a personal brand mentor, helping me get out of the \"I'm not ready yet\" scenario and get a different standard of living.\n\nSo my approach is, first, scale of personality, then scale of income, and through unpacking, working with capacity and expression, we find your uniqueness and turn it into a personal brand, and I believe that your environment, your wealth and your inner resolution determine how many opportunities you see.\n\nOn Success of the Day, I share my lifestyle, my practices and my announcements; at the club, I have a supportive environment, morning settings, and a review of your needs; here you can be ambitious, want more, and choose yourself without guilt.",
+      "membership": "owner",
+      "role": "Owner",
+      "roleId": "personal",
+      "identityName": "Lina Orlova",
+      "members": "128",
+      "isPublic": true,
+      "colors": [
+        "#121e20",
+        "#85d5da",
+        "#15383e",
+        "#204c56"
+      ],
+      "chatPalette": "turquoise",
+      "logo": "spaces_98494f53d96708",
+      "strongAccent": "#327f88",
+      "headerPattern": false,
+      "contactId": "lina",
+      "contactIsSelf": true,
+      "hasAssistant": false,
+      "following": {
+        "mode": "selected",
+        "ids": [
+          "personal-notes"
+        ]
+      },
+      "folders": [
+        {
+          "id": "million-club",
+          "name": "Club",
+          "parentId": "",
+          "collapsed": false
+        }
+      ],
+      "rooms": [
+        {
+          "id": "personal-notes",
+          "name": "Monetary thinking",
+          "kind": "group",
+          "icon": "chat",
+          "folderIds": [
+            "million-club"
+          ],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "Yeah, I'll listen to you before the air, and at the beginning, just call your request one sentence, so I can take you straight away.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795430100000,
+          "written": true
+        },
+        {
+          "id": "photo-preparation",
+          "name": "Club 5:00",
+          "kind": "group",
+          "icon": "clock",
+          "folderIds": [
+            "million-club"
+          ],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "Save those messages. At the end of the week meeting, we'll see how your foothold changes as you choose an action.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795429920000,
+          "written": true
+        },
+        {
+          "id": "photo-delivery",
+          "name": "Success of the day",
+          "kind": "channel",
+          "icon": "broadcast",
+          "folderIds": [],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "“I don’t know how different I am from others” is the most common request in personal interviews.\n\nYour uniqueness is already there. It's in your experience, your choices, your values and what you think is too ordinary to talk about.\n\nOn Thursday at 19:00 we will get these meanings and collect from them a personal brand\n\nPrepare three different stories and answer the question: What kind of transformation do people have with you?\n\nI'm going to take some of the participants in a live review, leave questions at the club, and all the participants in the mentorship will receive the recording.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795428660000,
+          "written": false
+        }
+      ],
+      "posts": [
+        {
+          "id": "world-million-welcome",
+          "title": "I used to think, ‘I’ll be successful enough first, and then I’ll let myself live",
+          "format": "Post",
+          "text": "I used to think, ‘I’ll be successful enough first, and then I’ll let myself live beautifully.’\n\nNow I'm choosing the other way around. The environment, the space, the people around me, all shape my condition and my decisions, and when you stop putting yourself off, the opportunities you're willing to accept change.\n\nThis week, we're talking about the new normal at the debates. What does the day of the version of you you're going to look like?",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": "spaces_44f71ab6e4bcbf"
+        },
+        {
+          "id": "world-million-question",
+          "title": "Morning without haste, notebook and the question: from what state will I act tod",
+          "format": "Post",
+          "text": "Morning without haste, notebook and the question: from what state will I act today?\n\nIt is important for me to first get back in touch with myself, and only then open messages and enter into other people's requests.\n\nOn the air on Thursday, we'll discuss how to show your uniqueness without trying to be comfortable for everyone.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": "spaces_5364bcc0d469ff"
+        }
+      ],
+      "polls": [],
+      "materials": [
+        {
+          "id": "world-million-start",
+          "title": "Where to start?",
+          "kind": "document",
+          "content": "Start with point A: what do you do, what income you have now, and with what request you came.\nIn \"Money Thinking\" publish observations on practices and questions for analysis.\nThe 5:00 Club features morning settings, intentions and reports.\nBefore the Thursday broadcast, make one request. Send voices up to seven minutes in advance.\nTo unpack, prepare three life-changing stories, a list of your values, and a description of your desired point B.",
+          "pinned": true,
+          "items": []
+        },
+        {
+          "id": "world-million-week",
+          "title": "My point B",
+          "kind": "checklist",
+          "content": "",
+          "pinned": false,
+          "items": [
+            {
+              "text": "Describe your new normal life",
+              "done": false
+            },
+            {
+              "text": "Formulate a request for unpacking",
+              "done": false
+            },
+            {
+              "text": "Write down the three beliefs that hold you in point A",
+              "done": false
+            },
+            {
+              "text": "Choose an action from a new state",
+              "done": false
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "tags": [
+        "Self-development",
+        "Personal brand",
+        "Community"
+      ],
+      "facts": [
+        {
+          "label": "Where",
+          "value": "Moscow · Online"
+        },
+        {
+          "label": "Contact me",
+          "value": "Mon-pt, 11:00-18:00 · MSK"
+        },
+        {
+          "label": "Ethers",
+          "value": "Thursdays at 19:00"
+        }
+      ],
+      "links": [
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "title": "The Million Dollar Programme",
+          "url": "https://example.com/na-million"
+        }
+      ],
+      "hiddenBlocks": [],
+      "people": [
+        {
+          "id": "anna",
+          "name": "Anna Belova",
+          "occupation": "Friends · St. Petersburg",
+          "role": "Member"
+        },
+        {
+          "id": "maria",
+          "name": "Maria Lebedeva",
+          "occupation": "Design community",
+          "role": "Member"
+        },
+        {
+          "id": "eva",
+          "name": "Eva Smirnova",
+          "occupation": "Editor · Design and Products",
+          "role": "Member"
+        }
+      ]
+    },
+    {
+      "id": "astra-team",
+      "name": "The Rings of Power · Work chat",
+      "description": "Film crew · seasons 1–2",
+      "about": "The workspace of the film crew “Ring of Power”, seasons 1-2.\n\nHere we coordinate script edits, prepare scenery, makeup and extras, disassemble editing and press materials, call sheets and general announcements in a separate channel.\n\nScenario themes include the episode and the scene. For costume and prop comments, attach a frame from the latest build. Changes that affect reshoots are first agreed with the production group.",
+      "membership": "member",
+      "role": "Lead designer",
+      "roleId": "astra",
+      "identityName": "Lina O.",
+      "members": "12",
+      "isPublic": false,
+      "colors": [
+        "#151321",
+        "#bda0f4",
+        "#342147",
+        "#43275e"
+      ],
+      "chatPalette": "lavender",
+      "logo": "spaces_2009f825b24196",
+      "strongAccent": "#8060b8",
+      "headerPattern": false,
+      "contactId": "pavel",
+      "contactIsSelf": false,
+      "hasAssistant": false,
+      "following": {
+        "mode": "selected",
+        "ids": [
+          "astra-product",
+          "example-folder-astra-team-0-0"
+        ]
+      },
+      "folders": [
+        {
+          "id": "office-product",
+          "name": "Screenplay",
+          "parentId": "",
+          "collapsed": false
+        },
+        {
+          "id": "office-life",
+          "name": "The set",
+          "parentId": "",
+          "collapsed": false
+        }
+      ],
+      "rooms": [
+        {
+          "id": "astra-product",
+          "name": "Scenario division",
+          "kind": "group",
+          "icon": "file",
+          "folderIds": [
+            "office-product"
+          ],
+          "memberReadable": true,
+          "publicReadable": false,
+          "summary": "Then send me the actual scene, please. He's still explaining to me what alloy is.",
+          "unread": 7,
+          "pinned": true,
+          "order": 1795430100000,
+          "written": true
+        },
+        {
+          "id": "office-help",
+          "name": "Installation and PR",
+          "kind": "group",
+          "icon": "edit",
+          "folderIds": [
+            "office-life"
+          ],
+          "memberReadable": true,
+          "publicReadable": false,
+          "summary": "I'll send the image block here, I'll send the casting separately to the producer.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795431180000,
+          "written": true
+        },
+        {
+          "id": "office-kitchen",
+          "name": "Makeup and extras",
+          "kind": "group",
+          "icon": "video",
+          "folderIds": [
+            "office-life"
+          ],
+          "memberReadable": true,
+          "publicReadable": false,
+          "summary": "Now they're fixing the cart, and it's getting pulled back by the wheel.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795430640000,
+          "written": true
+        },
+        {
+          "id": "astra-research",
+          "name": "LOR consultation",
+          "kind": "group",
+          "icon": "book",
+          "folderIds": [
+            "office-product"
+          ],
+          "memberReadable": true,
+          "publicReadable": false,
+          "summary": "I left the nomadic community and the strict rules of transition.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795430280000,
+          "written": true
+        },
+        {
+          "id": "example-folder-astra-team-0-0",
+          "name": "Advertisements from the set",
+          "kind": "channel",
+          "icon": "broadcast",
+          "folderIds": [],
+          "memberReadable": true,
+          "publicReadable": false,
+          "summary": "At 17:30 we watch episodes with the eruption and the transition of the Southern lands to Mordor.\n\nDepartments to check in advance: degree of burns and contaminated suits, continuity of ash, final credit with the name of the region, send notes with timecodes until 16:00.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795428660000,
+          "written": false
+        }
+      ],
+      "posts": [
+        {
+          "id": "world-rings-welcome",
+          "title": "Tomorrow, we'll start with the blacksmith. The updated page is already in the ma",
+          "format": "Post",
+          "text": "Tomorrow, we'll start with the blacksmith. The updated page is already in the materials.\n\nMakeup and costume: before the first frame, check the samples with the last approval. To the production team: bring both versions of the rings to the set.\n\nIf the old time is left on your scene, write to the production chat today before 18:00.",
+          "time": "Today",
+          "membersOnly": true,
+          "cover": ""
+        },
+        {
+          "id": "world-rings-version",
+          "title": "After watching the assembly, a separate pin insert was added to the scene of Gal",
+          "format": "Post",
+          "text": "After watching the assembly, a separate pin insert was added to the scene of Galadriel's release.\n\nWe also check the titer with the name of the region, the degree of burns after the eruption and the match of photo samples to the final makeup, notes with timecodes in Installation and PR.\n\nThe list of changes on continuity is updated in the materials.",
+          "time": "Today",
+          "membersOnly": true,
+          "cover": ""
+        }
+      ],
+      "polls": [],
+      "materials": [
+        {
+          "id": "world-rings-call-sheet",
+          "title": "Call-list",
+          "kind": "document",
+          "content": "Group meeting: 06:30. First frame: 08:00.\n08:00-12:30: Forge, Celebrimbor and Halbrand. Two jobs, both variants of the rings.\nAfter lunch, Eregion's extras checking ears, haircuts and suits before the exit.\nDisa's Grim: Use the latest agreed-upon photo sample.\nGaladriel's release rehearsal is a separate, small playground, a work pin and a lock are mandatory.\nAll changes to the scenery after 12:00 to coordinate with the staged group.",
+          "pinned": true,
+          "items": []
+        },
+        {
+          "id": "world-rings-continuity",
+          "title": "Adjustments on continuity",
+          "kind": "document",
+          "content": "Season one finale: three Elvish rings, seven and nine in the next block.\nHalbrand knows how to preserve the properties of mithryl; Celebrimbor is familiar with alloys.\nGaladriel thinks Keleborn is dead, and the search line is not included in the current episodes.\nIn the scene with Elrond, show the transfer of the pin with a separate insert.\nAfter the eruption, check the contamination of costumes and approved burn samples.\nGraphics \"Southern Lands / Mordor\" - according to the latest agreed layout.",
+          "pinned": false,
+          "items": []
+        },
+        {
+          "id": "world-rings-check",
+          "title": "Before the show",
+          "kind": "checklist",
+          "content": "",
+          "pinned": false,
+          "items": [
+            {
+              "text": "Contrast notes timecodes with the latest build",
+              "done": false
+            },
+            {
+              "text": "Check the insert with the transfer of a pin",
+              "done": false
+            },
+            {
+              "text": "Comparison of makeup before and after the eruption",
+              "done": false
+            },
+            {
+              "text": "Update photo samples in the press folder",
+              "done": false
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "tags": [
+        "Film",
+        "Fantasy",
+        "Filming"
+      ],
+      "facts": [
+        {
+          "label": "Project",
+          "value": "\"Rings of Power\" · Seasons 1-2"
+        },
+        {
+          "label": "Working hours",
+          "value": "On the defiance sheet"
+        },
+        {
+          "label": "Documents",
+          "value": "Scripts, storyboards and sheets of edits - in materials"
+        }
+      ],
+      "links": [
+        {
+          "title": "About the Amazon series",
+          "url": "https://www.aboutamazon.com/news/entertainment/the-lord-of-the-rings-the-rings-of-power-cast-and-producers-answer-your-questions"
+        },
+        {
+          "title": "Interview about Elrond and Galadriel",
+          "url": "https://nerdist.com/article/robert-aramayo-interview-elrond-galadriel-kiss-celebrian-on-the-rings-of-power/"
+        }
+      ],
+      "hiddenBlocks": [],
+      "people": [
+        {
+          "id": "sofia",
+          "name": "Sofia Morozova",
+          "occupation": "PR and communication",
+          "role": "PR and communication"
+        },
+        {
+          "id": "danil",
+          "name": "Danil Kozlov",
+          "occupation": "VFX and post-production",
+          "role": "VFX and post-production"
+        },
+        {
+          "id": "alisa",
+          "name": "Alice Kim",
+          "occupation": "Screenwriter",
+          "role": "Screenwriter"
+        },
+        {
+          "id": "pavel",
+          "name": "Pavel Novikov",
+          "occupation": "Showrunner",
+          "role": "Showrunner"
+        },
+        {
+          "id": "rop-galadriel",
+          "name": "morphidd clark",
+          "occupation": "Galadriel Actress",
+          "role": "Member"
+        },
+        {
+          "id": "rop-sauron",
+          "name": "Charlie Vickers",
+          "occupation": "Sauron/Halbrand · Actor",
+          "role": "Member"
+        },
+        {
+          "id": "rop-elrond",
+          "name": "Robert Aramayo",
+          "occupation": "Elrond - actor",
+          "role": "Member"
+        },
+        {
+          "id": "rop-celebrimbor",
+          "name": "Charles Edwards",
+          "occupation": "Celebrimbor · Actor",
+          "role": "Member"
+        },
+        {
+          "id": "rop-arondir",
+          "name": "Ismael Cruz Cordoba",
+          "occupation": "Arondir - actor",
+          "role": "Member"
+        }
+      ]
+    },
+    {
+      "id": "creator-studio",
+      "name": "One More Chapter",
+      "description": "Book Club · Read, discuss and exchange",
+      "about": "We read, argue about endings, and sometimes buy books faster than we can read.\n\nThis month, Susanna Clarke's Piranesi, and the spoiler-free questions and the finale are divided into themes, and there's a general chat for talking about everything in books, and there's a separate group for sharing paper books.\n\nYou didn't finish the meeting? Come anyway. Just check what topic you're on first.",
+      "membership": "member",
+      "role": "Member",
+      "roleId": "creator",
+      "identityName": "Lina",
+      "members": "8",
+      "isPublic": true,
+      "colors": [
+        "#25191f",
+        "#f1a7b8",
+        "#472434",
+        "#5b2d41"
+      ],
+      "chatPalette": "dawn",
+      "logo": "spaces_b3f318ca30489d",
+      "strongAccent": "#a65970",
+      "headerPattern": false,
+      "contactId": "polina",
+      "contactIsSelf": false,
+      "hasAssistant": true,
+      "following": {
+        "mode": "selected",
+        "ids": [
+          "creator-sketches",
+          "book-announcements"
+        ]
+      },
+      "folders": [
+        {
+          "id": "books-reading",
+          "name": "Reading",
+          "parentId": "",
+          "collapsed": false
+        },
+        {
+          "id": "books-exchange",
+          "name": "Exchange",
+          "parentId": "",
+          "collapsed": false
+        }
+      ],
+      "rooms": [
+        {
+          "id": "creator-sketches",
+          "name": "Book chat",
+          "kind": "group",
+          "icon": "book",
+          "folderIds": [
+            "books-reading"
+          ],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "I also close the application with the reading list and open the text  😅 ",
+          "unread": 2,
+          "pinned": false,
+          "order": 1795429200000,
+          "written": true
+        },
+        {
+          "id": "club-books",
+          "name": "Reading \"Piranesi\"",
+          "kind": "group",
+          "icon": "book",
+          "folderIds": [
+            "books-reading"
+          ],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "I'm not even putting a cursor in the finale yet.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795429020000,
+          "written": true
+        },
+        {
+          "id": "book-exchange",
+          "name": "Book exchange",
+          "kind": "group",
+          "icon": "share",
+          "folderIds": [
+            "books-exchange"
+          ],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "Great. I'll bring it on Sunday, and a bigger package, just in case.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795429020000,
+          "written": true
+        },
+        {
+          "id": "book-announcements",
+          "name": "Club announcements",
+          "kind": "channel",
+          "icon": "broadcast",
+          "folderIds": [],
+          "memberReadable": true,
+          "publicReadable": true,
+          "summary": "We've set up a separate book-sharing group, write your name, city, and state, and arrange your home addresses in person.\n\nYou can bring a book to a meeting. You can only carry one, which is an optional but beautiful goal.",
+          "unread": 0,
+          "pinned": false,
+          "order": 1795428660000,
+          "written": false
+        }
+      ],
+      "posts": [
+        {
+          "id": "read-worlds",
+          "title": "Why We Are Attracted by Fictional Worlds",
+          "format": "Long read",
+          "text": "Why We Are Attracted by Fictional Worlds\n\nAnd what that says about our real needs.\n\nSometimes we don't look for another world, but for our place in it.\n\nThere are things in a good story that are hard to see in ordinary life: a clear path, people close in spirit, and a sense that your choices matter.\n\nMiracle brings back curiosity.\n\nWe don't know in advance what's next door, and again, we allow ourselves to look more closely, not for the good, but for the discovery itself.\n\nImagination is also a way to be attentive.\n\nWhat do you want to take from this story into your life?\n\nMore time without rushing.\n\nPeople you can be yourself with.\n\nIt’s a little adventure you don’t need to deserve.\n\nA good story doesn't take you away from life. It helps you come back.\n\nClose the last page and leave yourself one thought: what exactly you are missing right now – and what a small step can change that.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": "spaces_d43509ec59c4f3"
+        },
+        {
+          "id": "read-library",
+          "title": "What do you read after Piranesi?",
+          "format": "Poll",
+          "text": "What do you read after Piranesi?\n\nWind shadow\n\nThe name of the wind\n\nThe Ave Maria Project\n\nA little life",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": "spaces_423dcce5cdb1ac"
+        },
+        {
+          "id": "read-serial",
+          "title": "Where the cards run out",
+          "format": "Series",
+          "text": "Letter from tomorrow\n\nThe envelope came after the funeral, and it had tomorrow's date on it, and inside it was a map that my father had burned the week before he died, and I shoved the ashes out of the stove myself.\n\nThe mailman was waiting at the door, without taking off his wet hat, and I asked him who the sender was, and he flipped the receipt, and the sender's graph had my name, and the handwriting was mine, and I used to shorten the signature, without the last curl that my father had ever tried to teach me.\n\nThe map didn't have the usual road to the pass. Instead, a thin line ran through our old garden and ended at Martha's house. Yesterday, I bought bread from her. Today, this place was a wasteland.\n\nI walked around him twice. The only thing left of the wicket was a noose in the grass. The neighbor who borrowed a bun from Martha every morning said that no one had ever lived here. He remembered the debt, but he couldn't remember who he owed.\n\nMy dad's been fixing maps all his life. I thought he was just more careful in drawing roads. In the last month, he locked up the workshop and didn't let me throw away the old sheets. \"The mistake doesn't disappear from you erasing it,\" he said one day, and then I decided it was about work.\n\nNow there was a new sign in the fields that said, \"Don't look for me. Take the way back.\" The ink was still wet.\n\nAt the beginning of the trail, there was a man in the uniform of the post office, the one who brought the envelope, but the hat was dry.\n\n“No further on the map,” he said.\n\n- And without her?\n\nAnd he looked at the wasteland behind me, and he backed away, and I put the map in my bag, and Martha's house had the smell of warm bread, and that was the only thing that had not been erased.\n\nThe road on someone else's expense\n\nThe sign on the stone coincided with the mark of the father: three lines converged in a circle, but one did not reach the edge.\n\nThe postman called himself Ilya, and he didn't stop me from going, and he didn't try to pick up the card, and it was more annoying than the threats, because he acted as if he had already seen everything I was going to do.\n\n“Your father shortened the way,” he said, “People liked to get to the city in an hour instead of two days.”\n\nI knew the story. In the city, they even put a plaque on him. Ilya asked me to remember the villages along the old road. I named two and I stumbled on the third. I remembered the bridge, the dog on the chain, the woman who sold apples. There were no names.\n\nThere was a second layer on the back of the map, and each abbreviation was a crossed-out address, and the new road didn't come out of nothing, it took away space from the other one, and the people and the memories of them gradually disappeared along with the houses.\n\nMy father realized this too late, and the last fix was to bring back the villages that had been erased, and instead Martha went missing, and he didn't calculate the price, and he went to where the original routes were stored.\n\n- So he's alive?\n\n- All I said was that he went.\n\nSo I turned the map around, and I tried to draw a line to Martin's house, and there was a thin scar on my palm, the scar from her bread knife that I had cut as a child, and the line got longer, and I couldn't remember the color of her apron.\n\nIlya covered the sheet with his hand.\n\nIf you're done now, you'll get the house back, but you won't know whose house it is.\n\nA staircase would start behind the stone, and the steps would go into the clouds, and on the bottom there was a rusty sign, \"Receiving departures,\" and I removed the pencil, and if there were originals at the top, I didn't have to pay with memories yet.\n\nAddress of the recipient\n\nBehind the clouds was not the city, but the post office, the low ceiling, the card cabinets and the long line of envelopes on the empty chairs, and Martha was sitting behind the counter.\n\nShe recognized me right away. I was just by voice.\n\n\"Bread to pick up on Friday,\" she said, as if we had met at the store.\n\nMy father came here three days ago, and he wanted to undo all the abbreviations with one fix, and the agency offered him a choice: return the old road with all the addresses, or leave the new one and forget that there was another one, and he asked for time to think, and he disappeared into the archives.\n\nMartha gave me a book of initial itineraries, and it had a simple mark: \"Return is possible before the last shipment is delivered,\" and the last one was my envelope with tomorrow's date.\n\nI understood why it had my handwriting on it. Nobody asked me to save the world. I only had to send a letter to myself once and keep the road from ending before I got here.\n\nMy father found himself in the closets, holding an unsigned receipt, and for the first time he seemed not old, but very tired.\n\nIt's going to be a long time, he said. Two days to the city. People won't thank us.\n\nI remembered the bridge, the dog and the woman with the apples, and we put the original sheet back into the book, and the new line on my map went out.\n\nMartha's house was there before I could remember it, and we went there in the evening, and the lights were on in the window, and the neighbor was again arguing about the debt for the buns.\n\nA week later, I wrote a letter, I set a date for tomorrow, and I held my hand over my signature, and the last curl came out right away.\n\nI had to walk down the old road to the post office, and this time I wasn't looking for a shortcut.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": "spaces_720571f830aaad"
+        },
+        {
+          "id": "read-chess",
+          "title": "Gambit: what it is and why it is needed",
+          "format": "Long read",
+          "text": "Gambit: what it is and why it is needed\n\nThe idea is to temporarily sacrifice a pawn to gain an advantage.\n\nWhy - Capture the center, develop the figures, impose the pace.\n\nAn example is the Royal Gambit: 1. e4 e5 2. f4.\n\nYou give the material, and you get the time.\n\nWhile the opponent takes the pawn, your pieces get open lines, the price is clear immediately, you still have to be able to use the advantage.\n\nThe question isn't what you gave, it's what you got.\n\nLook at the development of the figures and the safety of the king. The victim works when there's a next move behind him - and a clear idea.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": "spaces_68d04ffa90c389"
+        },
+        {
+          "id": "read-books",
+          "title": "5 books from which it is impossible to break away",
+          "format": "Collection",
+          "text": "5 books from which it is impossible to break away\n\nWind shadow\n\nCarlos Ruiz Safon – The Mysteries of Barcelona\n\nHis father takes Daniel to the Cemetery of Forgotten Books, picks up a novel by an unknown writer and tries to find out who created it, and the search brings him to the story of people who would rather be in the past.\n\nRead for the atmosphere of post-war Barcelona, book secrets and an investigation that gradually becomes personal.\n\nThe name of the wind\n\nPatrick Rothfuss · Fantasy\n\nKvought tells his own story: itinerant actors, the loss of family, life on the street and studying at the University. Music here is as important as magic, and the story of the hero does not always coincide with the legend of him.\n\nChoose if you like to follow the growing up of the hero and the world. This is the first volume of the cycle, not a complete separate story.\n\nThe Ave Maria Project\n\nAndy Weyer · Science Fiction\n\nRyland Grace wakes up on a spaceship and doesn't remember how he got there, and slowly he recovers the mission's purpose: to find out what threatens the Sun and find a way to save Earth.\n\nIt's for those who are interested in solving puzzles with the hero: observing, hypothesizing, and testing them, and the scientific challenge here involves a very human story of trust.\n\npiranesi\n\nSuzanne Clarke – Fantasy Novel\n\nThe house consists of endless halls with statues, tides come to the lower floors, clouds float to the upper floors, Piranesi explores the world and keeps diaries until the usual order begins to crack.\n\nReading for the sake of the sense of discovery and the unusual look of the narrator, it is better to start without detailed retelling: a short novel gradually changes the meaning of what has already been read.\n\nA little life\n\nHanya Yanagihara · Modern Prose\n\nFour friends move to New York and build adulthood, and over the years, Jude finds himself at the center of the story: his past affects both his relationships and whether he is able to accept the care of loved ones.\n\nChoose if you're prepared for a long and emotionally difficult story about friendship and trauma. The book has themes of violence and self-harm; it's not an easy read to relax.\n\nOn the cover is the English edition of A Little Life.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": "spaces_eabf6c1daaa204"
+        },
+        {
+          "id": "world-books-month",
+          "title": "In November, we read Piranesi.",
+          "format": "Post",
+          "text": "In November, we read Piranesi.\n\nThere's no competition for who finished it faster, and the competition for who bought more books \"for later\" is also canceled -- too much competition.\n\nDiscussion without spoilers is already open in the Review.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": ""
+        },
+        {
+          "id": "world-books-weekend",
+          "title": "You can come to a meeting without reading the finale, start with an impression, ",
+          "format": "Post",
+          "text": "You can come to a meeting without reading the finale, start with an impression, then take a break and warn about spoilers.\n\nThe promise “this time I will not buy anything on the way” everyone gives at their own risk.",
+          "time": "Today",
+          "membersOnly": false,
+          "cover": ""
+        }
+      ],
+      "polls": [],
+      "materials": [
+        {
+          "id": "world-books-rules",
+          "title": "How we read together",
+          "kind": "document",
+          "content": "The book of the month is not a homework assignment.\nIf you haven't read it, you can come and listen.\nSpoilers only in the \"Final Discussion\".\nYou can criticize the book, the reader is not necessary.\nAddresses for exchange are agreed personally.",
+          "pinned": true,
+          "items": []
+        },
+        {
+          "id": "world-books-meeting",
+          "title": "For Sunday's meeting",
+          "kind": "checklist",
+          "content": "",
+          "pinned": false,
+          "items": [
+            {
+              "text": "Write down a question for the book",
+              "done": false
+            },
+            {
+              "text": "Note on the topic “To meet”",
+              "done": false
+            },
+            {
+              "text": "Take a book for an exchange if promised",
+              "done": false
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "tags": [
+        "Books",
+        "Book club",
+        "Meetings"
+      ],
+      "facts": [
+        {
+          "label": "Where",
+          "value": "St. Petersburg · online and in a coffee shop"
+        },
+        {
+          "label": "Meetings",
+          "value": "Last Sunday of the month, 17:00"
+        },
+        {
+          "label": "We're reading now",
+          "value": "Suzanne Clarke • \"Piranesi\""
+        }
+      ],
+      "links": [
+        {
+          "title": "Books in libraries",
+          "url": "https://spblib.ru/"
+        },
+        {
+          "title": "NEB",
+          "url": "https://rusneb.ru/"
+        }
+      ],
+      "hiddenBlocks": [],
+      "people": [
+        {
+          "id": "ivan",
+          "name": "Ivan Pavlov",
+          "occupation": "Book club member",
+          "role": "Book club member"
+        },
+        {
+          "id": "eva",
+          "name": "Eva Smirnova",
+          "occupation": "Editor · Design and Products",
+          "role": "Member"
+        },
+        {
+          "id": "kirill",
+          "name": "Kirill Andreyev",
+          "occupation": "Video and photo",
+          "role": "Member"
+        },
+        {
+          "id": "polina",
+          "name": "Polina Sergeev",
+          "occupation": "Illustrator · Creative Workshop",
+          "role": "Illustrator · Creative Workshop"
+        }
+      ]
+    }
+  ]
+}

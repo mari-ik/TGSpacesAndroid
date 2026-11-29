@@ -1,0 +1,85 @@
+name: Build concept demo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: concept-demo-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          submodules: false
+
+      - name: Check Gradle wrapper lock
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          import re
+
+          locked = json.loads(Path('toolchain.lock.json').read_text())
+          properties = {}
+          for line in Path('gradle/wrapper/gradle-wrapper.properties').read_text().splitlines():
+              key, separator, value = line.partition('=')
+              if separator:
+                  properties[key.strip()] = value.strip()
+          expected_url = 'https\\://services.gradle.org/distributions/gradle-' + locked['gradle'] + '-bin.zip'
+          if properties.get('distributionUrl') != expected_url:
+              raise SystemExit('Gradle wrapper version differs from toolchain.lock.json')
+          if not re.fullmatch(r'[0-9a-f]{64}', properties.get('distributionSha256Sum', '')):
+              raise SystemExit('A SHA-256 checksum is required for the Gradle distribution')
+          PY
+
+      - name: Check resource export tools
+        run: python3 -B -m unittest discover -s scripts -p 'test_*.py'
+
+      - name: Build toolchain image
+        run: docker build --file scripts/Dockerfile.toolchain --tag telegram-spaces-android-toolchain .
+
+      - name: Install locked Android tools
+        run: scripts/container.sh python3 scripts/bootstrap-tools.py --demo-only
+
+      - name: Check Android source
+        run: >-
+          scripts/container.sh ./gradlew
+          :concept-demo:testDebugUnitTest :concept-ui:testDebugUnitTest
+          :concept-demo:lintDebug :concept-ui:lintDebug
+          --no-daemon --no-parallel --max-workers=1
+
+      - name: Build demo and verify final APK manifest
+        run: scripts/demo-build.sh --stacktrace
+
+      - name: Calculate APK checksum
+        run: >-
+          scripts/container.sh bash -c
+          'cd concept-demo/build/outputs/apk/debug && sha256sum concept-demo-debug.apk > concept-demo-debug.apk.sha256'
+
+      - name: Upload verified demo APK
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: concept-demo-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            concept-demo/build/outputs/apk/debug/concept-demo-debug.apk
+            concept-demo/build/outputs/apk/debug/concept-demo-debug.apk.sha256
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+          include-hidden-files: false

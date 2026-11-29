@@ -1,0 +1,62 @@
+--- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
++++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
+@@ -1297,6 +1297,7 @@
+     public final static int OPTION_WELCOME_REVERT = 116;
+     public final static int OPTION_SEND_MONEY = 117;
+     public final static int OPTION_STOP_LIVE_LOCATION = 118;
++    private final static int OPTION_CONCEPT_PUBLICATION = 119;
+ 
+     private final static int[] allowedNotificationsDuringChatListAnimations = new int[]{
+             NotificationCenter.messagesRead,
+@@ -34287,12 +34288,39 @@
+         MediaController.saveFile(path, getParentActivity(), messageObject.isVideo() ? 1 : 0, null, null);
+     }
+ 
++    private boolean canPreviewConceptPublication(MessageObject message) {
++        return BuildVars.DEBUG_VERSION && chatMode == MODE_DEFAULT && chatAdapter != null && !isFiltered()
++                && !isSecretChat() && !isThreadChat() && !isReport()
++                && !ChatObject.isForum(currentChat) && !ChatObject.isMonoForum(currentChat)
++                && getDialogId() != UserObject.VERIFY && !isPeerNoForwards()
++                && org.telegram.ui.concept.ConceptPublicationFragment.canPreview(message)
++                && message.currentAccount == currentAccount && message.getDialogId() == getDialogId()
++                && messagesDict[0].get(message.getId()) == message && chatAdapter.getMessages().contains(message);
++    }
++
++    private void openConceptPublicationSource(long sourceDialogId, int sourceMessageId) {
++        getNotificationCenter().doOnIdle(() -> {
++            if (getParentLayout() != null && getParentLayout().getLastFragment() == this
++                    && sourceDialogId == getDialogId()
++                    && canPreviewConceptPublication(messagesDict[0].get(sourceMessageId))) {
++                scrollToMessageId(sourceMessageId, 0, true, 0, true, 0);
++            }
++        });
++    }
++
+     private void processSelectedOption(int option) {
+         if (selectedObject == null || getParentActivity() == null) {
+             return;
+         }
+         boolean preserveDim = false;
+         switch (option) {
++            case OPTION_CONCEPT_PUBLICATION: {
++                if (canPreviewConceptPublication(selectedObject)) {
++                    presentFragment(new org.telegram.ui.concept.ConceptPublicationFragment(selectedObject,
++                            getResourceProvider(), this::openConceptPublicationSource));
++                }
++                break;
++            }
+             case OPTION_RETRY: {
+                 final MessageObject object = selectedObject;
+                 final MessageObject.GroupedMessages group = selectedObjectGroup;
+@@ -46461,6 +46489,11 @@
+         final boolean isEphemeral = message.isEphemeral();
+         final boolean isEphemeralFromBot = isEphemeral && !message.isOut();
+ 
++        if (canPreviewConceptPublication(message)) {
++            items.add(LocaleController.getString(R.string.ConceptPublicationPreview));
++            options.add(OPTION_CONCEPT_PUBLICATION);
++            icons.add(R.drawable.msg_openin);
++        }
+ 
+         boolean allowChatActions = true;
+         boolean allowPin;

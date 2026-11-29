@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="messaging_room_menu">Меню чата</string>
+    <string name="messaging_room_following">В общем списке чатов</string>
+    <string name="messaging_room_following_action">Показывать в общем списке чатов</string>
+    <string name="messaging_room_notifications">Уведомления</string>
+    <string name="messaging_conversation">Разговор</string>
+    <string name="messaging_conversation_menu">Меню разговора</string>
+    <string name="messaging_add_contact">Добавить в контакты</string>
+    <string name="messaging_room_search_messages">Поиск</string>
+    <string name="messaging_room_boosts">Голоса</string>
+    <string name="messaging_room_report">Пожаловаться</string>
+    <string name="messaging_room_search_title">Поиск в чате</string>
+    <string name="messaging_room_search_empty">Ничего не найдено</string>
+</resources>

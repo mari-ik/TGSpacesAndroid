@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gifts_ui_title">Подарки</string>
+    <string name="gifts_ui_detail">Подарок</string>
+    <string name="gifts_ui_empty_gallery">Подарков пока нет</string>
+    <string name="gifts_ui_unavailable">Подарок недоступен</string>
+    <string name="gifts_ui_author">Автор · %1$s</string>
+    <string name="gifts_ui_placements">Где показывать подарок</string>
+    <string name="gifts_ui_showcase">На витрине</string>
+    <string name="gifts_ui_avatar">На аватарке</string>
+    <string name="gifts_ui_name">Рядом с именем</string>
+    <string name="gifts_ui_previous">Предыдущий подарок</string>
+    <string name="gifts_ui_next">Следующий подарок</string>
+    <string name="gifts_ui_back">Назад</string>
+    <string name="gifts_ui_position">%1$d / %2$d</string>
+    <string name="gifts_ui_close">Закрыть</string>
+</resources>

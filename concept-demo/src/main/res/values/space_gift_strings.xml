@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_gift_choose">Choose a gift</string>
+    <string name="space_gift_brand">Brand collection</string>
+    <string name="space_gift_received">Received gifts</string>
+    <string name="space_gift_claim">Get gift</string>
+    <string name="space_gift_confirm">Add to my collection</string>
+    <string name="space_gift_personal">In your collection. You can display it on your profile or next to your name.</string>
+    <string name="space_gift_claim_done">Gift received</string>
+    <string name="space_gift_open_gift">Open gift</string>
+    <string name="space_gift_local_demo">Demo claim</string>
+    <string name="space_gift_remaining">%1$s of %2$s copies left</string>
+    <string name="space_gift_sold_out">All copies of this edition have been claimed</string>
+    <string name="space_gift_number">No. %1$s</string>
+    <string name="space_gift_anonymous">Anonymous</string>
+    <string name="space_gift_from">From %1$s</string>
+    <string name="space_gift_hidden">Hidden</string>
+    <string name="space_gift_unavailable">Gift unavailable</string>
+    <string name="space_gift_back">Back</string>
+    <string name="space_gift_gallery">Gifts</string>
+    <string name="space_gift_see_all">View all gifts</string>
+    <string name="space_gift_author">Gift creator</string>
+    <string name="space_gift_empty_showcase">No gifts on display yet</string>
+    <string name="space_gift_receipt_caption">In your personal collection</string>
+    <string name="space_gift_claim_price">Get for %1$s ☆</string>
+    <string name="space_gift_keep">For me</string>
+</resources>

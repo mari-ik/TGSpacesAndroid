@@ -1,0 +1,5 @@
+<resources>
+    <string name="tab_chats">Чаты</string>
+    <string name="tab_contacts">Контакты</string>
+    <string name="tab_profile">Профиль</string>
+</resources>

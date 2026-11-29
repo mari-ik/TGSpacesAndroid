@@ -1,0 +1,11 @@
+<resources>
+    <string name="shortcut_basics">Basics</string>
+    <string name="shortcut_chats">Chats and channels</string>
+    <string name="shortcut_spaces">Spaces</string>
+    <string name="shortcut_lists">Saved lists</string>
+    <string name="shortcut_direct">Direct chat</string>
+    <string name="shortcut_space">Space</string>
+    <string name="shortcut_collection">Saved list</string>
+    <string name="shortcut_bot">Bot</string>
+    <string name="shortcut_mini_app">Mini App</string>
+</resources>

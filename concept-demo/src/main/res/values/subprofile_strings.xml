@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="subprofile_back">Back</string>
+    <string name="subprofile_create_title">Create subprofile</string>
+    <string name="subprofile_edit_title">Subprofile</string>
+    <string name="subprofile_change_photo">Change photo</string>
+    <string name="subprofile_name">Name</string>
+    <string name="subprofile_occupation">Job title</string>
+    <string name="subprofile_status">Short status</string>
+    <string name="subprofile_colors">Subprofile color</string>
+    <string name="subprofile_create">Create</string>
+    <string name="subprofile_save">Save</string>
+    <string name="subprofile_name_required">Enter a name</string>
+    <string name="subprofile_spaces">Used in spaces</string>
+    <string name="subprofile_no_spaces">Available to use in a space.</string>
+    <string name="subprofile_initial">Use an initial</string>
+    <string name="subprofile_current_photo">Current photo</string>
+    <string name="subprofile_current_color">Current color</string>
+    <string name="subprofile_cancel">Cancel</string>
+    <string name="subprofile_ice">Light blue</string>
+    <string name="subprofile_rose">Pink</string>
+    <string name="subprofile_violet">Purple</string>
+    <string name="subprofile_green">Green</string>
+    <string name="subprofile_peach">Peach</string>
+    <string name="subprofile_blue">Blue</string>
+    <string name="subprofile_delete">Delete subprofile</string>
+    <string name="subprofile_delete_title">Delete subprofile?</string>
+    <string name="subprofile_delete_description">Deletion lasts until the demo restarts. Chats and spaces are kept.</string>
+    <string name="subprofile_delete_confirm">Delete</string>
+    <string name="subprofile_created">Subprofile created</string>
+    <string name="subprofile_saved">Subprofile saved</string>
+</resources>

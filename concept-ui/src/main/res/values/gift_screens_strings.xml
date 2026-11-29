@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gifts_ui_title">Gifts</string>
+    <string name="gifts_ui_detail">Gift</string>
+    <string name="gifts_ui_empty_gallery">No gifts yet</string>
+    <string name="gifts_ui_unavailable">Gift unavailable</string>
+    <string name="gifts_ui_author">Author · %1$s</string>
+    <string name="gifts_ui_placements">Gift placement</string>
+    <string name="gifts_ui_showcase">On the showcase</string>
+    <string name="gifts_ui_avatar">On the avatar</string>
+    <string name="gifts_ui_name">Next to the name</string>
+    <string name="gifts_ui_previous">Previous gift</string>
+    <string name="gifts_ui_next">Next gift</string>
+    <string name="gifts_ui_back">Back</string>
+    <string name="gifts_ui_position">%1$d / %2$d</string>
+    <string name="gifts_ui_close">Close</string>
+</resources>

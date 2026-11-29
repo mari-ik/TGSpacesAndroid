@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="asset_premium_info">Подписка Telegram Premium открывает дополнительные возможности вашего аккаунта Telegram.</string>
+    <string name="asset_stars_info">Stars используются в Telegram для цифровых покупок, подарков и поддержки авторов.</string>
+    <string name="asset_fragment_info">Имена пользователей и коллекционные номера для вашего аккаунта Telegram.</string>
+</resources>

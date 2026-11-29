@@ -1,0 +1,6 @@
+<resources>
+    <string name="showcase_heading">Gifts</string>
+    <string name="showcase_view_all">View all</string>
+    <string name="showcase_gift_author">Author</string>
+    <string name="showcase_empty">No gifts on display yet</string>
+</resources>

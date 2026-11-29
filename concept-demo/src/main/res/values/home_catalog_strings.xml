@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_ratings_and_reviews">Ratings and reviews</string>
+    <string name="home_ratings_count">%1$s ratings</string>
+    <string name="home_write_review">Write a review</string>
+    <string name="home_review_for">Review of %1$s</string>
+    <string name="home_your_review">Your review</string>
+    <string name="home_your_rating">Your rating</string>
+    <string name="home_review_rating">%1$d out of 5</string>
+    <string name="home_review_today">Today</string>
+    <string name="home_review_title">Title</string>
+    <string name="home_review_text">Review</string>
+    <string name="home_review_title_hint">What stood out</string>
+    <string name="home_review_text_hint">What worked well and what could improve?</string>
+    <string name="home_review_required">Write a few words about the extension.</string>
+    <string name="home_review_cancel">Cancel</string>
+    <string name="home_save_review">Save review</string>
+</resources>

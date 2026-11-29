@@ -1,0 +1,14 @@
+<resources>
+    <string name="live_menu">Меню Live</string>
+    <string name="live_back_to_feed">Вернуться к ленте</string>
+    <string name="live_post_menu">Меню публикации</string>
+    <string name="live_telegram_update">Обновление Telegram</string>
+    <string name="live_updates">Обновления</string>
+    <string name="live_update_hint">Для каждой идеи — свой.\nЛистайте, чтобы найти ваш.</string>
+    <string name="live_chapter_count">Глава %1$d из %2$d</string>
+    <string name="live_go_to_slide">Слайд %1$d: %2$s</string>
+    <string name="live_read_full">Читать полностью</string>
+    <string name="live_perspectives_hint">Два мнения. Какое ближе вам?</string>
+    <string name="live_perspective_vote">Мне ближе этот взгляд</string>
+    <string name="live_perspective_selected">Ваш выбор</string>
+</resources>

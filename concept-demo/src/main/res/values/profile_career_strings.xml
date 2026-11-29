@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="identity_career_access_requested">Access requested</string>
+    <string name="identity_career_request_access">Request access</string>
+    <string name="identity_career_request_marked">Request marked in the prototype</string>
+    <string name="identity_career_current_empty">Current role information is empty</string>
+    <string name="identity_career_history_empty">This is where your professional story begins.</string>
+    <string name="identity_career_position">Position</string>
+    <string name="identity_career_company">Company</string>
+    <string name="identity_career_period">Period</string>
+    <string name="identity_career_skills_csv">Skills separated by commas</string>
+    <string name="identity_career_updated">Career updated</string>
+    <string name="identity_career_portfolio">Portfolio / projects</string>
+    <string name="identity_career_nova">Nova - Habit Tracker</string>
+    <string name="identity_career_nova_caption">Design · Product · 2024</string>
+    <string name="identity_career_nova_summary">Small steps every day</string>
+    <string name="identity_career_trail">Trail - travel</string>
+    <string name="identity_career_trail_caption">Research · 2023</string>
+    <string name="identity_career_trail_summary">The big one starts with the route</string>
+    <string name="identity_career_project_body">Research, prototyping and visual language of a digital product. Project from a demonstration portfolio.</string>
+    <string name="identity_career_open_project_space">Open up the project space</string>
+    <string name="identity_career_recommendations">Recommendations</string>
+    <string name="identity_career_reviews">Reviews from colleagues and partners</string>
+    <string name="identity_career_recommendation_body">It\'s a very careful approach to detail and how people use the product, and it\'s nice to work with Lina on challenging tasks.</string>
+    <string name="identity_career_share">Share career</string>
+    <string name="identity_career_collaborate">Suggest collaboration</string>
+    <string name="identity_career_local_interest">Mark an interest in working together in the demo.</string>
+    <string name="identity_career_mark_interest">Mark interest</string>
+    <string name="identity_career_interest_marked">Interest marked</string>
+</resources>

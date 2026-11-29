@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ConceptGiftShowcase">Gift showcase (concept)</string>
+    <string name="ConceptGiftShowcaseEmpty">No displayed gifts are cached for this profile. Open the existing gifts section to load them, then return to this preview.</string>
+    <string name="ConceptGiftAuthorUnknown">Author unavailable</string>
+    <string name="ConceptGiftShowcaseViewAll">View all</string>
+    <string name="ConceptGiftShowcaseAuthor">Author</string>
+    <string name="ConceptGiftShowcaseEmptyState">No gifts to display</string>
+    <string name="ConceptPublicationPreview">Publication preview (concept)</string>
+    <string name="ConceptPublicationMessage">Message</string>
+    <string name="ConceptPublicationSource">Open source message</string>
+</resources>

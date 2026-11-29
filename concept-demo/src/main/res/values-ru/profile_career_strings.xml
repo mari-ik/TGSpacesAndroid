@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="identity_career_access_requested">Доступ запрошен</string>
+    <string name="identity_career_request_access">Запросить доступ</string>
+    <string name="identity_career_request_marked">Запрос отмечен в прототипе</string>
+    <string name="identity_career_current_empty">Сведения о текущей работе не заполнены</string>
+    <string name="identity_career_history_empty">Здесь начинается ваша профессиональная история.</string>
+    <string name="identity_career_position">Должность</string>
+    <string name="identity_career_company">Компания</string>
+    <string name="identity_career_period">Период</string>
+    <string name="identity_career_skills_csv">Навыки через запятую</string>
+    <string name="identity_career_updated">Карьера обновлена</string>
+    <string name="identity_career_portfolio">Портфолио / проекты</string>
+    <string name="identity_career_nova">Nova — трекер привычек</string>
+    <string name="identity_career_nova_caption">Дизайн · Продукт · 2024</string>
+    <string name="identity_career_nova_summary">Маленькие шаги каждый день</string>
+    <string name="identity_career_trail">Trail — путешествия</string>
+    <string name="identity_career_trail_caption">Исследования · 2023</string>
+    <string name="identity_career_trail_summary">Большое начинается с маршрута</string>
+    <string name="identity_career_project_body">Исследование, прототипирование и визуальный язык цифрового продукта. Проект из демонстрационного портфолио.</string>
+    <string name="identity_career_open_project_space">Открыть пространство проекта</string>
+    <string name="identity_career_recommendations">Рекомендации</string>
+    <string name="identity_career_reviews">Отзывы коллег и партнёров</string>
+    <string name="identity_career_recommendation_body">Очень внимательный подход к деталям и к тому, как люди пользуются продуктом. С Линой приятно работать над сложными задачами.</string>
+    <string name="identity_career_share">Поделиться карьерой</string>
+    <string name="identity_career_collaborate">Предложить сотрудничество</string>
+    <string name="identity_career_local_interest">Демонстрационная отметка интереса к сотрудничеству.</string>
+    <string name="identity_career_mark_interest">Отметить интерес</string>
+    <string name="identity_career_interest_marked">Интерес отмечен</string>
+</resources>

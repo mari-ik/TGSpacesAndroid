@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_preview_receive">Получить перевод</string>
+    <string name="market_preview_assets">Посмотреть свои активы</string>
+    <string name="market_preview_crypto">Получать и отправлять криптоактивы</string>
+    <string name="market_preview_manage">Управлять активами внутри Telegram</string>
+    <string name="market_preview_functions">Использовать доступные функции кошелька</string>
+    <string name="market_preview_earnings">Ваш доход</string>
+    <string name="market_preview_nodes">узла</string>
+    <string name="market_preview_requests">запросов</string>
+    <string name="market_preview_uptime">аптайм</string>
+    <string name="market_preview_uptime_value" formatted="false">99,8%</string>
+    <string name="market_preview_worker">Установите Worker и начните зарабатывать</string>
+    <string name="market_preview_connect">Подключить</string>
+    <string name="market_preview_control">Всё под контролем</string>
+    <string name="market_preview_status">Состояние серверов\nи результаты работы</string>
+    <string name="market_preview_month">Начислено за месяц</string>
+    <string name="market_preview_growth" formatted="false">↗ +12% за 30 дней</string>
+    <string name="market_preview_running">● Работает · NVIDIA H100</string>
+</resources>

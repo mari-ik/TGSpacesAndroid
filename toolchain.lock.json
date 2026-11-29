@@ -1,0 +1,49 @@
+{
+  "java_image": "eclipse-temurin:17-jdk-jammy@sha256:96ac8197b2cbc2bb0f9fbcbf91dbb0015f43b3c76a1cb351892da12e7bb91bed",
+  "command_line_tools": {
+    "version": "22.0",
+    "url": "https://dl.google.com/android/repository/commandlinetools-linux-15859902_latest.zip",
+    "sha256": "4e4c464f145a7512b57d088ac6c278c03c9eea610886b35a5e0804e74eedf583"
+  },
+  "packages": [
+    "platform-tools",
+    "platforms;android-36",
+    "build-tools;36.0.0",
+    "build-tools;35.0.0",
+    "ndk;27.2.12479018",
+    "cmake;3.22.1"
+  ],
+  "gradle": "8.13",
+  "android_gradle_plugin": "8.13.2",
+  "emulator": {
+    "package": "emulator",
+    "revision": "35.6.11",
+    "archive": {
+      "source": "https://developer.android.com/studio/emulator_archive",
+      "url": "https://edgedl.me.gvt1.com/edgedl/android/repository/emulator-linux_x64-13610412.zip",
+      "filename": "emulator-linux_x64-13610412.zip",
+      "sha256": "2fe2b56fe93ce75e1d478a40162131381d911c355efeaedb54dd1e0d0897a5cf",
+      "size_bytes": 319086252,
+      "install_directory": ".tools/emulator-35.6.11"
+    },
+    "default_api": 30,
+    "system_image": "system-images;android-30;default;x86_64",
+    "system_image_revision": "10",
+    "display_pixels": [720, 1544],
+    "density_dpi": 280,
+    "guest_ram_mb": 1024,
+    "container_memory": "2560m",
+    "avd_directory": ".work/emulator-api30",
+    "optional_images": {
+      "36": {
+        "emulator_revision": "37.3.10",
+        "emulator_binary": "/sdk/emulator/emulator",
+        "system_image": "system-images;android-36;default;x86_64",
+        "system_image_revision": "2",
+        "guest_ram_mb": 2560,
+        "container_memory": "4g",
+        "avd_directory": ".work/emulator-api36"
+      }
+    }
+  }
+}

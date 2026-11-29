@@ -1,0 +1,8 @@
+<resources>
+    <string name="messaging_story_profile">Выбрать профиль: %1$s</string>
+    <string name="messaging_story_title">История: %1$s</string>
+    <string name="messaging_story_previous">Предыдущая</string>
+    <string name="messaging_story_next">Следующая</string>
+    <string name="messaging_story_done">Готово</string>
+    <string name="messaging_create_chat">Создать чат</string>
+</resources>

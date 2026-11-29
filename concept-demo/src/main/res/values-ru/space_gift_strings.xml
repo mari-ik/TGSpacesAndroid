@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_gift_choose">Выбрать подарок</string>
+    <string name="space_gift_brand">Коллекция бренда</string>
+    <string name="space_gift_received">Полученные подарки</string>
+    <string name="space_gift_claim">Получить</string>
+    <string name="space_gift_confirm">Добавить в мою коллекцию</string>
+    <string name="space_gift_personal">В вашу коллекцию. Можно показать в профиле и рядом с именем.</string>
+    <string name="space_gift_claim_done">Подарок получен</string>
+    <string name="space_gift_open_gift">Открыть подарок</string>
+    <string name="space_gift_local_demo">Демонстрационное получение</string>
+    <string name="space_gift_remaining">Осталось %1$s из %2$s экземпляров</string>
+    <string name="space_gift_sold_out">Все экземпляры этого выпуска разобрали</string>
+    <string name="space_gift_number">№ %1$s</string>
+    <string name="space_gift_anonymous">Без подписи</string>
+    <string name="space_gift_from">От %1$s</string>
+    <string name="space_gift_hidden">Скрыт</string>
+    <string name="space_gift_unavailable">Подарок недоступен</string>
+    <string name="space_gift_back">Назад</string>
+    <string name="space_gift_gallery">Подарки</string>
+    <string name="space_gift_see_all">Посмотреть все подарки</string>
+    <string name="space_gift_author">Автор подарка</string>
+    <string name="space_gift_empty_showcase">Пока нет подарков на витрине</string>
+    <string name="space_gift_receipt_caption">В вашей личной коллекции</string>
+    <string name="space_gift_claim_price">Получить за %1$s ☆</string>
+    <string name="space_gift_keep">Себе</string>
+</resources>

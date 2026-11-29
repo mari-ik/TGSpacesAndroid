@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="identity_profile_title">Profile</string>
+    <string name="identity_profile_subprofile">Subprofile</string>
+    <string name="identity_profile_choose">Choose profile</string>
+    <string name="identity_profile_back">Back</string>
+    <string name="identity_profile_menu">Profile menu</string>
+    <string name="identity_profile_guest_view">View as a guest</string>
+    <string name="identity_profile_finish_preview">Finish</string>
+    <string name="identity_profile_closed">Private profile</string>
+    <string name="identity_profile_closed_description">The owner has restricted access to this profile.</string>
+    <string name="identity_profile_in_contacts">In contacts</string>
+    <string name="identity_profile_edit">Edit</string>
+    <string name="identity_profile_message">Message</string>
+    <string name="identity_profile_share">Share profile</string>
+    <string name="identity_profile_video">Video call</string>
+    <string name="identity_profile_call">Call</string>
+    <string name="identity_profile_open_main">Open main profile</string>
+    <string name="identity_profile_spaces">Spaces</string>
+    <string name="identity_profile_saved">Saved</string>
+    <string name="identity_profile_media">Media</string>
+    <string name="identity_profile_assistant">Assistant</string>
+    <string name="identity_profile_assistant_summary">%1$s, %2$s</string>
+    <string name="identity_profile_choose_assistant">Choose assistant</string>
+    <string name="identity_profile_add_assistant">Add assistant</string>
+    <string name="identity_profile_assistant_disconnected">Model not connected</string>
+    <string name="identity_profile_assistant_telegram">Via Telegram · Automatic selection</string>
+    <string name="identity_profile_assistant_own">Own model · My connection</string>
+    <string name="identity_profile_wall">Wall</string>
+    <string name="identity_profile_about">About</string>
+    <string name="identity_profile_career">Career</string>
+    <string name="identity_profile_no_media">No media yet</string>
+    <string name="identity_profile_no_posts">No posts yet</string>
+    <string name="identity_profile_no_spaces">No spaces yet</string>
+    <string name="identity_profile_city">City</string>
+    <string name="identity_profile_occupation">Occupation</string>
+    <string name="identity_profile_website">Personal website</string>
+    <string name="identity_profile_interests">Interests</string>
+    <string name="identity_profile_career_restricted">Career available on request</string>
+    <string name="identity_profile_career_restricted_description">The owner has restricted access to this section.</string>
+    <string name="identity_profile_current_work">Current role</string>
+    <string name="identity_profile_work_history">Work experience</string>
+    <string name="identity_profile_skills">Skills</string>
+    <string name="identity_profile_open_work">Open to collaboration</string>
+    <string name="identity_profile_in_team">Currently in a team</string>
+    <string name="identity_profile_cooperation">Interesting projects and new connections</string>
+    <string name="identity_profile_open_post">Open post</string>
+    <string name="identity_profile_cancel">Cancel</string>
+    <string name="identity_profile_privacy">Privacy and access</string>
+    <string name="identity_profile_everyone">Everyone</string>
+    <string name="identity_profile_my_contacts">My contacts</string>
+    <string name="identity_profile_nobody">Nobody</string>
+    <string name="identity_profile_contact_contexts">Contacts from these profiles</string>
+    <string name="identity_profile_show_spaces">Show spaces</string>
+    <string name="identity_profile_show_career">Show career</string>
+    <string name="identity_profile_show_main">Show link to the main profile</string>
+    <string name="identity_profile_save">Save</string>
+    <string name="identity_profile_name">Name</string>
+    <string name="identity_profile_name_required">Enter a name</string>
+    <string name="identity_profile_copied">Copied</string>
+    <string name="identity_profile_done">Done</string>
+    <string name="identity_profile_offline_call">Calls are unavailable in the offline demo.</string>
+    <string name="identity_profile_gifts">Gifts</string>
+    <string name="identity_profile_return_subprofile">Back to subprofile</string>
+    <string name="identity_profile_show_wall">Show wall</string>
+    <string name="identity_profile_private_wall">This is a private space</string>
+    <string name="identity_profile_private_wall_description">The owner has restricted access to the wall.</string>
+    <string name="identity_profile_share_subprofile">Share subprofile</string>
+    <string name="identity_profile_share_main">Share main profile</string>
+    <string name="identity_profile_share_telegram">In Telegram</string>
+    <string name="identity_profile_share_link">Link</string>
+    <string name="identity_profile_share_qr">Demo QR code</string>
+    <string name="identity_profile_new_post">What’s new?</string>
+    <string name="identity_profile_publish_local">Publish</string>
+    <string name="identity_profile_just_now">Just now</string>
+    <string name="identity_profile_post_editor">New post</string>
+    <string name="identity_profile_post_title">Title · Optional</string>
+    <string name="identity_profile_post_text">Text</string>
+    <string name="identity_profile_post_style">Post design</string>
+    <string name="identity_profile_post_standard">Standard post</string>
+    <string name="identity_profile_post_quote">Quote</string>
+    <string name="identity_profile_post_required">Enter post text</string>
+    <string name="identity_privacy_main_profile">Main profile</string>
+    <string name="identity_privacy_main_audience">Who can see the main profile</string>
+    <string name="identity_privacy_subprofile_audience">Who can see this subprofile</string>
+    <string name="identity_privacy_contact_hint">People saved in the selected profiles.</string>
+    <string name="identity_privacy_sections">Visible on this profile</string>
+    <string name="identity_privacy_main_link_hint">Only people with access to the main profile can open it.</string>
+    <string name="identity_settings_title">Settings</string>
+    <string name="identity_settings_edit">Edit profile</string>
+    <string name="identity_settings_fields">Name, photo and description</string>
+    <string name="identity_profile_username">Username</string>
+    <string name="identity_profile_avatar">Avatar</string>
+    <string name="identity_profile_short_description">Short description</string>
+    <string-array name="identity_profile_interest_options">
+        <item>Art</item>
+        <item>Music</item>
+        <item>Books</item>
+        <item>Cinema</item>
+        <item>Design</item>
+        <item>Photography</item>
+        <item>Travel</item>
+        <item>Technology</item>
+        <item>Science</item>
+        <item>Sport</item>
+        <item>Running</item>
+        <item>Games</item>
+        <item>Nature</item>
+        <item>Cooking</item>
+        <item>Projects</item>
+        <item>Personal growth</item>
+        <item>Psychology</item>
+        <item>Entrepreneurship</item>
+        <item>Personal brand</item>
+    </string-array>
+</resources>

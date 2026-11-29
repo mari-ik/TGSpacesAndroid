@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_saved_view">Вид избранного</string>
+    <string name="reading_saved_flat">Сплошной список</string>
+    <string name="reading_saved_grouped">По спискам</string>
+    <string name="contact_filter_reset">Сбросить фильтры</string>
+</resources>

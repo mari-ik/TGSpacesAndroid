@@ -1,0 +1,11 @@
+<resources>
+    <string name="shortcut_basics">Основное</string>
+    <string name="shortcut_chats">Чаты и каналы</string>
+    <string name="shortcut_spaces">Пространства</string>
+    <string name="shortcut_lists">Списки избранного</string>
+    <string name="shortcut_direct">Личный чат</string>
+    <string name="shortcut_space">Пространство</string>
+    <string name="shortcut_collection">Список избранного</string>
+    <string name="shortcut_bot">Бот</string>
+    <string name="shortcut_mini_app">Мини-апп</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_like">Like</string>
+    <string name="reading_comment_count">Comments · %1$s</string>
+    <string name="reading_forward">Forward</string>
+    <string name="reading_views_count">Views: %1$s</string>
+    <string name="reading_open_discussion">Open chat</string>
+    <string name="reading_close_comments">Close comments</string>
+    <string name="reading_comments_subtitle">Comments on this post</string>
+    <string name="reading_open_publication">Open publication: %1$s</string>
+    <string name="reading_no_comments">No comments yet</string>
+    <string name="reading_participant">Participant</string>
+    <string name="reading_forward_picker">Forward to a chat</string>
+    <string name="reading_no_forward_chats">No available chats</string>
+    <string name="reading_forwarded_notice">Forwarded to “%1$s”</string>
+    <string name="messaging_open_publication">Open publication</string>
+    <string name="reading_sources">Sources</string>
+</resources>

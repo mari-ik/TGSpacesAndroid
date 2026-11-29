@@ -1,0 +1,6 @@
+<resources>
+    <style name="LiveDiscussionWindowAnimation">
+        <item name="android:windowEnterAnimation">@anim/live_discussion_enter</item>
+        <item name="android:windowExitAnimation">@anim/live_discussion_exit</item>
+    </style>
+</resources>

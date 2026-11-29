@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spaces_short_label">Spaces</string>
+    <string name="spaces_short_label_all">All spaces</string>
+    <string name="spaces_owner">Owner</string>
+    <string name="spaces_directory_filter">Show spaces</string>
+    <string name="spaces_pin_manage">Manage</string>
+    <string name="spaces_pin_empty">Pin important spaces</string>
+    <string name="spaces_pin_empty_hint">Keep them at the top of your list</string>
+    <string name="spaces_pin_no_match">No pins match this search.</string>
+    <string name="spaces_room_view">Chat view</string>
+    <string name="spaces_room_filters">Space chat filters</string>
+    <string name="spaces_all_sections">All sections</string>
+    <string name="spaces_folder_menu">Section menu: %1$s</string>
+    <string name="spaces_view_section">Open section</string>
+    <string name="spaces_document_item">Document</string>
+    <plurals name="spaces_material_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <string name="spaces_create_space">Create space</string>
+    <string name="spaces_people_search">Search participants</string>
+    <string name="spaces_people_all_roles">All roles</string>
+    <string name="spaces_people_empty">No participants found</string>
+    <string name="spaces_people_empty_hint">Try another name or role.</string>
+    <string name="spaces_you_subprofile">You · subprofile</string>
+</resources>

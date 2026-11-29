@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_like">Нравится</string>
+    <string name="reading_comment_count">Комментарии · %1$s</string>
+    <string name="reading_forward">Переслать</string>
+    <string name="reading_views_count">Просмотры: %1$s</string>
+    <string name="reading_open_discussion">В чат</string>
+    <string name="reading_close_comments">Закрыть комментарии</string>
+    <string name="reading_comments_subtitle">Комментарии к публикации</string>
+    <string name="reading_open_publication">Открыть публикацию: %1$s</string>
+    <string name="reading_no_comments">Комментариев пока нет</string>
+    <string name="reading_participant">Участник</string>
+    <string name="reading_forward_picker">Переслать в чат</string>
+    <string name="reading_no_forward_chats">Нет доступных чатов</string>
+    <string name="reading_forwarded_notice">Переслано в «%1$s»</string>
+    <string name="messaging_open_publication">Открыть публикацию</string>
+    <string name="reading_sources">Источники</string>
+</resources>
