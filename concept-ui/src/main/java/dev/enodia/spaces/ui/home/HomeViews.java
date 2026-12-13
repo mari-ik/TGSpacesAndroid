@@ -88,6 +88,10 @@ public final class HomeViews {
     public interface Actions {
         void perform(String action, String id);
 
+        default boolean isAvailable(String action, String id) {
+            return true;
+        }
+
         default void perform(String action, String id, View anchor) {
             perform(action, id);
         }
@@ -1784,7 +1788,13 @@ public final class HomeViews {
     }
 
     private View iconButton(String key, String description, String event, String id) {
-        return glyphButton(key, description, view -> actions.perform(event, id, view));
+        View button = glyphButton(key, description, view -> actions.perform(event, id, view));
+        if (!actions.isAvailable(event, id)) {
+            button.setEnabled(false);
+            button.setOnClickListener(null);
+            button.setClickable(false);
+        }
+        return button;
     }
 
     private View glyphButton(String key, String description, View.OnClickListener click) {
@@ -1821,6 +1831,11 @@ public final class HomeViews {
     }
 
     private void action(View view, String event, String id) {
+        if (!actions.isAvailable(event, id)) {
+            view.setEnabled(false);
+            view.setClickable(false);
+            return;
+        }
         clickable(view, () -> actions.perform(event, id, view));
     }
 
