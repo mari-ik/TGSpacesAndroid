@@ -35,16 +35,16 @@ import dev.enodia.spaces.ui.identity.IdentityPresentation;
 
 /** Native building blocks for space and directory screens. Navigation and policies belong to the host. */
 public final class SpaceViews {
-    private static final int TEXT = 0xfff1f3f7;
-    private static final int MUTED = 0xffa9b1c2;
-    private static final int SURFACE = 0xff232830;
-    private static final int PRESSED = 0x30ffffff;
+    private final int TEXT;
+    private final int MUTED;
+    private final int SURFACE;
+    private final int PRESSED;
 
-    private static final int HUB_TEXT = 0xffe8ecee;
-    private static final int HUB_MUTED = 0xffa4acb1;
-    private static final int HUB_SURFACE = 0xff1b1e22;
-    private static final int HUB_GLASS = 0x851b1e22;
-    private static final int HUB_RAISED = 0xff282c31;
+    private final int HUB_TEXT;
+    private final int HUB_MUTED;
+    private final int HUB_SURFACE;
+    private final int HUB_GLASS;
+    private final int HUB_RAISED;
 
     private final Context context;
     private final int background;
@@ -55,11 +55,37 @@ public final class SpaceViews {
         this(context, background, accent, null);
     }
 
+    public static final class Palette {
+        public final int text, muted, surface, raised, glass, pressed;
+
+        public Palette(int text, int muted, int surface, int raised, int glass, int pressed) {
+            this.text = text;
+            this.muted = muted;
+            this.surface = surface;
+            this.raised = raised;
+            this.glass = glass;
+            this.pressed = pressed;
+        }
+    }
+
     public SpaceViews(Context context, int background, int accent, Typeface typography) {
+        this(context, background, accent, typography, null);
+    }
+
+    public SpaceViews(Context context, int background, int accent, Typeface typography, Palette palette) {
         this.context = context;
         this.background = background;
         this.accent = accent;
         this.typography = typography;
+        TEXT = palette == null ? 0xfff1f3f7 : palette.text;
+        MUTED = palette == null ? 0xffa9b1c2 : palette.muted;
+        SURFACE = palette == null ? 0xff232830 : palette.surface;
+        PRESSED = palette == null ? 0x30ffffff : palette.pressed;
+        HUB_TEXT = palette == null ? 0xffe8ecee : palette.text;
+        HUB_MUTED = palette == null ? 0xffa4acb1 : palette.muted;
+        HUB_SURFACE = palette == null ? 0xff1b1e22 : palette.surface;
+        HUB_GLASS = palette == null ? 0x851b1e22 : palette.glass;
+        HUB_RAISED = palette == null ? 0xff282c31 : palette.raised;
     }
 
     public final class Screen {

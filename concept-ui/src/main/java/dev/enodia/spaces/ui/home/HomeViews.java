@@ -92,6 +92,10 @@ public final class HomeViews {
             return true;
         }
 
+        default View headerAccessory(Context context) {
+            return null;
+        }
+
         default void perform(String action, String id, View anchor) {
             perform(action, id);
         }
@@ -1640,6 +1644,10 @@ public final class HomeViews {
         titles.addView(homeText("Telegram", 17, theme.text, true), full());
         titles.addView(homeText(subtitle, 9, theme.muted, false), spaced(2, 0));
         toolbar.addView(titles, weighted());
+        View accessory = actions.headerAccessory(context);
+        if (accessory != null) {
+            toolbar.addView(accessory, wrap());
+        }
         toolbar.addView(iconButton("more", label(goBack ? "market_menu" : "home_menu"), MENU, menu), square(40));
         return toolbar;
     }
