@@ -304,6 +304,24 @@ public final class MessagingViews {
         return communicationAppBar(sections, menu == null ? null : view -> menu.run());
     }
 
+    public View communicationSwitch(List<Control> sections) {
+        LinearLayout segment = row();
+        segment.setBackground(panel(theme.surface, 21, 0));
+        pad(segment, 3, 3, 3, 3);
+        for (Control section : sections) {
+            TextView option = directoryText(section.label, 11, section.selected ? theme.accent : theme.muted, true);
+            option.setSingleLine(true);
+            option.setGravity(Gravity.CENTER);
+            option.setMinimumHeight(dp(31));
+            pad(option, 8, 3, 8, 3);
+            option.setSelected(section.selected);
+            if (section.selected) option.setBackground(panel(theme.selected, 16, 0));
+            if (section.click != null) action(option, null, () -> section.click.accept(option));
+            segment.addView(option, wrap());
+        }
+        return segment;
+    }
+
     public View communicationAppBar(List<Control> sections, Consumer<View> menu) {
         return directoryHeader(label("communication"), sections, label("chats_menu"), menu);
     }
@@ -463,26 +481,9 @@ public final class MessagingViews {
             subtitle.setEllipsize(TextUtils.TruncateAt.END);
         }
         bar.addView(brand, stretch());
-        LinearLayout segment = null;
+        View segment = null;
         if (!sections.isEmpty()) {
-            segment = row();
-            segment.setBackground(panel(0xff15191b, 21, 0));
-            pad(segment, 3, 3, 3, 3);
-            for (Control section : sections) {
-                TextView option = directoryText(section.label, 11, section.selected ? theme.accent : theme.muted, true);
-                option.setSingleLine(true);
-                option.setGravity(Gravity.CENTER);
-                option.setMinimumHeight(dp(31));
-                pad(option, 8, 3, 8, 3);
-                option.setSelected(section.selected);
-                if (section.selected) {
-                    option.setBackground(panel(0xff1a2327, 16, 0));
-                }
-                if (section.click != null) {
-                    action(option, null, () -> section.click.accept(option));
-                }
-                segment.addView(option, wrap());
-            }
+            segment = communicationSwitch(sections);
             bar.addView(segment, wrap());
         }
         if (menu != null) {

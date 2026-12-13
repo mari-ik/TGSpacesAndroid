@@ -378,7 +378,12 @@ public final class SpaceViews {
             contours.setAlpha(12);
         }
         box.setBackground(new LayerDrawable(contours == null ? new Drawable[] {surface, light}
-                : new Drawable[] {surface, light, contours}));
+                : new Drawable[] {surface, light, contours}) {
+            @Override public int getIntrinsicWidth() { return -1; }
+            @Override public int getIntrinsicHeight() { return -1; }
+            @Override public int getMinimumWidth() { return 0; }
+            @Override public int getMinimumHeight() { return 0; }
+        });
         box.setClipToOutline(true);
         box.setOutlineProvider(new android.view.ViewOutlineProvider() {
             @Override public void getOutline(View view, android.graphics.Outline outline) {
