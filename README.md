@@ -6,7 +6,7 @@ An interactive Android demo of a UX concept for Telegram: home navigation, perso
 
 [Download APK](https://github.com/mari-ik/TGSpacesAndroid/releases/latest) · [Web prototype](https://tg.enodia.ru/?lang=en) · [Video walkthroughs](https://tg.enodia.ru/demo-clips/?lang=en) · [Web source](https://github.com/mari-ik/TGSpacesWeb)
 
-We are experimenting with a full Android client, **TG Mara**, with account sign-in and real Telegram data, in a [separate repository](https://github.com/mari-ik/TGMara). Development is in progress; no TG Mara APK is available yet.
+I am keeping this repository as the contest concept. [TGMara](https://github.com/mari-ik/TGMara) is my experiment with a real, unofficial Telegram client for Android that I use myself. I am bringing the demo's ideas to the features Telegram supports, iterating and trying things out. Built for my own Android — iPhone fans still have the demo.
 
 ## Using the demo
 

@@ -6,7 +6,7 @@
 
 [Скачать APK](https://github.com/mari-ik/TGSpacesAndroid/releases/latest) · [Веб-прототип](https://tg.enodia.ru/) · [Видеосценарии](https://tg.enodia.ru/demo-clips/) · [Исходники веб-версии](https://github.com/mari-ik/TGSpacesWeb)
 
-Экспериментируем с полноценным Android-клиентом **TG Mara** — с авторизацией и настоящими данными Telegram — в [отдельном репозитории](https://github.com/mari-ik/TGMara). Проект в разработке; готового APK TG Mara пока нет.
+Конкурсный концепт сохраняю здесь. [TGMara](https://github.com/mari-ik/TGMara) — мой эксперимент с реальным неофициальным клиентом Telegram для Android, которым пользуюсь сама. Переношу идеи демо на доступные возможности Telegram, периодически дорабатываю и пробую новое. Сделано для себя и своего Android — айфонофилам пока остаётся демо.
 
 ## Как посмотреть
 
