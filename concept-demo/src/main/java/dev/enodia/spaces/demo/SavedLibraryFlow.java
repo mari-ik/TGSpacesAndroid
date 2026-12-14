@@ -225,54 +225,15 @@ final class SavedLibraryFlow {
 
     private View libraryTile(String id, String title, int glyph, String emoji, int color, int count) {
         boolean selected = id != null && id.equals(saved.activeList);
-        FrameLayout cell = new FrameLayout(context);
-        cell.setSelected(selected);
-        cell.setBackground(widgets.libraryTouch(blend(LIBRARY_SURFACE, color, selected ? .16f : .07f), 18));
-        cell.setContentDescription(id == null ? widgets.get(R.string.reading_add_list) : title);
-        cell.setOnClickListener(view -> {
-            if (id == null) {
-                newList();
-            } else {
-                openList(id);
-            }
-        });
-        cell.setFocusable(true);
-        LinearLayout content = widgets.column();
-        content.setPadding(widgets.dp(11), widgets.dp(12), widgets.dp(11), widgets.dp(11));
-        content.setMinimumHeight(widgets.dp(108));
         FrameLayout mark = new FrameLayout(context);
         showListMark(mark, glyph, emoji, color);
-        content.addView(mark, new LinearLayout.LayoutParams(widgets.dp(34), widgets.dp(34)));
-        TextView name = libraryText(title, 13, PRIMARY, 650);
-        name.setMaxLines(2);
-        LinearLayout.LayoutParams caption = new LinearLayout.LayoutParams(-1, -2);
-        caption.topMargin = widgets.dp(9);
-        content.addView(name, caption);
-        if (id != null) {
-            TextView countLabel = libraryText(materialCount(count), 10, SECONDARY, 500);
-            LinearLayout.LayoutParams countSize = new LinearLayout.LayoutParams(-1, -2);
-            countSize.topMargin = widgets.dp(3);
-            content.addView(countLabel, countSize);
-        }
-        content.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS);
-        cell.addView(content, new FrameLayout.LayoutParams(-1, -2));
-        if (id != null) {
-            ImageView edit = libraryAction(R.drawable.space_ui_more, widgets.get(R.string.reading_edit_named_list, title),
-                    () -> editList(findList(id)));
-            edit.setBackground(widgets.libraryTouch(Color.TRANSPARENT, 20));
-            FrameLayout.LayoutParams editPosition = new FrameLayout.LayoutParams(widgets.dp(44), widgets.dp(44), Gravity.TOP | Gravity.END);
-            editPosition.setMarginEnd(widgets.dp(2));
-            editPosition.topMargin = widgets.dp(3);
-            cell.addView(edit, editPosition);
-        }
-        if (selected) {
-            ImageView check = widgets.libraryGlyph(R.drawable.identity_ic_check, color);
-            FrameLayout.LayoutParams badge = new FrameLayout.LayoutParams(widgets.dp(17), widgets.dp(17), Gravity.TOP | Gravity.END);
-            badge.topMargin = widgets.dp(11);
-            badge.setMarginEnd(widgets.dp(42));
-            cell.addView(check, badge);
-        }
-        return cell;
+        return dev.enodia.spaces.ui.saved.SavedFolderViews.tile(context, title,
+                id == null ? "" : materialCount(count), mark,
+                blend(LIBRARY_SURFACE, color, selected ? .16f : .07f), PRIMARY, SECONDARY, color,
+                selected, widgets.libraryGlyph(R.drawable.space_ui_more, SECONDARY).getDrawable(),
+                widgets.libraryGlyph(R.drawable.identity_ic_check, color).getDrawable(),
+                () -> { if (id == null) newList(); else openList(id); },
+                id == null ? null : () -> editList(findList(id)));
     }
 
     private static final class SavedMaterial {
