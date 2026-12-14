@@ -8,6 +8,12 @@ An interactive Android demo of a UX concept for Telegram: home navigation, perso
 
 I am keeping this repository as the contest concept. [TGMara](https://github.com/mari-ik/TGMara) is my experiment with a real, unofficial Telegram client for Android that I use myself. I am bringing the demo's ideas to the features Telegram supports, iterating and trying things out. Built for my own Android — iPhone fans still have the demo.
 
+In daily use, I found the Chats / Communities switch convenient: it makes communities immediately visible among ordinary conversations and helps me understand what they are for and how to use them.
+
+Subprofiles give me another layer for grouping chats, channels, and communities on top of existing folders. For now, they only filter my own view; other users still see the same account. Presenting myself differently to others remains an idea in the concept.
+
+I also found saving messages to Saved Messages in one action, visual folders, and creating lists useful in everyday use.
+
 ## Using the demo
 
 - Requires Android 8.0 or later.
